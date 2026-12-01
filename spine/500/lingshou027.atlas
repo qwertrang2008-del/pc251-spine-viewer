@@ -1,0 +1,83 @@
+
+lingshou027.png
+size: 429,429
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+szjn_0
+  rotate: true
+  xy: 205, 297
+  size: 131, 108
+  orig: 131, 108
+  offset: 0, 0
+  index: -1
+szjn_1
+  rotate: false
+  xy: 1, 203
+  size: 203, 225
+  orig: 203, 225
+  offset: 0, 0
+  index: -1
+szjn_10
+  rotate: true
+  xy: 348, 177
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1
+szjn_2
+  rotate: false
+  xy: 297, 176
+  size: 44, 53
+  orig: 44, 53
+  offset: 0, 0
+  index: -1
+szjn_3
+  rotate: false
+  xy: 297, 32
+  size: 60, 79
+  orig: 60, 79
+  offset: 0, 0
+  index: -1
+szjn_4
+  rotate: false
+  xy: 1, 1
+  size: 180, 201
+  orig: 180, 201
+  offset: 0, 0
+  index: -1
+szjn_5
+  rotate: true
+  xy: 342, 112
+  size: 64, 75
+  orig: 64, 75
+  offset: 0, 0
+  index: -1
+szjn_6
+  rotate: false
+  xy: 182, 30
+  size: 114, 172
+  orig: 114, 172
+  offset: 0, 0
+  index: -1
+szjn_7
+  rotate: false
+  xy: 314, 337
+  size: 91, 91
+  orig: 91, 91
+  offset: 0, 0
+  index: -1
+szjn_8
+  rotate: false
+  xy: 205, 230
+  size: 142, 66
+  orig: 142, 66
+  offset: 0, 0
+  index: -1
+szjn_9
+  rotate: true
+  xy: 358, 28
+  size: 83, 52
+  orig: 83, 52
+  offset: 0, 0
+  index: -1

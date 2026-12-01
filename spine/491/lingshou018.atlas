@@ -1,0 +1,83 @@
+
+lingshou018.png
+size: 617,617
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biyan
+  rotate: false
+  xy: 363, 1
+  size: 90, 75
+  orig: 90, 75
+  offset: 0, 0
+  index: -1
+cb1
+  rotate: false
+  xy: 1, 22
+  size: 107, 208
+  orig: 107, 208
+  offset: 0, 0
+  index: -1
+cb2
+  rotate: false
+  xy: 109, 89
+  size: 207, 206
+  orig: 207, 206
+  offset: 0, 0
+  index: -1
+cb3
+  rotate: true
+  xy: 1, 296
+  size: 103, 312
+  orig: 103, 312
+  offset: 0, 0
+  index: -1
+cb4
+  rotate: true
+  xy: 363, 77
+  size: 153, 250
+  orig: 153, 250
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 330, 402
+  size: 279, 214
+  orig: 279, 214
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 330, 231
+  size: 170, 269
+  orig: 170, 269
+  offset: 0, 0
+  index: -1
+tui1
+  rotate: true
+  xy: 231, 4
+  size: 84, 131
+  orig: 84, 131
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: true
+  xy: 109, 1
+  size: 87, 121
+  orig: 87, 121
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 1, 400
+  size: 328, 216
+  orig: 328, 216
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 454, 30
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1

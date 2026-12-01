@@ -1,0 +1,286 @@
+
+skin_96.png
+size: 284,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+nezha_1
+  rotate: true
+  xy: 75, 66
+  size: 38, 12
+  orig: 38, 12
+  offset: 0, 0
+  index: -1
+nezha_10
+  rotate: false
+  xy: 88, 66
+  size: 40, 15
+  orig: 40, 15
+  offset: 0, 0
+  index: -1
+nezha_11
+  rotate: false
+  xy: 150, 57
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+nezha_12
+  rotate: true
+  xy: 100, 10
+  size: 37, 16
+  orig: 37, 16
+  offset: 0, 0
+  index: -1
+nezha_13
+  rotate: false
+  xy: 243, 163
+  size: 38, 22
+  orig: 38, 22
+  offset: 0, 0
+  index: -1
+nezha_14
+  rotate: true
+  xy: 117, 1
+  size: 19, 27
+  orig: 19, 27
+  offset: 0, 0
+  index: -1
+nezha_15
+  rotate: false
+  xy: 254, 196
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+nezha_16
+  rotate: true
+  xy: 89, 82
+  size: 48, 49
+  orig: 48, 49
+  offset: 0, 0
+  index: -1
+nezha_17
+  rotate: true
+  xy: 139, 83
+  size: 41, 44
+  orig: 41, 44
+  offset: 0, 0
+  index: -1
+nezha_18
+  rotate: false
+  xy: 255, 81
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+nezha_19
+  rotate: false
+  xy: 255, 99
+  size: 18, 32
+  orig: 18, 32
+  offset: 0, 0
+  index: -1
+nezha_2
+  rotate: true
+  xy: 213, 129
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+nezha_20
+  rotate: true
+  xy: 252, 132
+  size: 30, 26
+  orig: 30, 26
+  offset: 0, 0
+  index: -1
+nezha_21
+  rotate: false
+  xy: 203, 60
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+nezha_22
+  rotate: true
+  xy: 75, 48
+  size: 17, 37
+  orig: 17, 37
+  offset: 0, 0
+  index: -1
+nezha_23
+  rotate: false
+  xy: 223, 84
+  size: 31, 44
+  orig: 31, 44
+  offset: 0, 0
+  index: -1
+nezha_24
+  rotate: false
+  xy: 226, 66
+  size: 22, 17
+  orig: 22, 17
+  offset: 0, 0
+  index: -1
+nezha_25
+  rotate: false
+  xy: 144, 42
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+nezha_26
+  rotate: false
+  xy: 177, 61
+  size: 25, 21
+  orig: 25, 21
+  offset: 0, 0
+  index: -1
+nezha_27
+  rotate: false
+  xy: 164, 187
+  size: 89, 32
+  orig: 89, 32
+  offset: 0, 0
+  index: -1
+nezha_28
+  rotate: false
+  xy: 1, 48
+  size: 73, 56
+  orig: 73, 56
+  offset: 0, 0
+  index: -1
+nezha_29
+  rotate: false
+  xy: 166, 42
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+nezha_3
+  rotate: true
+  xy: 184, 83
+  size: 41, 38
+  orig: 41, 38
+  offset: 0, 0
+  index: -1
+nezha_30
+  rotate: false
+  xy: 1, 188
+  size: 162, 95
+  orig: 162, 95
+  offset: 0, 0
+  index: -1
+nezha_31
+  rotate: false
+  xy: 145, 6
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+nezha_32
+  rotate: false
+  xy: 177, 49
+  size: 17, 11
+  orig: 17, 11
+  offset: 0, 0
+  index: -1
+nezha_33
+  rotate: true
+  xy: 275, 267
+  size: 16, 8
+  orig: 16, 8
+  offset: 0, 0
+  index: -1
+nezha_34
+  rotate: false
+  xy: 144, 24
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+nezha_35
+  rotate: false
+  xy: 117, 21
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+nezha_4
+  rotate: false
+  xy: 76, 10
+  size: 23, 37
+  orig: 23, 37
+  offset: 0, 0
+  index: -1
+nezha_40
+  rotate: false
+  xy: 1, 4
+  size: 74, 43
+  orig: 74, 43
+  offset: 0, 0
+  index: -1
+nezha_41
+  rotate: false
+  xy: 89, 131
+  size: 68, 56
+  orig: 68, 56
+  offset: 0, 0
+  index: -1
+nezha_42
+  rotate: true
+  xy: 233, 225
+  size: 58, 41
+  orig: 58, 41
+  offset: 0, 0
+  index: -1
+nezha_43
+  rotate: false
+  xy: 164, 220
+  size: 68, 63
+  orig: 68, 63
+  offset: 0, 0
+  index: -1
+nezha_44
+  rotate: false
+  xy: 158, 125
+  size: 54, 36
+  orig: 54, 36
+  offset: 0, 0
+  index: -1
+nezha_45
+  rotate: false
+  xy: 158, 162
+  size: 84, 24
+  orig: 84, 24
+  offset: 0, 0
+  index: -1
+nezha_5
+  rotate: true
+  xy: 113, 48
+  size: 17, 30
+  orig: 17, 30
+  offset: 0, 0
+  index: -1
+nezha_6
+  rotate: false
+  xy: 129, 66
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+nezha_8
+  rotate: false
+  xy: 1, 105
+  size: 87, 82
+  orig: 87, 82
+  offset: 0, 0
+  index: -1
+nezha_9
+  rotate: false
+  xy: 254, 186
+  size: 29, 9
+  orig: 29, 9
+  offset: 0, 0
+  index: -1

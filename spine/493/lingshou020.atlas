@@ -1,0 +1,97 @@
+
+lingshou020.png
+size: 488,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang1
+  rotate: false
+  xy: 1, 5
+  size: 196, 125
+  orig: 196, 125
+  offset: 0, 0
+  index: -1
+chibang2
+  rotate: false
+  xy: 167, 202
+  size: 199, 101
+  orig: 199, 101
+  offset: 0, 0
+  index: -1
+longxu
+  rotate: false
+  xy: 367, 251
+  size: 120, 52
+  orig: 120, 52
+  offset: 0, 0
+  index: -1
+mao1
+  rotate: true
+  xy: 384, 90
+  size: 160, 75
+  orig: 160, 75
+  offset: 0, 0
+  index: -1
+mao2
+  rotate: false
+  xy: 198, 3
+  size: 126, 38
+  orig: 126, 38
+  offset: 0, 0
+  index: -1
+st1
+  rotate: false
+  xy: 257, 304
+  size: 212, 183
+  orig: 212, 183
+  offset: 0, 0
+  index: -1
+st2
+  rotate: false
+  xy: 1, 304
+  size: 255, 183
+  orig: 255, 183
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1, 131
+  size: 165, 172
+  orig: 165, 172
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 167, 139
+  size: 216, 62
+  orig: 216, 62
+  offset: 0, 0
+  index: -1
+zhua1
+  rotate: true
+  xy: 198, 42
+  size: 96, 58
+  orig: 96, 58
+  offset: 0, 0
+  index: -1
+zhua2
+  rotate: true
+  xy: 257, 57
+  size: 81, 65
+  orig: 81, 65
+  offset: 0, 0
+  index: -1
+zhua3
+  rotate: true
+  xy: 325, 8
+  size: 81, 65
+  orig: 81, 65
+  offset: 0, 0
+  index: -1
+zuha4
+  rotate: true
+  xy: 391, 14
+  size: 75, 67
+  orig: 75, 67
+  offset: 0, 0
+  index: -1

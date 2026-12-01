@@ -1,0 +1,153 @@
+
+skin_45.png
+size: 269,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 211, 252
+  size: 16, 52
+  orig: 16, 52
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 245, 148
+  size: 16, 46
+  orig: 16, 46
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 166, 22
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 177, 24
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 123, 31
+  size: 81, 48
+  orig: 81, 48
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 190, 190
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+7
+  rotate: false
+  xy: 145, 140
+  size: 61, 45
+  orig: 61, 45
+  offset: 0, 0
+  index: -1
+binfa
+  rotate: true
+  xy: 207, 114
+  size: 33, 39
+  orig: 33, 39
+  offset: 0, 0
+  index: -1
+binfa2
+  rotate: true
+  xy: 237, 195
+  size: 17, 23
+  orig: 17, 23
+  offset: 0, 0
+  index: -1
+biyan
+  rotate: false
+  xy: 166, 3
+  size: 52, 13
+  orig: 52, 13
+  offset: 0, 0
+  index: -1
+hfa
+  rotate: false
+  xy: 1, 110
+  size: 143, 158
+  orig: 143, 158
+  offset: 0, 0
+  index: -1
+qun
+  rotate: true
+  xy: 123, 1
+  size: 29, 42
+  orig: 29, 42
+  offset: 0, 0
+  index: -1
+qun1
+  rotate: true
+  xy: 145, 112
+  size: 27, 45
+  orig: 27, 45
+  offset: 0, 0
+  index: -1
+shen
+  rotate: false
+  xy: 207, 148
+  size: 37, 41
+  orig: 37, 41
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 1, 14
+  size: 95, 121
+  orig: 95, 121
+  offset: 0, 0
+  index: -1
+yan
+  rotate: true
+  xy: 190, 212
+  size: 56, 20
+  orig: 56, 20
+  offset: 0, 0
+  index: -1
+yaoshi
+  rotate: false
+  xy: 211, 213
+  size: 40, 38
+  orig: 40, 38
+  offset: 0, 0
+  index: -1
+yifuh
+  rotate: true
+  xy: 145, 186
+  size: 82, 44
+  orig: 82, 44
+  offset: 0, 0
+  index: -1
+ying
+  rotate: false
+  xy: 123, 80
+  size: 104, 29
+  orig: 104, 29
+  offset: 0, 0
+  index: -1
+zuobi
+  rotate: false
+  xy: 214, 192
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 205, 17
+  size: 62, 36
+  orig: 62, 36
+  offset: 0, 0
+  index: -1

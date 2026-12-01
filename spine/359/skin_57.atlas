@@ -1,0 +1,447 @@
+
+skin_57.png
+size: 824,824
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+longji_10
+  rotate: false
+  xy: 526, 143
+  size: 65, 68
+  orig: 65, 68
+  offset: 0, 0
+  index: -1
+longji_11
+  rotate: true
+  xy: 1, 1
+  size: 13, 23
+  orig: 13, 23
+  offset: 0, 0
+  index: -1
+longji_12
+  rotate: false
+  xy: 719, 192
+  size: 50, 32
+  orig: 50, 32
+  offset: 0, 0
+  index: -1
+longji_13
+  rotate: false
+  xy: 474, 190
+  size: 50, 35
+  orig: 50, 35
+  offset: 0, 0
+  index: -1
+longji_14
+  rotate: false
+  xy: 186, 4
+  size: 140, 189
+  orig: 140, 189
+  offset: 0, 0
+  index: -1
+longji_15
+  rotate: false
+  xy: 327, 4
+  size: 138, 185
+  orig: 138, 185
+  offset: 0, 0
+  index: -1
+longji_16
+  rotate: true
+  xy: 640, 96
+  size: 45, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1
+longji_17
+  rotate: true
+  xy: 634, 602
+  size: 59, 25
+  orig: 59, 25
+  offset: 0, 0
+  index: -1
+longji_18
+  rotate: false
+  xy: 780, 422
+  size: 43, 25
+  orig: 43, 25
+  offset: 0, 0
+  index: -1
+longji_19
+  rotate: false
+  xy: 675, 492
+  size: 96, 121
+  orig: 96, 121
+  offset: 0, 0
+  index: -1
+longji_20
+  rotate: false
+  xy: 593, 400
+  size: 63, 61
+  orig: 63, 61
+  offset: 0, 0
+  index: -1
+longji_21
+  rotate: false
+  xy: 614, 222
+  size: 93, 68
+  orig: 93, 68
+  offset: 0, 0
+  index: -1
+longji_22
+  rotate: true
+  xy: 772, 532
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+longji_23
+  rotate: false
+  xy: 770, 192
+  size: 46, 22
+  orig: 46, 22
+  offset: 0, 0
+  index: -1
+longji_24
+  rotate: false
+  xy: 306, 574
+  size: 30, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+longji_25
+  rotate: false
+  xy: 151, 182
+  size: 28, 11
+  orig: 28, 11
+  offset: 0, 0
+  index: -1
+longji_26
+  rotate: true
+  xy: 1, 15
+  size: 166, 184
+  orig: 166, 184
+  offset: 0, 0
+  index: -1
+longji_27
+  rotate: false
+  xy: 780, 400
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+longji_28
+  rotate: false
+  xy: 642, 73
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+longji_29
+  rotate: true
+  xy: 649, 146
+  size: 44, 37
+  orig: 44, 37
+  offset: 0, 0
+  index: -1
+longji_30
+  rotate: false
+  xy: 554, 54
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+longji_31
+  rotate: false
+  xy: 560, 251
+  size: 53, 148
+  orig: 53, 148
+  offset: 0, 0
+  index: -1
+longji_32
+  rotate: true
+  xy: 719, 154
+  size: 37, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+longji_33
+  rotate: false
+  xy: 526, 93
+  size: 56, 49
+  orig: 56, 49
+  offset: 0, 0
+  index: -1
+longji_34
+  rotate: false
+  xy: 585, 71
+  size: 56, 24
+  orig: 56, 24
+  offset: 0, 0
+  index: -1
+longji_35
+  rotate: true
+  xy: 787, 485
+  size: 59, 36
+  orig: 59, 36
+  offset: 0, 0
+  index: -1
+longji_36
+  rotate: false
+  xy: 667, 100
+  size: 29, 45
+  orig: 29, 45
+  offset: 0, 0
+  index: -1
+longji_37
+  rotate: false
+  xy: 807, 173
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+longji_38
+  rotate: false
+  xy: 708, 225
+  size: 73, 81
+  orig: 73, 81
+  offset: 0, 0
+  index: -1
+longji_39
+  rotate: false
+  xy: 583, 96
+  size: 56, 45
+  orig: 56, 45
+  offset: 0, 0
+  index: -1
+longji_40
+  rotate: false
+  xy: 715, 396
+  size: 64, 95
+  orig: 64, 95
+  offset: 0, 0
+  index: -1
+longji_41
+  rotate: false
+  xy: 592, 142
+  size: 56, 48
+  orig: 56, 48
+  offset: 0, 0
+  index: -1
+longji_42
+  rotate: false
+  xy: 526, 51
+  size: 27, 41
+  orig: 27, 41
+  offset: 0, 0
+  index: -1
+longji_43
+  rotate: true
+  xy: 657, 400
+  size: 61, 57
+  orig: 61, 57
+  offset: 0, 0
+  index: -1
+longji_44
+  rotate: false
+  xy: 697, 117
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+longji_45
+  rotate: false
+  xy: 772, 545
+  size: 44, 68
+  orig: 44, 68
+  offset: 0, 0
+  index: -1
+longji_46
+  rotate: false
+  xy: 541, 595
+  size: 57, 66
+  orig: 57, 66
+  offset: 0, 0
+  index: -1
+longji_47
+  rotate: true
+  xy: 780, 448
+  size: 36, 43
+  orig: 36, 43
+  offset: 0, 0
+  index: -1
+longji_48
+  rotate: true
+  xy: 705, 307
+  size: 88, 81
+  orig: 88, 81
+  offset: 0, 0
+  index: -1
+longji_49
+  rotate: false
+  xy: 687, 153
+  size: 31, 68
+  orig: 31, 68
+  offset: 0, 0
+  index: -1
+longji_50
+  rotate: true
+  xy: 614, 191
+  size: 30, 72
+  orig: 30, 72
+  offset: 0, 0
+  index: -1
+longji_51
+  rotate: false
+  xy: 599, 595
+  size: 34, 66
+  orig: 34, 66
+  offset: 0, 0
+  index: -1
+longji_52
+  rotate: true
+  xy: 669, 614
+  size: 209, 143
+  orig: 209, 143
+  offset: 0, 0
+  index: -1
+longji_53
+  rotate: false
+  xy: 725, 123
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+longji_54
+  rotate: true
+  xy: 760, 161
+  size: 30, 46
+  orig: 30, 46
+  offset: 0, 0
+  index: -1
+longji_55
+  rotate: false
+  xy: 675, 462
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+longji_56
+  rotate: true
+  xy: 337, 346
+  size: 248, 128
+  orig: 248, 128
+  offset: 0, 0
+  index: -1
+longji_57
+  rotate: false
+  xy: 474, 226
+  size: 85, 173
+  orig: 85, 173
+  offset: 0, 0
+  index: -1
+longji_58
+  rotate: false
+  xy: 560, 212
+  size: 53, 38
+  orig: 53, 38
+  offset: 0, 0
+  index: -1
+longji_59
+  rotate: true
+  xy: 466, 1
+  size: 49, 120
+  orig: 49, 120
+  offset: 0, 0
+  index: -1
+longji_6
+  rotate: true
+  xy: 466, 400
+  size: 194, 126
+  orig: 194, 126
+  offset: 0, 0
+  index: -1
+longji_60
+  rotate: true
+  xy: 614, 291
+  size: 108, 90
+  orig: 108, 90
+  offset: 0, 0
+  index: -1
+longji_61
+  rotate: true
+  xy: 593, 462
+  size: 132, 81
+  orig: 132, 81
+  offset: 0, 0
+  index: -1
+longji_62
+  rotate: true
+  xy: 151, 308
+  size: 258, 185
+  orig: 258, 185
+  offset: 0, 0
+  index: -1
+longji_63
+  rotate: false
+  xy: 151, 194
+  size: 193, 113
+  orig: 193, 113
+  offset: 0, 0
+  index: -1
+longji_64
+  rotate: true
+  xy: 1, 182
+  size: 384, 149
+  orig: 384, 149
+  offset: 0, 0
+  index: -1
+longji_65
+  rotate: false
+  xy: 306, 662
+  size: 362, 161
+  orig: 362, 161
+  offset: 0, 0
+  index: -1
+longji_66
+  rotate: false
+  xy: 1, 567
+  size: 304, 256
+  orig: 304, 256
+  offset: 0, 0
+  index: -1
+longji_67
+  rotate: true
+  xy: 466, 51
+  size: 138, 59
+  orig: 138, 59
+  offset: 0, 0
+  index: -1
+longji_68
+  rotate: false
+  xy: 306, 595
+  size: 234, 66
+  orig: 234, 66
+  offset: 0, 0
+  index: -1
+longji_7
+  rotate: true
+  xy: 345, 190
+  size: 155, 128
+  orig: 155, 128
+  offset: 0, 0
+  index: -1
+longji_8
+  rotate: false
+  xy: 782, 260
+  size: 41, 46
+  orig: 41, 46
+  offset: 0, 0
+  index: -1
+longji_9
+  rotate: false
+  xy: 782, 215
+  size: 41, 44
+  orig: 41, 44
+  offset: 0, 0
+  index: -1

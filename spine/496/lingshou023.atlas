@@ -1,0 +1,62 @@
+
+lingshou023.png
+size: 415,415
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c
+  rotate: false
+  xy: 1, 6
+  size: 135, 49
+  orig: 135, 49
+  offset: 0, 0
+  index: -1
+chi3
+  rotate: false
+  xy: 311, 121
+  size: 101, 89
+  orig: 101, 89
+  offset: 0, 0
+  index: -1
+chibang1
+  rotate: false
+  xy: 1, 103
+  size: 210, 107
+  orig: 210, 107
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 1, 211
+  size: 413, 203
+  orig: 413, 203
+  offset: 0, 0
+  index: -1
+xu1
+  rotate: false
+  xy: 212, 108
+  size: 98, 102
+  orig: 98, 102
+  offset: 0, 0
+  index: -1
+xu2
+  rotate: false
+  xy: 233, 76
+  size: 79, 31
+  orig: 79, 31
+  offset: 0, 0
+  index: -1
+xun2
+  rotate: true
+  xy: 161, 55
+  size: 47, 71
+  orig: 47, 71
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 1, 56
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1

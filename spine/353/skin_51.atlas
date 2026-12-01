@@ -1,0 +1,293 @@
+
+skin_51.png
+size: 300,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ls10
+  rotate: true
+  xy: 1, 41
+  size: 60, 49
+  orig: 60, 49
+  offset: 0, 0
+  index: -1
+ls11
+  rotate: false
+  xy: 72, 127
+  size: 98, 63
+  orig: 98, 63
+  offset: 0, 0
+  index: -1
+ls12
+  rotate: true
+  xy: 171, 132
+  size: 74, 63
+  orig: 74, 63
+  offset: 0, 0
+  index: -1
+ls13
+  rotate: true
+  xy: 223, 33
+  size: 33, 65
+  orig: 33, 65
+  offset: 0, 0
+  index: -1
+ls14
+  rotate: false
+  xy: 1, 102
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+ls15
+  rotate: false
+  xy: 139, 91
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+ls16
+  rotate: true
+  xy: 99, 231
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1
+ls17
+  rotate: true
+  xy: 262, 83
+  size: 48, 36
+  orig: 48, 36
+  offset: 0, 0
+  index: -1
+ls18
+  rotate: true
+  xy: 88, 191
+  size: 50, 10
+  orig: 50, 10
+  offset: 0, 0
+  index: -1
+ls19
+  rotate: true
+  xy: 106, 207
+  size: 92, 84
+  orig: 92, 84
+  offset: 0, 0
+  index: -1
+ls20
+  rotate: true
+  xy: 153, 197
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+ls21
+  rotate: false
+  xy: 126, 7
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+ls22
+  rotate: true
+  xy: 140, 195
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+ls23
+  rotate: false
+  xy: 170, 8
+  size: 26, 18
+  orig: 26, 18
+  offset: 0, 0
+  index: -1
+ls24
+  rotate: true
+  xy: 72, 191
+  size: 78, 15
+  orig: 78, 15
+  offset: 0, 0
+  index: -1
+ls25
+  rotate: true
+  xy: 272, 259
+  size: 40, 26
+  orig: 40, 26
+  offset: 0, 0
+  index: -1
+ls26
+  rotate: true
+  xy: 139, 70
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+ls27
+  rotate: true
+  xy: 170, 27
+  size: 23, 36
+  orig: 23, 36
+  offset: 0, 0
+  index: -1
+ls28
+  rotate: false
+  xy: 191, 238
+  size: 80, 61
+  orig: 80, 61
+  offset: 0, 0
+  index: -1
+ls29
+  rotate: true
+  xy: 235, 132
+  size: 48, 60
+  orig: 48, 60
+  offset: 0, 0
+  index: -1
+ls30
+  rotate: false
+  xy: 51, 4
+  size: 36, 41
+  orig: 36, 41
+  offset: 0, 0
+  index: -1
+ls31
+  rotate: false
+  xy: 207, 14
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+ls32
+  rotate: true
+  xy: 1, 175
+  size: 94, 70
+  orig: 94, 70
+  offset: 0, 0
+  index: -1
+ls33
+  rotate: false
+  xy: 88, 242
+  size: 17, 27
+  orig: 17, 27
+  offset: 0, 0
+  index: -1
+ls34
+  rotate: true
+  xy: 88, 1
+  size: 24, 37
+  orig: 24, 37
+  offset: 0, 0
+  index: -1
+ls35
+  rotate: true
+  xy: 143, 4
+  size: 17, 25
+  orig: 17, 25
+  offset: 0, 0
+  index: -1
+ls36
+  rotate: false
+  xy: 191, 209
+  size: 43, 28
+  orig: 43, 28
+  offset: 0, 0
+  index: -1
+ls37
+  rotate: false
+  xy: 1, 6
+  size: 49, 34
+  orig: 49, 34
+  offset: 0, 0
+  index: -1
+ls38
+  rotate: true
+  xy: 171, 51
+  size: 80, 51
+  orig: 80, 51
+  offset: 0, 0
+  index: -1
+ls39
+  rotate: false
+  xy: 223, 67
+  size: 38, 64
+  orig: 38, 64
+  offset: 0, 0
+  index: -1
+ls40
+  rotate: true
+  xy: 272, 238
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+ls41
+  rotate: false
+  xy: 240, 14
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+ls42
+  rotate: false
+  xy: 99, 191
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+ls43
+  rotate: false
+  xy: 144, 22
+  size: 25, 47
+  orig: 25, 47
+  offset: 0, 0
+  index: -1
+ls44
+  rotate: false
+  xy: 66, 46
+  size: 24, 80
+  orig: 24, 80
+  offset: 0, 0
+  index: -1
+ls45
+  rotate: false
+  xy: 91, 26
+  size: 52, 39
+  orig: 52, 39
+  offset: 0, 0
+  index: -1
+ls46
+  rotate: false
+  xy: 1, 270
+  size: 104, 29
+  orig: 104, 29
+  offset: 0, 0
+  index: -1
+ls6
+  rotate: false
+  xy: 265, 16
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+ls7
+  rotate: true
+  xy: 91, 66
+  size: 60, 47
+  orig: 60, 47
+  offset: 0, 0
+  index: -1
+ls8
+  rotate: true
+  xy: 235, 181
+  size: 56, 50
+  orig: 56, 50
+  offset: 0, 0
+  index: -1
+ls9
+  rotate: false
+  xy: 118, 195
+  size: 21, 11
+  orig: 21, 11
+  offset: 0, 0
+  index: -1

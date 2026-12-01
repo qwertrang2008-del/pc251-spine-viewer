@@ -1,0 +1,265 @@
+
+skin_1.png
+size: 1090,1090
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/atk-xl_012
+  rotate: false
+  xy: 814, 900
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+ef/atk-xl_014
+  rotate: false
+  xy: 272, 90
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+ef/atk-xl_016
+  rotate: false
+  xy: 825, 710
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+ef/atk-xl_018
+  rotate: false
+  xy: 825, 520
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+ef/atk-xl_020
+  rotate: false
+  xy: 596, 391
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+ef/atk-xl_022
+  rotate: false
+  xy: 786, 330
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+ef/atk-xl_024
+  rotate: false
+  xy: 596, 201
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+ef/glow02
+  rotate: false
+  xy: 972, 253
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+ef/glow_blue
+  rotate: false
+  xy: 408, 17
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+ef/skill-xl_011
+  rotate: false
+  xy: 1, 819
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+ef/skill-xl_013
+  rotate: false
+  xy: 1, 548
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+ef/skill-xl_015
+  rotate: false
+  xy: 272, 819
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+ef/skill-xl_017
+  rotate: false
+  xy: 1, 277
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+ef/skill-xl_019
+  rotate: false
+  xy: 272, 548
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+ef/skill-xl_021
+  rotate: false
+  xy: 543, 819
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+ef/skill-xl_023
+  rotate: false
+  xy: 1, 6
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+longnv_1
+  rotate: true
+  xy: 272, 8
+  size: 81, 135
+  orig: 81, 135
+  offset: 0, 0
+  index: -1
+longnv_10
+  rotate: false
+  xy: 1004, 907
+  size: 82, 86
+  orig: 82, 86
+  offset: 0, 0
+  index: -1
+longnv_11
+  rotate: false
+  xy: 462, 142
+  size: 104, 137
+  orig: 104, 137
+  offset: 0, 0
+  index: -1
+longnv_12
+  rotate: true
+  xy: 462, 98
+  size: 43, 101
+  orig: 43, 101
+  offset: 0, 0
+  index: -1
+longnv_13
+  rotate: false
+  xy: 1015, 555
+  size: 46, 112
+  orig: 46, 112
+  offset: 0, 0
+  index: -1
+longnv_14
+  rotate: false
+  xy: 498, 286
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+longnv_15
+  rotate: false
+  xy: 702, 105
+  size: 73, 95
+  orig: 73, 95
+  offset: 0, 0
+  index: -1
+longnv_16
+  rotate: false
+  xy: 567, 87
+  size: 134, 113
+  orig: 134, 113
+  offset: 0, 0
+  index: -1
+longnv_17
+  rotate: true
+  xy: 776, 93
+  size: 100, 130
+  orig: 100, 130
+  offset: 0, 0
+  index: -1
+longnv_18
+  rotate: true
+  xy: 976, 312
+  size: 57, 63
+  orig: 57, 63
+  offset: 0, 0
+  index: -1
+longnv_19
+  rotate: true
+  xy: 498, 331
+  size: 216, 97
+  orig: 216, 97
+  offset: 0, 0
+  index: -1
+longnv_2
+  rotate: true
+  xy: 786, 194
+  size: 135, 185
+  orig: 135, 185
+  offset: 0, 0
+  index: -1
+longnv_20
+  rotate: false
+  xy: 272, 280
+  size: 225, 267
+  orig: 225, 267
+  offset: 0, 0
+  index: -1
+longnv_21
+  rotate: true
+  xy: 758, 584
+  size: 234, 66
+  orig: 234, 66
+  offset: 0, 0
+  index: -1
+longnv_3
+  rotate: false
+  xy: 907, 71
+  size: 92, 122
+  orig: 92, 122
+  offset: 0, 0
+  index: -1
+longnv_4
+  rotate: true
+  xy: 1015, 668
+  size: 114, 55
+  orig: 114, 55
+  offset: 0, 0
+  index: -1
+longnv_5
+  rotate: false
+  xy: 543, 581
+  size: 214, 237
+  orig: 214, 237
+  offset: 0, 0
+  index: -1
+longnv_6
+  rotate: false
+  xy: 1015, 783
+  size: 51, 123
+  orig: 51, 123
+  offset: 0, 0
+  index: -1
+longnv_7
+  rotate: false
+  xy: 481, 37
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+longnv_8
+  rotate: false
+  xy: 1004, 994
+  size: 85, 95
+  orig: 85, 95
+  offset: 0, 0
+  index: -1
+longnv_9
+  rotate: true
+  xy: 976, 370
+  size: 149, 104
+  orig: 149, 104
+  offset: 0, 0
+  index: -1

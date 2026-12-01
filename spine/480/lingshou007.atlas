@@ -1,0 +1,76 @@
+
+lingshou007.png
+size: 424,424
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xlg_0
+  rotate: false
+  xy: 186, 277
+  size: 149, 99
+  orig: 149, 99
+  offset: 0, 0
+  index: -1
+xlg_1
+  rotate: false
+  xy: 108, 240
+  size: 76, 42
+  orig: 76, 42
+  offset: 0, 0
+  index: -1
+xlg_2
+  rotate: true
+  xy: 346, 332
+  size: 91, 77
+  orig: 91, 77
+  offset: 0, 0
+  index: -1
+xlg_3
+  rotate: false
+  xy: 1, 188
+  size: 106, 94
+  orig: 106, 94
+  offset: 0, 0
+  index: -1
+xlg_4
+  rotate: true
+  xy: 185, 208
+  size: 68, 89
+  orig: 68, 89
+  offset: 0, 0
+  index: -1
+xlg_5
+  rotate: false
+  xy: 1, 283
+  size: 184, 140
+  orig: 184, 140
+  offset: 0, 0
+  index: -1
+xlg_6
+  rotate: true
+  xy: 336, 280
+  size: 51, 86
+  orig: 51, 86
+  offset: 0, 0
+  index: -1
+xlg_7
+  rotate: true
+  xy: 336, 202
+  size: 77, 83
+  orig: 77, 83
+  offset: 0, 0
+  index: -1
+xlg_8
+  rotate: false
+  xy: 275, 195
+  size: 56, 81
+  orig: 56, 81
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 186, 377
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1

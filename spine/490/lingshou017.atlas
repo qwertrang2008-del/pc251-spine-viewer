@@ -1,0 +1,146 @@
+
+lingshou017.png
+size: 403,403
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sjc_0
+  rotate: false
+  xy: 138, 65
+  size: 70, 49
+  orig: 70, 49
+  offset: 0, 0
+  index: -1
+sjc_1
+  rotate: false
+  xy: 1, 81
+  size: 136, 159
+  orig: 136, 159
+  offset: 0, 0
+  index: -1
+sjc_10
+  rotate: false
+  xy: 209, 34
+  size: 67, 67
+  orig: 67, 67
+  offset: 0, 0
+  index: -1
+sjc_11
+  rotate: false
+  xy: 271, 292
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1
+sjc_12
+  rotate: false
+  xy: 138, 274
+  size: 132, 128
+  orig: 132, 128
+  offset: 0, 0
+  index: -1
+sjc_13
+  rotate: true
+  xy: 380, 368
+  size: 34, 18
+  orig: 34, 18
+  offset: 0, 0
+  index: -1
+sjc_14
+  rotate: false
+  xy: 366, 133
+  size: 29, 66
+  orig: 29, 66
+  offset: 0, 0
+  index: -1
+sjc_15
+  rotate: true
+  xy: 351, 65
+  size: 46, 36
+  orig: 46, 36
+  offset: 0, 0
+  index: -1
+sjc_16
+  rotate: false
+  xy: 363, 200
+  size: 39, 91
+  orig: 39, 91
+  offset: 0, 0
+  index: -1
+sjc_17
+  rotate: false
+  xy: 319, 112
+  size: 46, 58
+  orig: 46, 58
+  offset: 0, 0
+  index: -1
+sjc_18
+  rotate: false
+  xy: 212, 102
+  size: 59, 171
+  orig: 59, 171
+  offset: 0, 0
+  index: -1
+sjc_2
+  rotate: false
+  xy: 1, 241
+  size: 136, 161
+  orig: 136, 161
+  offset: 0, 0
+  index: -1
+sjc_3
+  rotate: false
+  xy: 314, 61
+  size: 36, 50
+  orig: 36, 50
+  offset: 0, 0
+  index: -1
+sjc_4
+  rotate: true
+  xy: 124, 27
+  size: 37, 77
+  orig: 37, 77
+  offset: 0, 0
+  index: -1
+sjc_5
+  rotate: false
+  xy: 272, 105
+  size: 37, 26
+  orig: 37, 26
+  offset: 0, 0
+  index: -1
+sjc_6
+  rotate: false
+  xy: 319, 171
+  size: 43, 120
+  orig: 43, 120
+  offset: 0, 0
+  index: -1
+sjc_7
+  rotate: true
+  xy: 277, 47
+  size: 57, 36
+  orig: 57, 36
+  offset: 0, 0
+  index: -1
+sjc_8
+  rotate: false
+  xy: 138, 115
+  size: 73, 158
+  orig: 73, 158
+  offset: 0, 0
+  index: -1
+sjc_9
+  rotate: false
+  xy: 1, 10
+  size: 122, 70
+  orig: 122, 70
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: true
+  xy: 272, 132
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1

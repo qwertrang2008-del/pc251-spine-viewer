@@ -1,0 +1,146 @@
+
+lingshou026.png
+size: 631,631
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuanniao_1
+  rotate: false
+  xy: 235, 5
+  size: 79, 139
+  orig: 79, 139
+  offset: 0, 0
+  index: -1
+xuanniao_10
+  rotate: false
+  xy: 1, 415
+  size: 255, 118
+  orig: 255, 118
+  offset: 0, 0
+  index: -1
+xuanniao_11
+  rotate: true
+  xy: 1, 3
+  size: 170, 73
+  orig: 170, 73
+  offset: 0, 0
+  index: -1
+xuanniao_12
+  rotate: false
+  xy: 1, 534
+  size: 339, 96
+  orig: 339, 96
+  offset: 0, 0
+  index: -1
+xuanniao_13
+  rotate: true
+  xy: 241, 174
+  size: 178, 98
+  orig: 178, 98
+  offset: 0, 0
+  index: -1
+xuanniao_14
+  rotate: false
+  xy: 75, 222
+  size: 161, 105
+  orig: 161, 105
+  offset: 0, 0
+  index: -1
+xuanniao_15
+  rotate: true
+  xy: 257, 353
+  size: 180, 82
+  orig: 180, 82
+  offset: 0, 0
+  index: -1
+xuanniao_16
+  rotate: true
+  xy: 577, 205
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1
+xuanniao_17
+  rotate: false
+  xy: 381, 9
+  size: 92, 65
+  orig: 92, 65
+  offset: 0, 0
+  index: -1
+xuanniao_18
+  rotate: false
+  xy: 381, 75
+  size: 147, 69
+  orig: 147, 69
+  offset: 0, 0
+  index: -1
+xuanniao_19
+  rotate: true
+  xy: 577, 365
+  size: 107, 52
+  orig: 107, 52
+  offset: 0, 0
+  index: -1
+xuanniao_2
+  rotate: true
+  xy: 341, 473
+  size: 157, 287
+  orig: 157, 287
+  offset: 0, 0
+  index: -1
+xuanniao_20
+  rotate: true
+  xy: 315, 27
+  size: 117, 65
+  orig: 117, 65
+  offset: 0, 0
+  index: -1
+xuanniao_21
+  rotate: true
+  xy: 75, 43
+  size: 178, 159
+  orig: 178, 159
+  offset: 0, 0
+  index: -1
+xuanniao_3
+  rotate: true
+  xy: 340, 145
+  size: 58, 206
+  orig: 58, 206
+  offset: 0, 0
+  index: -1
+xuanniao_4
+  rotate: true
+  xy: 340, 354
+  size: 118, 236
+  orig: 118, 236
+  offset: 0, 0
+  index: -1
+xuanniao_5
+  rotate: false
+  xy: 569, 27
+  size: 61, 177
+  orig: 61, 177
+  offset: 0, 0
+  index: -1
+xuanniao_6
+  rotate: false
+  xy: 340, 204
+  size: 228, 149
+  orig: 228, 149
+  offset: 0, 0
+  index: -1
+xuanniao_8
+  rotate: true
+  xy: 1, 177
+  size: 150, 58
+  orig: 150, 58
+  offset: 0, 0
+  index: -1
+xuanniao_9
+  rotate: false
+  xy: 1, 328
+  size: 239, 86
+  orig: 239, 86
+  offset: 0, 0
+  index: -1

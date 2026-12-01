@@ -1,0 +1,83 @@
+
+lingshou019.png
+size: 368,368
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biyan
+  rotate: false
+  xy: 193, 1
+  size: 29, 25
+  orig: 29, 25
+  offset: 0, 0
+  index: -1
+qugan
+  rotate: true
+  xy: 231, 208
+  size: 159, 126
+  orig: 159, 126
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1, 54
+  size: 151, 125
+  orig: 151, 125
+  offset: 0, 0
+  index: -1
+tui1
+  rotate: false
+  xy: 153, 13
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: false
+  xy: 290, 22
+  size: 58, 103
+  orig: 58, 103
+  offset: 0, 0
+  index: -1
+tui3
+  rotate: false
+  xy: 153, 94
+  size: 47, 85
+  orig: 47, 85
+  offset: 0, 0
+  index: -1
+tui4
+  rotate: false
+  xy: 193, 27
+  size: 26, 66
+  orig: 26, 66
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 1, 180
+  size: 229, 187
+  orig: 229, 187
+  offset: 0, 0
+  index: -1
+yy
+  rotate: true
+  xy: 231, 3
+  size: 204, 58
+  orig: 204, 58
+  offset: 0, 0
+  index: -1
+z1
+  rotate: false
+  xy: 290, 126
+  size: 60, 81
+  orig: 60, 81
+  offset: 0, 0
+  index: -1
+z2
+  rotate: true
+  xy: 1, 13
+  size: 40, 55
+  orig: 40, 55
+  offset: 0, 0
+  index: -1

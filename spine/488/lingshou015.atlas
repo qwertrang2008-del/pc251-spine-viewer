@@ -1,0 +1,76 @@
+
+lingshou015.png
+size: 401,401
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yingzi
+  rotate: false
+  xy: 164, 84
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1
+ymj_0
+  rotate: true
+  xy: 349, 214
+  size: 186, 43
+  orig: 186, 43
+  offset: 0, 0
+  index: -1
+ymj_1
+  rotate: false
+  xy: 164, 1
+  size: 111, 32
+  orig: 111, 32
+  offset: 0, 0
+  index: -1
+ymj_2
+  rotate: false
+  xy: 164, 34
+  size: 148, 49
+  orig: 148, 49
+  offset: 0, 0
+  index: -1
+ymj_3
+  rotate: true
+  xy: 349, 147
+  size: 66, 31
+  orig: 66, 31
+  offset: 0, 0
+  index: -1
+ymj_4
+  rotate: false
+  xy: 1, 5
+  size: 162, 161
+  orig: 162, 161
+  offset: 0, 0
+  index: -1
+ymj_5
+  rotate: false
+  xy: 324, 76
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1
+ymj_6
+  rotate: false
+  xy: 1, 167
+  size: 196, 233
+  orig: 196, 233
+  offset: 0, 0
+  index: -1
+ymj_7
+  rotate: false
+  xy: 313, 13
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+ymj_8
+  rotate: true
+  xy: 198, 131
+  size: 269, 150
+  orig: 269, 150
+  offset: 0, 0
+  index: -1

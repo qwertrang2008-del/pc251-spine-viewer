@@ -1,0 +1,139 @@
+
+lingshou008.png
+size: 418,418
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tbh_0
+  rotate: false
+  xy: 293, 242
+  size: 44, 57
+  orig: 44, 57
+  offset: 0, 0
+  index: -1
+tbh_1
+  rotate: true
+  xy: 372, 10
+  size: 57, 44
+  orig: 57, 44
+  offset: 0, 0
+  index: -1
+tbh_10
+  rotate: true
+  xy: 1, 1
+  size: 73, 102
+  orig: 73, 102
+  offset: 0, 0
+  index: -1
+tbh_11
+  rotate: true
+  xy: 281, 300
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+tbh_12
+  rotate: false
+  xy: 1, 238
+  size: 171, 179
+  orig: 171, 179
+  offset: 0, 0
+  index: -1
+tbh_13
+  rotate: true
+  xy: 242, 121
+  size: 59, 57
+  orig: 59, 57
+  offset: 0, 0
+  index: -1
+tbh_14
+  rotate: false
+  xy: 234, 238
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+tbh_15
+  rotate: false
+  xy: 104, 12
+  size: 58, 62
+  orig: 58, 62
+  offset: 0, 0
+  index: -1
+tbh_16
+  rotate: false
+  xy: 282, 181
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+tbh_17
+  rotate: false
+  xy: 1, 75
+  size: 143, 162
+  orig: 143, 162
+  offset: 0, 0
+  index: -1
+tbh_2
+  rotate: true
+  xy: 340, 273
+  size: 105, 76
+  orig: 105, 76
+  offset: 0, 0
+  index: -1
+tbh_3
+  rotate: true
+  xy: 173, 238
+  size: 52, 60
+  orig: 52, 60
+  offset: 0, 0
+  index: -1
+tbh_4
+  rotate: true
+  xy: 145, 105
+  size: 132, 96
+  orig: 132, 96
+  offset: 0, 0
+  index: -1
+tbh_5
+  rotate: true
+  xy: 338, 224
+  size: 48, 75
+  orig: 48, 75
+  offset: 0, 0
+  index: -1
+tbh_6
+  rotate: false
+  xy: 173, 291
+  size: 107, 126
+  orig: 107, 126
+  offset: 0, 0
+  index: -1
+tbh_7
+  rotate: true
+  xy: 300, 68
+  size: 112, 114
+  orig: 112, 114
+  offset: 0, 0
+  index: -1
+tbh_8
+  rotate: false
+  xy: 282, 9
+  size: 89, 58
+  orig: 89, 58
+  offset: 0, 0
+  index: -1
+tbh_9
+  rotate: true
+  xy: 163, 3
+  size: 101, 118
+  orig: 101, 118
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 282, 379
+  size: 130, 38
+  orig: 130, 38
+  offset: 0, 0
+  index: -1

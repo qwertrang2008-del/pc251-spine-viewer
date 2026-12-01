@@ -1,0 +1,97 @@
+
+skin_44.png
+size: 267,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bijin
+  rotate: true
+  xy: 213, 42
+  size: 45, 12
+  orig: 45, 12
+  offset: 0, 0
+  index: -1
+fah
+  rotate: true
+  xy: 92, 157
+  size: 22, 84
+  orig: 22, 84
+  offset: 0, 0
+  index: -1
+fs
+  rotate: true
+  xy: 1, 9
+  size: 41, 99
+  orig: 41, 99
+  offset: 0, 0
+  index: -1
+fucheng
+  rotate: true
+  xy: 1, 51
+  size: 100, 102
+  orig: 100, 102
+  offset: 0, 0
+  index: -1
+gongji_shou
+  rotate: false
+  xy: 104, 13
+  size: 79, 74
+  orig: 79, 74
+  offset: 0, 0
+  index: -1
+shen
+  rotate: true
+  xy: 92, 180
+  size: 86, 96
+  orig: 86, 96
+  offset: 0, 0
+  index: -1
+shou
+  rotate: true
+  xy: 189, 184
+  size: 82, 70
+  orig: 82, 70
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1, 152
+  size: 90, 114
+  orig: 90, 114
+  offset: 0, 0
+  index: -1
+tou_1
+  rotate: false
+  xy: 177, 88
+  size: 57, 91
+  orig: 57, 91
+  offset: 0, 0
+  index: -1
+yanjin
+  rotate: false
+  xy: 184, 22
+  size: 45, 15
+  orig: 45, 15
+  offset: 0, 0
+  index: -1
+ying
+  rotate: true
+  xy: 235, 79
+  size: 104, 29
+  orig: 104, 29
+  offset: 0, 0
+  index: -1
+yupei
+  rotate: true
+  xy: 226, 63
+  size: 15, 40
+  orig: 15, 40
+  offset: 0, 0
+  index: -1
+zuobih
+  rotate: false
+  xy: 184, 38
+  size: 28, 49
+  orig: 28, 49
+  offset: 0, 0
+  index: -1

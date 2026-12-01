@@ -1,0 +1,188 @@
+
+skin_110.png
+size: 396,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daji_10
+  rotate: true
+  xy: 152, 139
+  size: 49, 6
+  orig: 49, 6
+  offset: 0, 0
+  index: -1
+daji_11
+  rotate: true
+  xy: 1, 185
+  size: 36, 81
+  orig: 36, 81
+  offset: 0, 0
+  index: -1
+daji_12
+  rotate: false
+  xy: 96, 227
+  size: 67, 66
+  orig: 67, 66
+  offset: 0, 0
+  index: -1
+daji_14
+  rotate: true
+  xy: 317, 142
+  size: 19, 55
+  orig: 19, 55
+  offset: 0, 0
+  index: -1
+daji_15
+  rotate: false
+  xy: 1, 161
+  size: 49, 23
+  orig: 49, 23
+  offset: 0, 0
+  index: -1
+daji_16
+  rotate: false
+  xy: 320, 222
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+daji_17
+  rotate: false
+  xy: 92, 171
+  size: 30, 12
+  orig: 30, 12
+  offset: 0, 0
+  index: -1
+daji_18
+  rotate: true
+  xy: 152, 189
+  size: 37, 10
+  orig: 37, 10
+  offset: 0, 0
+  index: -1
+daji_19
+  rotate: true
+  xy: 317, 124
+  size: 17, 50
+  orig: 17, 50
+  offset: 0, 0
+  index: -1
+daji_20
+  rotate: true
+  xy: 1, 222
+  size: 44, 93
+  orig: 44, 93
+  offset: 0, 0
+  index: -1
+daji_21
+  rotate: true
+  xy: 317, 162
+  size: 59, 78
+  orig: 59, 78
+  offset: 0, 0
+  index: -1
+daji_22
+  rotate: true
+  xy: 35, 139
+  size: 21, 15
+  orig: 21, 15
+  offset: 0, 0
+  index: -1
+daji_23
+  rotate: true
+  xy: 164, 249
+  size: 146, 155
+  orig: 146, 155
+  offset: 0, 0
+  index: -1
+daji_24
+  rotate: false
+  xy: 51, 152
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+daji_25
+  rotate: false
+  xy: 1, 130
+  size: 33, 30
+  orig: 33, 30
+  offset: 0, 0
+  index: -1
+daji_26
+  rotate: false
+  xy: 1, 294
+  size: 162, 101
+  orig: 162, 101
+  offset: 0, 0
+  index: -1
+daji_27
+  rotate: true
+  xy: 123, 167
+  size: 16, 27
+  orig: 16, 27
+  offset: 0, 0
+  index: -1
+daji_28
+  rotate: false
+  xy: 1, 267
+  size: 94, 26
+  orig: 94, 26
+  offset: 0, 0
+  index: -1
+daji_3
+  rotate: true
+  xy: 254, 126
+  size: 60, 62
+  orig: 60, 62
+  offset: 0, 0
+  index: -1
+daji_4
+  rotate: true
+  xy: 320, 299
+  size: 96, 72
+  orig: 96, 72
+  offset: 0, 0
+  index: -1
+daji_5
+  rotate: false
+  xy: 95, 184
+  size: 56, 42
+  orig: 56, 42
+  offset: 0, 0
+  index: -1
+daji_6
+  rotate: false
+  xy: 373, 123
+  size: 22, 38
+  orig: 22, 38
+  offset: 0, 0
+  index: -1
+daji_7
+  rotate: false
+  xy: 164, 166
+  size: 89, 82
+  orig: 89, 82
+  offset: 0, 0
+  index: -1
+daji_8
+  rotate: false
+  xy: 122, 152
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+daji_9
+  rotate: true
+  xy: 92, 156
+  size: 14, 29
+  orig: 14, 29
+  offset: 0, 0
+  index: -1
+ef/enger1
+  rotate: false
+  xy: 254, 187
+  size: 62, 61
+  orig: 62, 61
+  offset: 0, 0
+  index: -1

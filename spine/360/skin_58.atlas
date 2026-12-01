@@ -1,0 +1,349 @@
+
+skin_58.png
+size: 681,681
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX0
+  rotate: false
+  xy: 614, 232
+  size: 46, 53
+  orig: 46, 53
+  offset: 0, 0
+  index: -1
+FX1
+  rotate: false
+  xy: 439, 10
+  size: 38, 30
+  orig: 38, 30
+  offset: 0, 0
+  index: -1
+FX10
+  rotate: true
+  xy: 169, 27
+  size: 68, 77
+  orig: 68, 77
+  offset: 0, 0
+  index: -1
+FX11
+  rotate: true
+  xy: 630, 608
+  size: 72, 48
+  orig: 72, 48
+  offset: 0, 0
+  index: -1
+FX12
+  rotate: false
+  xy: 565, 468
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+FX13
+  rotate: true
+  xy: 626, 465
+  size: 63, 49
+  orig: 63, 49
+  offset: 0, 0
+  index: -1
+FX14
+  rotate: true
+  xy: 512, 20
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+FX15
+  rotate: true
+  xy: 614, 286
+  size: 69, 64
+  orig: 69, 64
+  offset: 0, 0
+  index: -1
+FX16
+  rotate: false
+  xy: 241, 248
+  size: 50, 25
+  orig: 50, 25
+  offset: 0, 0
+  index: -1
+FX17
+  rotate: false
+  xy: 483, 466
+  size: 81, 26
+  orig: 81, 26
+  offset: 0, 0
+  index: -1
+FX18
+  rotate: false
+  xy: 189, 247
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+FX19
+  rotate: false
+  xy: 639, 369
+  size: 41, 95
+  orig: 41, 95
+  offset: 0, 0
+  index: -1
+FX2
+  rotate: true
+  xy: 341, 175
+  size: 98, 87
+  orig: 98, 87
+  offset: 0, 0
+  index: -1
+FX20
+  rotate: true
+  xy: 406, 128
+  size: 46, 37
+  orig: 46, 37
+  offset: 0, 0
+  index: -1
+FX21
+  rotate: true
+  xy: 449, 356
+  size: 108, 189
+  orig: 108, 189
+  offset: 0, 0
+  index: -1
+FX22
+  rotate: false
+  xy: 247, 2
+  size: 40, 93
+  orig: 40, 93
+  offset: 0, 0
+  index: -1
+FX23
+  rotate: true
+  xy: 121, 2
+  size: 51, 34
+  orig: 51, 34
+  offset: 0, 0
+  index: -1
+FX24
+  rotate: false
+  xy: 278, 465
+  size: 204, 215
+  orig: 204, 215
+  offset: 0, 0
+  index: -1
+FX25
+  rotate: false
+  xy: 292, 255
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+FX26
+  rotate: true
+  xy: 547, 507
+  size: 21, 17
+  orig: 21, 17
+  offset: 0, 0
+  index: -1
+FX27
+  rotate: false
+  xy: 313, 257
+  size: 26, 16
+  orig: 26, 16
+  offset: 0, 0
+  index: -1
+FX28
+  rotate: true
+  xy: 169, 247
+  size: 32, 19
+  orig: 32, 19
+  offset: 0, 0
+  index: -1
+FX29
+  rotate: false
+  xy: 288, 30
+  size: 51, 65
+  orig: 51, 65
+  offset: 0, 0
+  index: -1
+FX3
+  rotate: false
+  xy: 621, 109
+  size: 45, 49
+  orig: 45, 49
+  offset: 0, 0
+  index: -1
+FX30
+  rotate: true
+  xy: 62, 7
+  size: 46, 58
+  orig: 46, 58
+  offset: 0, 0
+  index: -1
+FX31
+  rotate: false
+  xy: 547, 529
+  size: 82, 151
+  orig: 82, 151
+  offset: 0, 0
+  index: -1
+FX32
+  rotate: false
+  xy: 649, 181
+  size: 30, 50
+  orig: 30, 50
+  offset: 0, 0
+  index: -1
+FX33
+  rotate: true
+  xy: 442, 41
+  size: 41, 69
+  orig: 41, 69
+  offset: 0, 0
+  index: -1
+FX34
+  rotate: false
+  xy: 614, 159
+  size: 34, 72
+  orig: 34, 72
+  offset: 0, 0
+  index: -1
+FX35
+  rotate: true
+  xy: 265, 349
+  size: 115, 183
+  orig: 115, 183
+  offset: 0, 0
+  index: -1
+FX36
+  rotate: false
+  xy: 446, 151
+  size: 167, 197
+  orig: 167, 197
+  offset: 0, 0
+  index: -1
+FX37
+  rotate: false
+  xy: 169, 96
+  size: 171, 150
+  orig: 171, 150
+  offset: 0, 0
+  index: -1
+FX38
+  rotate: false
+  xy: 1, 5
+  size: 60, 48
+  orig: 60, 48
+  offset: 0, 0
+  index: -1
+FX39
+  rotate: false
+  xy: 621, 62
+  size: 45, 46
+  orig: 45, 46
+  offset: 0, 0
+  index: -1
+FX4
+  rotate: true
+  xy: 547, 493
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+FX40
+  rotate: false
+  xy: 1, 554
+  size: 276, 126
+  orig: 276, 126
+  offset: 0, 0
+  index: -1
+FX41
+  rotate: true
+  xy: 630, 531
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1
+FX42
+  rotate: false
+  xy: 444, 83
+  size: 176, 67
+  orig: 176, 67
+  offset: 0, 0
+  index: -1
+FX43
+  rotate: true
+  xy: 1, 280
+  size: 273, 189
+  orig: 273, 189
+  offset: 0, 0
+  index: -1
+FX44
+  rotate: false
+  xy: 483, 493
+  size: 63, 187
+  orig: 63, 187
+  offset: 0, 0
+  index: -1
+FX45
+  rotate: false
+  xy: 1, 54
+  size: 167, 225
+  orig: 167, 225
+  offset: 0, 0
+  index: -1
+FX46
+  rotate: false
+  xy: 341, 25
+  size: 64, 149
+  orig: 64, 149
+  offset: 0, 0
+  index: -1
+FX47
+  rotate: false
+  xy: 191, 346
+  size: 73, 207
+  orig: 73, 207
+  offset: 0, 0
+  index: -1
+FX5
+  rotate: true
+  xy: 478, 5
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+FX6
+  rotate: true
+  xy: 406, 4
+  size: 64, 32
+  orig: 64, 32
+  offset: 0, 0
+  index: -1
+FX7
+  rotate: true
+  xy: 512, 50
+  size: 32, 58
+  orig: 32, 58
+  offset: 0, 0
+  index: -1
+FX8
+  rotate: true
+  xy: 571, 47
+  size: 35, 32
+  orig: 35, 32
+  offset: 0, 0
+  index: -1
+FX9
+  rotate: true
+  xy: 406, 69
+  size: 58, 35
+  orig: 58, 35
+  offset: 0, 0
+  index: -1
+YY
+  rotate: false
+  xy: 191, 274
+  size: 254, 71
+  orig: 254, 71
+  offset: 0, 0
+  index: -1

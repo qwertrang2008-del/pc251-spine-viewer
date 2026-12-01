@@ -1,0 +1,153 @@
+
+lingshou022.png
+size: 458,458
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baihu_0
+  rotate: true
+  xy: 199, 199
+  size: 143, 192
+  orig: 143, 192
+  offset: 0, 0
+  index: -1
+baihu_1
+  rotate: true
+  xy: 114, 229
+  size: 46, 84
+  orig: 46, 84
+  offset: 0, 0
+  index: -1
+baihu_10
+  rotate: true
+  xy: 388, 92
+  size: 74, 69
+  orig: 74, 69
+  offset: 0, 0
+  index: -1
+baihu_11
+  rotate: false
+  xy: 392, 215
+  size: 61, 76
+  orig: 61, 76
+  offset: 0, 0
+  index: -1
+baihu_12
+  rotate: true
+  xy: 392, 292
+  size: 50, 64
+  orig: 50, 64
+  offset: 0, 0
+  index: -1
+baihu_13
+  rotate: false
+  xy: 1, 276
+  size: 197, 116
+  orig: 197, 116
+  offset: 0, 0
+  index: -1
+baihu_14
+  rotate: true
+  xy: 175, 33
+  size: 133, 84
+  orig: 133, 84
+  offset: 0, 0
+  index: -1
+baihu_15
+  rotate: false
+  xy: 392, 167
+  size: 59, 47
+  orig: 59, 47
+  offset: 0, 0
+  index: -1
+baihu_16
+  rotate: true
+  xy: 344, 145
+  size: 53, 43
+  orig: 53, 43
+  offset: 0, 0
+  index: -1
+baihu_17
+  rotate: false
+  xy: 260, 7
+  size: 48, 51
+  orig: 48, 51
+  offset: 0, 0
+  index: -1
+baihu_18
+  rotate: false
+  xy: 388, 39
+  size: 66, 52
+  orig: 66, 52
+  offset: 0, 0
+  index: -1
+baihu_19
+  rotate: true
+  xy: 230, 343
+  size: 114, 213
+  orig: 114, 213
+  offset: 0, 0
+  index: -1
+baihu_2
+  rotate: false
+  xy: 344, 110
+  size: 35, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+baihu_20
+  rotate: false
+  xy: 1, 393
+  size: 228, 64
+  orig: 228, 64
+  offset: 0, 0
+  index: -1
+baihu_3
+  rotate: false
+  xy: 1, 173
+  size: 112, 102
+  orig: 112, 102
+  offset: 0, 0
+  index: -1
+baihu_4
+  rotate: false
+  xy: 1, 10
+  size: 173, 156
+  orig: 173, 156
+  offset: 0, 0
+  index: -1
+baihu_5
+  rotate: false
+  xy: 199, 358
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+baihu_6
+  rotate: true
+  xy: 114, 174
+  size: 54, 75
+  orig: 54, 75
+  offset: 0, 0
+  index: -1
+baihu_7
+  rotate: true
+  xy: 260, 62
+  size: 67, 76
+  orig: 67, 76
+  offset: 0, 0
+  index: -1
+baihu_8
+  rotate: false
+  xy: 260, 130
+  size: 83, 68
+  orig: 83, 68
+  offset: 0, 0
+  index: -1
+baihu_9
+  rotate: false
+  xy: 337, 59
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

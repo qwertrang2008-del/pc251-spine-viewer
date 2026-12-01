@@ -1,0 +1,83 @@
+
+lingshou004.png
+size: 387,387
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wcd_0
+  rotate: true
+  xy: 316, 36
+  size: 74, 63
+  orig: 74, 63
+  offset: 0, 0
+  index: -1
+wcd_1
+  rotate: true
+  xy: 358, 355
+  size: 31, 26
+  orig: 31, 26
+  offset: 0, 0
+  index: -1
+wcd_2
+  rotate: true
+  xy: 358, 313
+  size: 41, 21
+  orig: 41, 21
+  offset: 0, 0
+  index: -1
+wcd_3
+  rotate: false
+  xy: 234, 255
+  size: 123, 131
+  orig: 123, 131
+  offset: 0, 0
+  index: -1
+wcd_4
+  rotate: true
+  xy: 1, 45
+  size: 50, 81
+  orig: 50, 81
+  offset: 0, 0
+  index: -1
+wcd_5
+  rotate: true
+  xy: 234, 127
+  size: 127, 110
+  orig: 127, 110
+  offset: 0, 0
+  index: -1
+wcd_6
+  rotate: true
+  xy: 83, 47
+  size: 48, 84
+  orig: 48, 84
+  offset: 0, 0
+  index: -1
+wcd_7
+  rotate: false
+  xy: 195, 17
+  size: 120, 109
+  orig: 120, 109
+  offset: 0, 0
+  index: -1
+wcd_8
+  rotate: false
+  xy: 1, 203
+  size: 232, 183
+  orig: 232, 183
+  offset: 0, 0
+  index: -1
+wcd_9
+  rotate: true
+  xy: 1, 96
+  size: 106, 193
+  orig: 106, 193
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: true
+  xy: 345, 111
+  size: 143, 41
+  orig: 143, 41
+  offset: 0, 0
+  index: -1

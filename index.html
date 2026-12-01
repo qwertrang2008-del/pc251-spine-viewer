@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1,472 PC251 Spine — Danh Sách &amp; Trình Xem WebGL Đa Phiên Bản</title>
+  <meta name="description" content="Tra cứu toàn bộ 1,472 tài nguyên Spine 2D (Spine 2.1.27, 3.8, 4.1.24, 4.2.11) gồm Dragon Ball, VLT, Tiên Hiệp, Linh Thú, Boss &amp; Vĩ Thú, Tam Quốc, Tây Du, SG441 và 679 hiệu ứng kỹ năng kèm phát animation WebGL trực tiếp." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5l2.35 5.45 5.9.55-4.45 3.9 1.32 5.78L12 15.15l-5.12 3.03 1.32-5.78-4.45-3.9 5.9-.55L12 2.5z' fill='%23e11d48' stroke='%23191815' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='11.2' r='2.2' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5l2.35 5.45 5.9.55-4.45 3.9 1.32 5.78L12 15.15l-5.12 3.03 1.32-5.78-4.45-3.9 5.9-.55L12 2.5z" fill="#e11d48" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <circle cx="12" cy="11.2" r="2.2" fill="#ffffff" />
+          </svg>
+        </span>
+        <div>
+          <h1 class="brand-title">1,472 PC251 — Spine Archive</h1>
+          <p class="brand-sub">793 Nhân vật &amp; Boss · 679 Kỹ năng FX · Spine 2.1 / 3.8 / 4.1 / 4.2 WebGL</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="btn btn-secondary" href="spine_list.csv" download="pc251_spine_list.csv">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Tải CSV
+        </a>
+        <a class="btn btn-secondary" href="spine_list.json" download="pc251_spine_list.json">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Tải JSON
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="toolbar" aria-label="Bộ lọc và tìm kiếm">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Tìm theo tên (Broly, Goku, Tào Tháo, Tây Du), mã ID, đường dẫn hoặc animation (attack, skill, stand)..."
+            autocomplete="off"
+          />
+          <button id="clear-search" class="clear-btn" type="button" title="Xóa tìm kiếm" hidden>&times;</button>
+        </div>
+
+        <div class="controls-right">
+          <select id="version-filter" class="select-control" aria-label="Lọc phiên bản Spine">
+            <option value="all">Mọi Spine ver</option>
+            <option value="2.1">Spine 2.1.27 (667)</option>
+            <option value="3.8">Spine 3.8 (376)</option>
+            <option value="4.1">Spine 4.1.24 (356)</option>
+            <option value="4.2">Spine 4.2.11 (73)</option>
+          </select>
+
+          <select id="feature-filter" class="select-control" aria-label="Lọc nhanh">
+            <option value="all">Tất cả mục</option>
+            <option value="characters">Chỉ nhân vật / Boss</option>
+            <option value="effects">Chỉ hiệu ứng Kỹ năng (FX)</option>
+            <option value="linked">Có liên kết nhân vật / skill</option>
+            <option value="many-anims">Từ 5 animation trở lên</option>
+            <option value="multi-page">Nhiều trang texture</option>
+          </select>
+
+          <select id="sort-select" class="select-control" aria-label="Sắp xếp">
+            <option value="index">Mặc định (Danh mục)</option>
+            <option value="name">Tên A–Z</option>
+            <option value="anims">Nhiều Animation nhất</option>
+            <option value="bones">Nhiều Xương nhất</option>
+          </select>
+
+          <div class="view-toggle" role="group" aria-label="Chế độ hiển thị">
+            <button id="view-grid-btn" class="view-btn active" type="button" title="Dạng lưới">Lưới</button>
+            <button id="view-table-btn" class="view-btn" type="button" title="Dạng bảng">Bảng</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cat-strip-wrap">
+        <div id="cat-tabs" class="cat-strip" role="tablist" aria-label="Danh mục Spine"></div>
+        <span id="result-count" class="result-count">Đang tải...</span>
+      </div>
+    </section>
+
+    <section id="grid-container" class="spine-grid" aria-live="polite"></section>
+
+    <section id="table-container" class="table-wrap" hidden>
+      <table class="spine-table">
+        <thead>
+          <tr>
+            <th>Ảnh</th>
+            <th>STT</th>
+            <th>Tên / Mã Spine</th>
+            <th>Danh mục</th>
+            <th>Version</th>
+            <th>Animations</th>
+            <th>Xương / Slot</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </section>
+
+    <div id="load-more-wrap" class="load-more-wrap" hidden>
+      <button id="load-more-btn" class="btn btn-secondary" type="button">Hiển thị thêm</button>
+    </div>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">Không tìm thấy tài nguyên Spine phù hợp</p>
+      <p class="empty-desc">Thử từ khóa khác hoặc đặt lại bộ lọc danh mục / phiên bản.</p>
+      <button id="reset-filters-btn" class="btn btn-primary" type="button">Đặt lại bộ lọc</button>
+    </div>
+  </main>
+
+  <div id="inspector-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span id="modal-index" class="idx-badge">#0001</span>
+          <div>
+            <h2 id="modal-title" class="modal-title">Spine Title</h2>
+            <p id="modal-subtitle" class="modal-subtitle">id · Danh mục · Spine 4.1.24</p>
+          </div>
+        </div>
+        <div class="modal-nav">
+          <button id="prev-btn" class="icon-btn" type="button" title="Mục trước (←)">←</button>
+          <button id="next-btn" class="icon-btn" type="button" title="Mục tiếp theo (→)">→</button>
+          <button id="close-modal-btn" class="icon-btn" type="button" title="Đóng (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="stage-column">
+          <div id="stage-box" class="stage-box bg-light">
+            <canvas id="spine-canvas-38" class="spine-canvas" hidden></canvas>
+            <canvas id="spine-canvas-41" class="spine-canvas" hidden></canvas>
+            <canvas id="spine-canvas-42" class="spine-canvas" hidden></canvas>
+            <img id="fallback-thumb" class="fallback-thumb" alt="" hidden />
+            <div id="stage-status" class="stage-status" hidden>Đang tải Spine...</div>
+
+            <div class="stage-overlay-top">
+              <div class="bg-switcher" role="group" aria-label="Nền sân khấu">
+                <button class="bg-dot active" data-bg="bg-light" type="button" title="Nền sáng">Sáng</button>
+                <button class="bg-dot" data-bg="bg-checker" type="button" title="Nền caro">Caro</button>
+                <button class="bg-dot" data-bg="bg-dark" type="button" title="Nền tối">Tối</button>
+              </div>
+              <div class="stage-tools">
+                <button id="flip-x-btn" class="mini-btn" type="button" title="Lật ngang nhân vật">Lật</button>
+                <button id="snapshot-btn" class="mini-btn" type="button" title="Tải ảnh khung hình hiện tại (PNG)">Chụp PNG</button>
+                <button id="fit-view-btn" class="mini-btn" type="button" title="Căn giữa lại">Căn giữa</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="playback-bar">
+            <button id="play-pause-btn" class="btn btn-primary btn-sm" type="button">Tạm dừng</button>
+            <label class="speed-control">
+              <span>Tốc độ</span>
+              <input id="speed-range" type="range" min="0.25" max="2" step="0.25" value="1" />
+              <span id="speed-readout" class="mono">1.00x</span>
+            </label>
+            <label class="checkbox-control">
+              <input id="loop-toggle" type="checkbox" checked />
+              <span>Lặp</span>
+            </label>
+            <label class="checkbox-control">
+              <input id="debug-bones-toggle" type="checkbox" />
+              <span>Khung xương</span>
+            </label>
+            <label class="checkbox-control">
+              <input id="pma-toggle" type="checkbox" />
+              <span>PMA</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="info-column">
+          <div class="info-section">
+            <h3 class="section-label">Animations (<span id="anim-count">0</span>)</h3>
+            <div id="anim-list" class="anim-pills"></div>
+          </div>
+
+          <div id="skin-section" class="info-section" hidden>
+            <h3 class="section-label">Skins (<span id="skin-count">0</span>)</h3>
+            <div id="skin-list" class="anim-pills"></div>
+          </div>
+
+          <div id="related-section" class="info-section" hidden>
+            <h3 class="section-label">Liên kết nhân vật / kỹ năng (<span id="related-count">0</span>)</h3>
+            <div id="related-list" class="related-pills"></div>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-label">Thông tin tài nguyên</h3>
+            <dl class="meta-list">
+              <div class="meta-row">
+                <dt>Danh mục</dt>
+                <dd id="meta-category">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Spine Ver</dt>
+                <dd id="meta-version" class="mono">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Mã / ID</dt>
+                <dd id="meta-id" class="mono wrap-anywhere">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Item / App</dt>
+                <dd id="meta-item-id" class="mono wrap-anywhere">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Đường dẫn</dt>
+                <dd id="meta-path" class="mono wrap-anywhere">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Xương / Slot</dt>
+                <dd id="meta-stats" class="mono">-</dd>
+              </div>
+            </dl>
+
+            <div id="download-row" class="download-row"></div>
+          </div>
+
+          <div class="info-section preview-thumb-row">
+            <img id="modal-static-thumb" src="" alt="" />
+            <div class="preview-thumb-note">
+              <strong>Ảnh xem trước tĩnh</strong>
+              <span id="meta-thumb-name" class="mono wrap-anywhere"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-version Spine WebGL Runtimes (3.8 + 2.1 loader, 4.1, 4.2) -->
+  <script src="vendor/spine-webgl-3.8.js"></script>
+  <script src="vendor/spine-21-loader.js"></script>
+  <script>window.SPINE_RUNTIMES = { "3.8": window.spine };</script>
+  <script src="vendor/spine-webgl-4.1.min.js"></script>
+  <script>window.SPINE_RUNTIMES["4.1"] = window.spine;</script>
+  <script src="vendor/spine-webgl-4.2.min.js"></script>
+  <script>window.SPINE_RUNTIMES["4.2"] = window.spine;</script>
+  <script src="app.js"></script>
+</body>
+</html>

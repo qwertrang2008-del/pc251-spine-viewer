@@ -1,0 +1,41 @@
+
+skill03_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/skill03_zidan_00027
+  rotate: false
+  xy: 197, 2
+  size: 184, 74
+  orig: 300, 90
+  offset: 90, 8
+  index: -1
+skill03/skill03_zidan_00013
+  rotate: false
+  xy: 383, 2
+  size: 108, 57
+  orig: 300, 90
+  offset: 25, 18
+  index: -1
+skill03/skill03_zidan_00015
+  rotate: false
+  xy: 2, 80
+  size: 184, 73
+  orig: 300, 90
+  offset: 20, 7
+  index: -1
+skill03/skill03_zidan_00014
+  rotate: false
+  xy: 188, 80
+  size: 137, 68
+  orig: 300, 90
+  offset: 19, 11
+  index: -1
+skill03/skill03_zidan_00016
+  rotate: false
+  xy: 2, 2
+  size: 193, 76
+  orig: 300, 90
+  offset: 26, 5
+  index: -1

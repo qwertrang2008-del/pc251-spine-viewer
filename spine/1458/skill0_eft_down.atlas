@@ -1,0 +1,47 @@
+
+skill0_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/sui_00027
+  rotate: false
+  xy: 361, 2
+  size: 57, 71
+  orig: 90, 90
+  offset: 16, 8
+  index: -1
+skill0/dian_00064
+  rotate: false
+  xy: 2, 119
+  size: 331, 98
+  orig: 360, 123
+  offset: 22, 8
+  index: -1
+skill0/kuosan_00064
+  rotate: false
+  xy: 2, 2
+  size: 357, 115
+  orig: 360, 123
+  offset: 0, 0
+  index: -1
+skill0/sp_00027
+  rotate: false
+  xy: 420, 2
+  size: 39, 31
+  orig: 90, 90
+  offset: 24, 31
+  index: -1
+
+skill0_eft_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/dilie_00049
+  rotate: false
+  xy: 2, 2
+  size: 234, 45
+  orig: 270, 45
+  offset: 17, 0
+  index: -1

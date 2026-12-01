@@ -1,0 +1,55 @@
+
+skill3_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3tx0001
+  rotate: false
+  xy: 2, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+images/skill3tx0002
+  rotate: false
+  xy: 156, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+images/skill3tx0003
+  rotate: false
+  xy: 310, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+images/skill3tx0004
+  rotate: false
+  xy: 464, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+images/skill3tx0005
+  rotate: false
+  xy: 618, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+images/skill3tx0006
+  rotate: false
+  xy: 772, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+images/skill3tx0007
+  rotate: false
+  xy: 2, 156
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1

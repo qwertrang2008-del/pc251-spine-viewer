@@ -1,0 +1,27 @@
+
+skill0_buff_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/xian_00043
+  rotate: false
+  xy: 179, 2
+  size: 124, 161
+  orig: 206, 206
+  offset: 75, 32
+  index: -1
+skill0/xing_00043
+  rotate: false
+  xy: 305, 2
+  size: 21, 20
+  orig: 35, 35
+  offset: 8, 6
+  index: -1
+skill0/qiu_00046
+  rotate: true
+  xy: 2, 2
+  size: 173, 175
+  orig: 182, 182
+  offset: 1, 1
+  index: -1

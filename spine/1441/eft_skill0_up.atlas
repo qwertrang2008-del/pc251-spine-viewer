@@ -1,0 +1,138 @@
+
+eft_skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/qiang_00019
+  rotate: false
+  xy: 299, 344
+  size: 260, 102
+  orig: 260, 102
+  offset: 0, 0
+  index: -1
+skill0/shitou
+  rotate: false
+  xy: 948, 2
+  size: 38, 62
+  orig: 70, 107
+  offset: 18, 22
+  index: -1
+skill0/lr00001_0000000003
+  rotate: false
+  xy: 2, 2
+  size: 347, 340
+  orig: 358, 358
+  offset: 5, 3
+  index: -1
+skill0/jian_0001903
+  rotate: false
+  xy: 819, 344
+  size: 189, 98
+  orig: 256, 98
+  offset: 0, 0
+  index: -1
+skill0/jian_00019
+  rotate: false
+  xy: 561, 344
+  size: 256, 98
+  orig: 256, 98
+  offset: 0, 0
+  index: -1
+skill0/tga_l_po031_00000
+  rotate: false
+  xy: 351, 192
+  size: 170, 111
+  orig: 179, 111
+  offset: 0, 0
+  index: -1
+skill0/kuoshan0002
+  rotate: false
+  xy: 159, 344
+  size: 138, 103
+  orig: 210, 139
+  offset: 34, 14
+  index: -1
+skill0/kuoshanwang_00011
+  rotate: false
+  xy: 589, 2
+  size: 156, 154
+  orig: 175, 175
+  offset: 8, 8
+  index: -1
+skill0/kuoshan0005
+  rotate: true
+  xy: 589, 158
+  size: 181, 130
+  orig: 210, 139
+  offset: 13, 9
+  index: -1
+skill0/kuoshan0004
+  rotate: false
+  xy: 747, 139
+  size: 181, 130
+  orig: 210, 139
+  offset: 13, 9
+  index: -1
+skill0/kuoshan0006
+  rotate: false
+  xy: 747, 2
+  size: 199, 135
+  orig: 210, 139
+  offset: 4, 4
+  index: -1
+skill0/kuoshan0003
+  rotate: false
+  xy: 2, 344
+  size: 155, 110
+  orig: 210, 139
+  offset: 27, 11
+  index: -1
+skill0/Comp 2_00000
+  rotate: false
+  xy: 351, 2
+  size: 236, 188
+  orig: 280, 280
+  offset: 21, 52
+  index: -1
+
+eft_skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/suduxian0023
+  rotate: true
+  xy: 133, 100
+  size: 63, 253
+  orig: 63, 253
+  offset: 0, 0
+  index: -1
+skill0/qiang_0001904
+  rotate: false
+  xy: 278, 2
+  size: 213, 92
+  orig: 260, 102
+  offset: 0, 10
+  index: -1
+skill0/dao_0001902
+  rotate: false
+  xy: 2, 100
+  size: 129, 91
+  orig: 148, 96
+  offset: 0, 5
+  index: -1
+skill0/dao_00019
+  rotate: false
+  xy: 2, 2
+  size: 148, 96
+  orig: 148, 96
+  offset: 0, 0
+  index: -1
+skill0/kuoshan0001
+  rotate: false
+  xy: 152, 2
+  size: 124, 95
+  orig: 210, 139
+  offset: 41, 15
+  index: -1

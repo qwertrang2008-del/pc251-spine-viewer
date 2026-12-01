@@ -1,0 +1,48 @@
+
+eft_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill1/baodian0001
+  rotate: true
+  xy: 131, 2
+  size: 116, 176
+  orig: 127, 216
+  offset: 3, 30
+  index: -1
+images/effect/skill1/sj10005
+  rotate: false
+  xy: 309, 2
+  size: 99, 107
+  orig: 133, 136
+  offset: 12, 18
+  index: -1
+images/effect/skill1/sj10004
+  rotate: true
+  xy: 120, 125
+  size: 89, 117
+  orig: 133, 136
+  offset: 17, 8
+  index: -1
+images/effect/skill1/sj10001
+  rotate: false
+  xy: 410, 2
+  size: 88, 99
+  orig: 133, 136
+  offset: 20, 23
+  index: -1
+images/effect/skill1/sj10002
+  rotate: false
+  xy: 2, 2
+  size: 127, 121
+  orig: 133, 136
+  offset: 1, 4
+  index: -1
+images/effect/skill1/sj10003
+  rotate: true
+  xy: 2, 125
+  size: 98, 116
+  orig: 133, 136
+  offset: 16, 9
+  index: -1

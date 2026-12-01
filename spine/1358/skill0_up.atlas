@@ -1,0 +1,61 @@
+
+skill0_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lasi_00011
+  rotate: true
+  xy: 2, 171
+  size: 76, 143
+  orig: 120, 160
+  offset: 20, 2
+  index: -1
+hong
+  rotate: false
+  xy: 418, 2
+  size: 85, 85
+  orig: 102, 102
+  offset: 9, 8
+  index: -1
+guangshu_00005
+  rotate: true
+  xy: 2, 2
+  size: 167, 302
+  orig: 201, 320
+  offset: 18, 9
+  index: -1
+guangzhu_00011
+  rotate: false
+  xy: 306, 2
+  size: 110, 125
+  orig: 120, 160
+  offset: 4, 12
+  index: -1
+
+skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 231, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+baoqi001_00011
+  rotate: false
+  xy: 2, 2
+  size: 227, 160
+  orig: 240, 160
+  offset: 12, 0
+  index: -1
+cabalmain0826_00000
+  rotate: false
+  xy: 335, 2
+  size: 98, 95
+  orig: 102, 102
+  offset: 1, 5
+  index: -1

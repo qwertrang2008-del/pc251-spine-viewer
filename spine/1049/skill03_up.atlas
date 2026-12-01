@@ -1,0 +1,152 @@
+
+skill03_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill05/eft_00007
+  rotate: false
+  xy: 508, 237
+  size: 248, 216
+  orig: 280, 280
+  offset: 0, 8
+  index: -1
+skill05/kuoshan01_00001
+  rotate: false
+  xy: 982, 237
+  size: 40, 118
+  orig: 80, 164
+  offset: 16, 19
+  index: -1
+skill05/eft_00008
+  rotate: false
+  xy: 2, 2
+  size: 262, 233
+  orig: 280, 280
+  offset: 0, 7
+  index: -1
+skill05/eft_00009
+  rotate: false
+  xy: 2, 237
+  size: 273, 227
+  orig: 280, 280
+  offset: 0, 19
+  index: -1
+skill02/xiaodian
+  rotate: true
+  xy: 982, 357
+  size: 69, 21
+  orig: 80, 24
+  offset: 5, 3
+  index: -1
+skill05/eft_00013
+  rotate: false
+  xy: 277, 237
+  size: 229, 217
+  orig: 280, 280
+  offset: 51, 29
+  index: -1
+skill05/eft_00012
+  rotate: true
+  xy: 548, 2
+  size: 228, 233
+  orig: 280, 280
+  offset: 50, 32
+  index: -1
+skill05/eft_00011
+  rotate: false
+  xy: 783, 2
+  size: 230, 227
+  orig: 280, 280
+  offset: 50, 32
+  index: -1
+skill05/eft_00010
+  rotate: false
+  xy: 266, 2
+  size: 280, 228
+  orig: 280, 280
+  offset: 0, 21
+  index: -1
+skill05/eft_00006
+  rotate: false
+  xy: 758, 237
+  size: 222, 214
+  orig: 280, 280
+  offset: 0, 10
+  index: -1
+
+skill03_up_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill05/guangshu_00007
+  rotate: false
+  xy: 127, 217
+  size: 280, 77
+  orig: 280, 96
+  offset: 0, 5
+  index: -1
+skill0/xingxing
+  rotate: false
+  xy: 907, 124
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+skill05/suidian_00002
+  rotate: true
+  xy: 547, 2
+  size: 130, 150
+  orig: 200, 200
+  offset: 60, 27
+  index: -1
+skill05/suidian_00003
+  rotate: true
+  xy: 381, 2
+  size: 133, 164
+  orig: 200, 200
+  offset: 57, 18
+  index: -1
+skill05/suidian_00000
+  rotate: false
+  xy: 699, 132
+  size: 110, 72
+  orig: 200, 200
+  offset: 69, 43
+  index: -1
+skill05/suidian_00001
+  rotate: true
+  xy: 2, 217
+  size: 121, 123
+  orig: 200, 200
+  offset: 64, 49
+  index: -1
+skill05/suidian_00004
+  rotate: false
+  xy: 243, 2
+  size: 136, 153
+  orig: 200, 200
+  offset: 54, 29
+  index: -1
+skill05/guangbo_00009
+  rotate: false
+  xy: 2, 2
+  size: 239, 213
+  orig: 240, 240
+  offset: 0, 8
+  index: -1
+skill0/shizijing_00017
+  rotate: true
+  xy: 907, 2
+  size: 120, 116
+  orig: 120, 120
+  offset: 0, 2
+  index: -1
+skill05/eft_00014
+  rotate: true
+  xy: 699, 2
+  size: 128, 206
+  orig: 280, 280
+  offset: 110, 24
+  index: -1

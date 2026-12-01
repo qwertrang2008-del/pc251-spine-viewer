@@ -1,0 +1,67 @@
+
+skill0_eft_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/guangxian_00012
+  rotate: false
+  xy: 2, 150
+  size: 480, 64
+  orig: 480, 64
+  offset: 0, 0
+  index: -1
+effect/skill0/shouji_00036
+  rotate: false
+  xy: 384, 2
+  size: 97, 96
+  orig: 162, 198
+  offset: 32, 55
+  index: -1
+effect/skill0/shouji_00034
+  rotate: true
+  xy: 2, 2
+  size: 146, 191
+  orig: 162, 198
+  offset: 9, 3
+  index: -1
+effect/skill0/shouji_00035
+  rotate: true
+  xy: 195, 2
+  size: 146, 187
+  orig: 162, 198
+  offset: 9, 4
+  index: -1
+
+skill0_eft_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/shouji_00032
+  rotate: true
+  xy: 2, 2
+  size: 144, 196
+  orig: 162, 198
+  offset: 9, 0
+  index: -1
+effect/skill0/shouji_00033
+  rotate: true
+  xy: 200, 2
+  size: 143, 195
+  orig: 162, 198
+  offset: 9, 1
+  index: -1
+
+skill0_eft_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/shouji_00031
+  rotate: true
+  xy: 2, 2
+  size: 120, 187
+  orig: 162, 198
+  offset: 9, 0
+  index: -1

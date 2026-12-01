@@ -1,0 +1,62 @@
+
+skill2_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02_boom/skill2_huishou_00016
+  rotate: true
+  xy: 446, 2
+  size: 76, 40
+  orig: 120, 96
+  offset: 21, 46
+  index: -1
+skill02_boom/skill2_huishou_00014
+  rotate: false
+  xy: 225, 2
+  size: 106, 78
+  orig: 120, 96
+  offset: 6, 10
+  index: -1
+skill02_boom/skill2_huishou_00015
+  rotate: false
+  xy: 191, 84
+  size: 93, 61
+  orig: 120, 96
+  offset: 17, 27
+  index: -1
+skill02_boom/skill2_huishou_00012
+  rotate: false
+  xy: 2, 2
+  size: 111, 80
+  orig: 120, 96
+  offset: 4, 5
+  index: -1
+skill02_boom/skill2_huishou_00013
+  rotate: false
+  xy: 115, 2
+  size: 108, 78
+  orig: 120, 96
+  offset: 6, 7
+  index: -1
+skill02_boom/skill2_huishou_00010
+  rotate: false
+  xy: 78, 84
+  size: 111, 72
+  orig: 120, 96
+  offset: 5, 6
+  index: -1
+skill02_boom/skill2_huishou_00011
+  rotate: false
+  xy: 333, 2
+  size: 111, 76
+  orig: 120, 96
+  offset: 4, 5
+  index: -1
+skill02_boom/Effects_Textures02009
+  rotate: true
+  xy: 2, 84
+  size: 72, 74
+  orig: 77, 77
+  offset: 2, 3
+  index: -1

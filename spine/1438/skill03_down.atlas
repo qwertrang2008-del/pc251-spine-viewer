@@ -1,0 +1,117 @@
+
+skill03_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/guangquan_a
+  rotate: false
+  xy: 2, 2
+  size: 175, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1
+skill03/dibanxuli_00006
+  rotate: false
+  xy: 410, 179
+  size: 95, 55
+  orig: 144, 75
+  offset: 25, 18
+  index: -1
+skill03/dibanxuli_00002
+  rotate: false
+  xy: 280, 179
+  size: 128, 67
+  orig: 144, 75
+  offset: 8, 8
+  index: -1
+skill03/dibanxuli_00001
+  rotate: false
+  xy: 145, 179
+  size: 133, 71
+  orig: 144, 75
+  offset: 4, 4
+  index: -1
+skill03/dibanxuli_00000
+  rotate: false
+  xy: 2, 179
+  size: 141, 71
+  orig: 144, 75
+  offset: 1, 4
+  index: -1
+skill0/baodian_00000
+  rotate: false
+  xy: 340, 2
+  size: 157, 150
+  orig: 210, 189
+  offset: 6, 1
+  index: -1
+skill02/guangdian_00000
+  rotate: false
+  xy: 179, 2
+  size: 159, 161
+  orig: 179, 179
+  offset: 9, 8
+  index: -1
+
+skill03_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/dibanxuli_00009
+  rotate: false
+  xy: 439, 46
+  size: 55, 37
+  orig: 144, 75
+  offset: 44, 28
+  index: -1
+skill03/dilie030003
+  rotate: false
+  xy: 2, 2
+  size: 202, 97
+  orig: 202, 97
+  offset: 0, 0
+  index: -1
+skill03/dibanxuli_00007
+  rotate: false
+  xy: 107, 101
+  size: 80, 50
+  orig: 144, 75
+  offset: 32, 21
+  index: -1
+skill03/dibanxuli_00010
+  rotate: false
+  xy: 326, 66
+  size: 42, 30
+  orig: 144, 75
+  offset: 50, 32
+  index: -1
+skill03/dibanxuli_00005
+  rotate: false
+  xy: 2, 101
+  size: 103, 60
+  orig: 144, 75
+  offset: 21, 14
+  index: -1
+skill03/dibanxuli_00004
+  rotate: false
+  xy: 326, 2
+  size: 111, 62
+  orig: 144, 75
+  offset: 16, 13
+  index: -1
+skill03/dibanxuli_00003
+  rotate: false
+  xy: 206, 2
+  size: 118, 64
+  orig: 144, 75
+  offset: 13, 11
+  index: -1
+skill03/dibanxuli_00008
+  rotate: false
+  xy: 439, 2
+  size: 67, 42
+  orig: 144, 75
+  offset: 37, 26
+  index: -1

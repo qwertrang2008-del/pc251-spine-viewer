@@ -1,0 +1,34 @@
+
+skill02_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/shitou
+  rotate: true
+  xy: 293, 2
+  size: 88, 120
+  orig: 100, 153
+  offset: 7, 8
+  index: -1
+skill2/kuosan_00017
+  rotate: false
+  xy: 252, 109
+  size: 233, 59
+  orig: 250, 100
+  offset: 0, 19
+  index: -1
+skill2/dilie_00017
+  rotate: false
+  xy: 2, 2
+  size: 289, 105
+  orig: 300, 120
+  offset: 5, 7
+  index: -1
+skill2/guangquan_00017
+  rotate: false
+  xy: 2, 109
+  size: 248, 63
+  orig: 250, 100
+  offset: 0, 15
+  index: -1

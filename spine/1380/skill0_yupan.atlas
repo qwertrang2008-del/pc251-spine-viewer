@@ -1,0 +1,33 @@
+
+skill0_yupan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0_2/zhunxin_00000_a
+  rotate: false
+  xy: 255, 2
+  size: 251, 251
+  orig: 256, 256
+  offset: 2, 3
+  index: -1
+images/skill0_2/zhunxin_00000003
+  rotate: false
+  xy: 2, 2
+  size: 251, 251
+  orig: 256, 256
+  offset: 2, 3
+  index: -1
+
+skill0_yupan_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0_2/dian
+  rotate: false
+  xy: 2, 2
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,145 @@
+
+skill04_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill02/cengtu_00013
+  rotate: false
+  xy: 816, 244
+  size: 84, 55
+  orig: 135, 105
+  offset: 15, 19
+  index: -1
+effect/skill02/baodian_00000
+  rotate: true
+  xy: 294, 244
+  size: 159, 261
+  orig: 216, 270
+  offset: 26, 5
+  index: -1
+effect/skill02/daoguang_00013
+  rotate: false
+  xy: 751, 2
+  size: 222, 196
+  orig: 306, 270
+  offset: 0, 57
+  index: -1
+effect/skill02/baodian_00002
+  rotate: true
+  xy: 557, 244
+  size: 158, 257
+  orig: 216, 270
+  offset: 27, 9
+  index: -1
+effect/skill02/daoguang_00015
+  rotate: false
+  xy: 247, 2
+  size: 257, 238
+  orig: 306, 270
+  offset: 49, 16
+  index: -1
+effect/skill02/daoguang_00014
+  rotate: false
+  xy: 2, 244
+  size: 290, 206
+  orig: 306, 270
+  offset: 16, 48
+  index: -1
+effect/skill02/daoguang_00017
+  rotate: false
+  xy: 506, 2
+  size: 243, 229
+  orig: 306, 270
+  offset: 63, 16
+  index: -1
+effect/skill02/daoguang_00016
+  rotate: false
+  xy: 2, 2
+  size: 243, 240
+  orig: 306, 270
+  offset: 63, 16
+  index: -1
+effect/skill02/cengtu_00019
+  rotate: false
+  xy: 902, 301
+  size: 88, 55
+  orig: 135, 105
+  offset: 17, 22
+  index: -1
+effect/skill02/cengtu_00018
+  rotate: false
+  xy: 902, 244
+  size: 88, 55
+  orig: 135, 105
+  offset: 17, 23
+  index: -1
+effect/skill02/cengtu_00014
+  rotate: false
+  xy: 182, 452
+  size: 85, 53
+  orig: 135, 105
+  offset: 22, 22
+  index: -1
+effect/skill02/cengtu_00015
+  rotate: true
+  xy: 816, 301
+  size: 88, 54
+  orig: 135, 105
+  offset: 18, 23
+  index: -1
+effect/skill02/cengtu_00017
+  rotate: false
+  xy: 92, 452
+  size: 88, 54
+  orig: 135, 105
+  offset: 18, 24
+  index: -1
+effect/skill02/cengtu_00016
+  rotate: false
+  xy: 2, 452
+  size: 88, 54
+  orig: 135, 105
+  offset: 18, 23
+  index: -1
+
+skill04_up_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill02/baodian_00001
+  rotate: true
+  xy: 264, 2
+  size: 154, 256
+  orig: 216, 270
+  offset: 31, 10
+  index: -1
+effect/skill02/baodian_00003
+  rotate: true
+  xy: 2, 2
+  size: 155, 260
+  orig: 216, 270
+  offset: 28, 7
+  index: -1
+effect/skill02/baodian_00005
+  rotate: true
+  xy: 760, 2
+  size: 153, 255
+  orig: 216, 270
+  offset: 27, 11
+  index: -1
+effect/skill02/baodian_00004
+  rotate: true
+  xy: 522, 2
+  size: 154, 236
+  orig: 216, 270
+  offset: 26, 31
+  index: -1
+effect/skill02/baodian_00006
+  rotate: true
+  xy: 2, 159
+  size: 147, 241
+  orig: 216, 270
+  offset: 27, 13
+  index: -1

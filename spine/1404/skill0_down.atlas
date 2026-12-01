@@ -1,0 +1,97 @@
+
+skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/xuli0012
+  rotate: true
+  xy: 813, 147
+  size: 97, 164
+  orig: 155, 173
+  offset: 34, 7
+  index: -1
+images/effects/xuli0010
+  rotate: true
+  xy: 487, 147
+  size: 98, 160
+  orig: 155, 173
+  offset: 34, 7
+  index: -1
+images/effects/xuli0009
+  rotate: true
+  xy: 326, 147
+  size: 98, 159
+  orig: 155, 173
+  offset: 34, 7
+  index: -1
+images/effects/xuli0008
+  rotate: true
+  xy: 169, 147
+  size: 99, 155
+  orig: 155, 173
+  offset: 33, 7
+  index: -1
+images/effects/xuli0011
+  rotate: true
+  xy: 649, 147
+  size: 97, 162
+  orig: 155, 173
+  offset: 34, 7
+  index: -1
+images/effects/xuli0003
+  rotate: false
+  xy: 295, 2
+  size: 136, 139
+  orig: 155, 173
+  offset: 2, 5
+  index: -1
+images/effects/xuli0002
+  rotate: false
+  xy: 150, 2
+  size: 143, 143
+  orig: 155, 173
+  offset: 4, 4
+  index: -1
+images/effects/xuli0001
+  rotate: true
+  xy: 2, 2
+  size: 143, 146
+  orig: 155, 173
+  offset: 6, 6
+  index: -1
+images/effects/xuli0013
+  rotate: false
+  xy: 880, 2
+  size: 80, 64
+  orig: 155, 173
+  offset: 50, 107
+  index: -1
+images/effects/xuli0007
+  rotate: true
+  xy: 2, 147
+  size: 133, 165
+  orig: 155, 173
+  offset: 7, 7
+  index: -1
+images/effects/xuli0006
+  rotate: true
+  xy: 721, 2
+  size: 133, 157
+  orig: 155, 173
+  offset: 7, 7
+  index: -1
+images/effects/xuli0005
+  rotate: true
+  xy: 570, 2
+  size: 134, 149
+  orig: 155, 173
+  offset: 5, 6
+  index: -1
+images/effects/xuli0004
+  rotate: false
+  xy: 433, 2
+  size: 135, 138
+  orig: 155, 173
+  offset: 3, 5
+  index: -1

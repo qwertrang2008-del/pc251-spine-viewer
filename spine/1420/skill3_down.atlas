@@ -1,0 +1,97 @@
+
+skill3_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill2/dimian_0002
+  rotate: false
+  xy: 655, 243
+  size: 182, 91
+  orig: 337, 258
+  offset: 53, 46
+  index: -1
+images/effects/skill2/dimian_0008
+  rotate: false
+  xy: 270, 243
+  size: 278, 114
+  orig: 337, 258
+  offset: 17, 41
+  index: -1
+images/effects/skill2/dimian_0009
+  rotate: false
+  xy: 224, 123
+  size: 277, 118
+  orig: 337, 258
+  offset: 17, 37
+  index: -1
+images/effects/skill2/dimian_0011
+  rotate: false
+  xy: 503, 123
+  size: 269, 116
+  orig: 337, 258
+  offset: 24, 37
+  index: -1
+images/effects/skill2/dimian_0010
+  rotate: false
+  xy: 689, 2
+  size: 274, 119
+  orig: 337, 258
+  offset: 19, 35
+  index: -1
+images/effects/skill2/dimian_0012
+  rotate: false
+  xy: 2, 243
+  size: 266, 115
+  orig: 337, 258
+  offset: 21, 40
+  index: -1
+images/effects/skill2/dimian_0006
+  rotate: false
+  xy: 214, 2
+  size: 231, 119
+  orig: 337, 258
+  offset: 55, 42
+  index: -1
+images/effects/skill2/dimian_0007
+  rotate: false
+  xy: 447, 2
+  size: 240, 119
+  orig: 337, 258
+  offset: 54, 44
+  index: -1
+images/effects/skill2/dimian_0004
+  rotate: false
+  xy: 2, 123
+  size: 220, 118
+  orig: 337, 258
+  offset: 56, 38
+  index: -1
+images/effects/skill2/dimian_0005
+  rotate: false
+  xy: 2, 2
+  size: 210, 119
+  orig: 337, 258
+  offset: 73, 42
+  index: -1
+images/effects/skill2/dimian_0001
+  rotate: false
+  xy: 839, 243
+  size: 135, 74
+  orig: 337, 258
+  offset: 57, 49
+  index: -1
+images/effects/skill2/dimian_0003
+  rotate: false
+  xy: 774, 123
+  size: 211, 113
+  orig: 337, 258
+  offset: 52, 38
+  index: -1
+images/effects/skill2/diquan_00000
+  rotate: false
+  xy: 550, 243
+  size: 103, 105
+  orig: 111, 111
+  offset: 3, 4
+  index: -1

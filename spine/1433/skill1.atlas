@@ -1,0 +1,82 @@
+
+skill1_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill1_00000
+  rotate: false
+  xy: 705, 334
+  size: 103, 89
+  orig: 225, 150
+  offset: 28, 1
+  index: -1
+images/effects/skill1_00004
+  rotate: false
+  xy: 205, 334
+  size: 152, 137
+  orig: 225, 150
+  offset: 57, 4
+  index: -1
+images/effects/skill1_00005
+  rotate: false
+  xy: 810, 334
+  size: 100, 87
+  orig: 225, 150
+  offset: 64, 21
+  index: -1
+images/effects/daoguang_0003
+  rotate: false
+  xy: 762, 2
+  size: 209, 249
+  orig: 413, 351
+  offset: 195, 5
+  index: -1
+images/effects/skill1_00003
+  rotate: false
+  xy: 2, 334
+  size: 201, 137
+  orig: 225, 150
+  offset: 7, 3
+  index: -1
+images/effects/daoguang_0001
+  rotate: false
+  xy: 2, 2
+  size: 412, 330
+  orig: 413, 351
+  offset: 0, 21
+  index: -1
+images/effects/skill1_00001
+  rotate: false
+  xy: 552, 334
+  size: 151, 130
+  orig: 225, 150
+  offset: 33, 0
+  index: -1
+images/effects/skill1_00002
+  rotate: false
+  xy: 359, 334
+  size: 191, 134
+  orig: 225, 150
+  offset: 15, 3
+  index: -1
+images/effects/daoguang_0002
+  rotate: true
+  xy: 416, 2
+  size: 255, 344
+  orig: 413, 351
+  offset: 151, 0
+  index: -1
+
+skill1_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0_glow3_00000
+  rotate: false
+  xy: 2, 2
+  size: 196, 182
+  orig: 200, 200
+  offset: 2, 8
+  index: -1

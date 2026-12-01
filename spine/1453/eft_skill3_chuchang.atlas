@@ -1,0 +1,229 @@
+
+eft_skill3_chuchang_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3_icebomb_00008
+  rotate: false
+  xy: 345, 2
+  size: 117, 82
+  orig: 120, 108
+  offset: 3, 20
+  index: -1
+skill3_icebomb_00006
+  rotate: false
+  xy: 2, 2
+  size: 120, 107
+  orig: 120, 108
+  offset: 0, 1
+  index: -1
+skill3_icebomb_00004
+  rotate: false
+  xy: 124, 2
+  size: 120, 104
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+skill3_ring_00001
+  rotate: true
+  xy: 464, 2
+  size: 67, 48
+  orig: 120, 60
+  offset: 25, 9
+  index: -1
+skill3_ring_00000
+  rotate: false
+  xy: 464, 71
+  size: 24, 36
+  orig: 120, 60
+  offset: 47, 15
+  index: -1
+skill3_ring_00005
+  rotate: false
+  xy: 295, 186
+  size: 102, 57
+  orig: 120, 60
+  offset: 8, 3
+  index: -1
+skill3_ring_00004
+  rotate: false
+  xy: 399, 186
+  size: 104, 55
+  orig: 120, 60
+  offset: 7, 5
+  index: -1
+skill3_bomb_00000
+  rotate: false
+  xy: 345, 86
+  size: 63, 21
+  orig: 151, 46
+  offset: 46, 12
+  index: -1
+skill3_icebomb_00016
+  rotate: false
+  xy: 231, 186
+  size: 62, 65
+  orig: 120, 108
+  offset: 29, 21
+  index: -1
+skill3_icebomb_00010
+  rotate: false
+  xy: 2, 186
+  size: 83, 68
+  orig: 120, 108
+  offset: 14, 17
+  index: -1
+skill3_icebomb_00012
+  rotate: false
+  xy: 242, 111
+  size: 75, 72
+  orig: 120, 108
+  offset: 21, 16
+  index: -1
+skill3_icebomb_00000
+  rotate: false
+  xy: 163, 186
+  size: 66, 65
+  orig: 120, 108
+  offset: 29, 0
+  index: -1
+skill3_ring_00011
+  rotate: true
+  xy: 410, 86
+  size: 19, 28
+  orig: 120, 60
+  offset: 49, 19
+  index: -1
+bz_00001
+  rotate: true
+  xy: 398, 111
+  size: 71, 77
+  orig: 80, 77
+  offset: 5, 0
+  index: -1
+bz_00000
+  rotate: true
+  xy: 319, 111
+  size: 71, 77
+  orig: 80, 77
+  offset: 5, 0
+  index: -1
+bz_00003
+  rotate: false
+  xy: 84, 111
+  size: 77, 72
+  orig: 80, 77
+  offset: 0, 0
+  index: -1
+bz_00002
+  rotate: false
+  xy: 87, 186
+  size: 74, 65
+  orig: 80, 77
+  offset: 3, 0
+  index: -1
+bz_00005
+  rotate: false
+  xy: 2, 111
+  size: 80, 73
+  orig: 80, 77
+  offset: 0, 0
+  index: -1
+bz_00004
+  rotate: false
+  xy: 163, 111
+  size: 77, 72
+  orig: 80, 77
+  offset: 0, 0
+  index: -1
+effect/L_light0052_00000
+  rotate: false
+  xy: 246, 2
+  size: 97, 99
+  orig: 102, 102
+  offset: 3, 0
+  index: -1
+
+eft_skill3_chuchang_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3_bomb_00001
+  rotate: false
+  xy: 2, 104
+  size: 100, 34
+  orig: 151, 46
+  offset: 27, 6
+  index: -1
+skill3_ring_00010
+  rotate: false
+  xy: 418, 59
+  size: 78, 36
+  orig: 120, 60
+  offset: 20, 15
+  index: -1
+skill3_bomb_00002
+  rotate: false
+  xy: 209, 59
+  size: 115, 39
+  orig: 151, 46
+  offset: 21, 4
+  index: -1
+skill3_ring_00009
+  rotate: false
+  xy: 326, 59
+  size: 90, 39
+  orig: 120, 60
+  offset: 14, 13
+  index: -1
+bz_00006
+  rotate: false
+  xy: 266, 2
+  size: 78, 51
+  orig: 80, 77
+  offset: 1, 23
+  index: -1
+effect/eft_skill3chuchang_17
+  rotate: false
+  xy: 205, 2
+  size: 59, 52
+  orig: 80, 54
+  offset: 10, 1
+  index: -1
+skill3_ring_00008
+  rotate: false
+  xy: 2, 59
+  size: 96, 43
+  orig: 120, 60
+  offset: 11, 11
+  index: -1
+skill3_ring_00003
+  rotate: false
+  xy: 100, 59
+  size: 107, 42
+  orig: 120, 60
+  offset: 5, 12
+  index: -1
+skill3_ring_00002
+  rotate: false
+  xy: 346, 2
+  size: 104, 44
+  orig: 120, 60
+  offset: 7, 11
+  index: -1
+skill3_ring_00007
+  rotate: false
+  xy: 102, 2
+  size: 101, 54
+  orig: 120, 60
+  offset: 8, 6
+  index: -1
+skill3_ring_00006
+  rotate: false
+  xy: 2, 2
+  size: 98, 55
+  orig: 120, 60
+  offset: 10, 5
+  index: -1

@@ -1,0 +1,82 @@
+
+skill0_up_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/skill0/sunjian-0_060008
+  rotate: false
+  xy: 772, 2
+  size: 208, 133
+  orig: 238, 145
+  offset: 15, 6
+  index: -1
+effects/skill0/sunjian-0_060012
+  rotate: true
+  xy: 772, 137
+  size: 232, 132
+  orig: 238, 145
+  offset: 5, 7
+  index: -1
+effects/skill0/sunjian-0-05_0000-3_0035
+  rotate: false
+  xy: 416, 2
+  size: 354, 354
+  orig: 380, 380
+  offset: 13, 13
+  index: -1
+effects/skill0/sunjian-0-04_0015_0015-3_0000
+  rotate: false
+  xy: 2, 2
+  size: 412, 412
+  orig: 486, 486
+  offset: 37, 37
+  index: -1
+
+skill0_up_down_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/skill0/sunjian-0_060020
+  rotate: false
+  xy: 2, 2
+  size: 229, 132
+  orig: 238, 145
+  offset: 0, 9
+  index: -1
+effects/skill0/sunjian-0_060018
+  rotate: false
+  xy: 2, 136
+  size: 224, 126
+  orig: 238, 145
+  offset: 5, 9
+  index: -1
+effects/skill0/sunjian-0_060016
+  rotate: false
+  xy: 694, 2
+  size: 225, 129
+  orig: 238, 145
+  offset: 10, 6
+  index: -1
+effects/skill0/sunjian-0_060014
+  rotate: false
+  xy: 454, 2
+  size: 238, 131
+  orig: 238, 145
+  offset: 0, 6
+  index: -1
+effects/skill0/sunjian-0_060010
+  rotate: false
+  xy: 233, 2
+  size: 219, 131
+  orig: 238, 145
+  offset: 10, 7
+  index: -1
+effects/skill0/0-001_08
+  rotate: false
+  xy: 228, 136
+  size: 169, 95
+  orig: 169, 95
+  offset: 0, 0
+  index: -1

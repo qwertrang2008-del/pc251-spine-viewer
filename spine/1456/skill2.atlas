@@ -1,0 +1,48 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill4_juqi2_00002
+  rotate: false
+  xy: 232, 2
+  size: 115, 104
+  orig: 147, 143
+  offset: 13, 19
+  index: -1
+skill4_juqi2_00003
+  rotate: false
+  xy: 103, 118
+  size: 105, 96
+  orig: 147, 143
+  offset: 21, 23
+  index: -1
+skill4_juqi2_00000
+  rotate: false
+  xy: 2, 2
+  size: 114, 114
+  orig: 147, 143
+  offset: 16, 14
+  index: -1
+skill4_juqi2_00001
+  rotate: false
+  xy: 118, 2
+  size: 112, 107
+  orig: 147, 143
+  offset: 16, 17
+  index: -1
+skill4_juqi2_00004
+  rotate: false
+  xy: 2, 118
+  size: 99, 97
+  orig: 147, 143
+  offset: 21, 23
+  index: -1
+skill4_juqi2_00005
+  rotate: false
+  xy: 349, 2
+  size: 106, 104
+  orig: 147, 143
+  offset: 19, 18
+  index: -1

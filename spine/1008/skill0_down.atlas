@@ -1,0 +1,13 @@
+
+skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/fz_00019
+  rotate: true
+  xy: 2, 2
+  size: 196, 197
+  orig: 240, 240
+  offset: 23, 21
+  index: -1

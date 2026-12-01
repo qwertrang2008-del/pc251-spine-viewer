@@ -1,0 +1,146 @@
+
+shouji_skill3_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/bao
+  rotate: false
+  xy: 2, 141
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+images/skill3/sj3_00024
+  rotate: true
+  xy: 762, 2
+  size: 131, 150
+  orig: 150, 150
+  offset: 8, 0
+  index: -1
+images/skill3/sj3_00027
+  rotate: false
+  xy: 403, 204
+  size: 126, 50
+  orig: 150, 150
+  offset: 16, 50
+  index: -1
+images/skill3/sj3_00021
+  rotate: true
+  xy: 306, 2
+  size: 136, 150
+  orig: 150, 150
+  offset: 6, 0
+  index: -1
+images/skill3/sj3_00009
+  rotate: true
+  xy: 2, 2
+  size: 137, 150
+  orig: 150, 150
+  offset: 9, 0
+  index: -1
+images/skill3/sj3_00006
+  rotate: false
+  xy: 134, 141
+  size: 129, 124
+  orig: 150, 150
+  offset: 20, 17
+  index: -1
+images/skill3/sj3_00003
+  rotate: false
+  xy: 914, 2
+  size: 110, 87
+  orig: 150, 150
+  offset: 40, 39
+  index: -1
+images/skill3/ren31
+  rotate: false
+  xy: 265, 141
+  size: 136, 83
+  orig: 191, 84
+  offset: 33, 0
+  index: -1
+images/skill3/shua0005
+  rotate: false
+  xy: 795, 204
+  size: 169, 61
+  orig: 208, 73
+  offset: 2, 6
+  index: -1
+images/skill3/shua0004
+  rotate: false
+  xy: 795, 141
+  size: 185, 61
+  orig: 208, 73
+  offset: 0, 6
+  index: -1
+images/skill3/shua0003
+  rotate: false
+  xy: 603, 141
+  size: 190, 61
+  orig: 208, 73
+  offset: 0, 6
+  index: -1
+images/skill3/shua0002
+  rotate: false
+  xy: 403, 141
+  size: 198, 61
+  orig: 208, 73
+  offset: 0, 6
+  index: -1
+images/skill3/shua0001
+  rotate: false
+  xy: 603, 204
+  size: 177, 60
+  orig: 208, 73
+  offset: 31, 7
+  index: -1
+images/skill3/sj3_00036
+  rotate: false
+  xy: 130, 273
+  size: 124, 49
+  orig: 150, 150
+  offset: 16, 50
+  index: -1
+images/skill3/sj3_00012
+  rotate: true
+  xy: 154, 2
+  size: 136, 150
+  orig: 150, 150
+  offset: 8, 0
+  index: -1
+images/skill3/sj3_00015
+  rotate: true
+  xy: 458, 2
+  size: 135, 150
+  orig: 150, 150
+  offset: 7, 0
+  index: -1
+images/skill3/sj3_00030
+  rotate: false
+  xy: 2, 273
+  size: 126, 50
+  orig: 150, 150
+  offset: 16, 50
+  index: -1
+images/skill3/sj3_00018
+  rotate: true
+  xy: 610, 2
+  size: 135, 150
+  orig: 150, 150
+  offset: 6, 0
+  index: -1
+images/skill3/dian
+  rotate: false
+  xy: 914, 91
+  size: 13, 13
+  orig: 16, 16
+  offset: 1, 2
+  index: -1
+images/skill3/sj3_00033
+  rotate: false
+  xy: 256, 273
+  size: 124, 48
+  orig: 150, 150
+  offset: 16, 50
+  index: -1

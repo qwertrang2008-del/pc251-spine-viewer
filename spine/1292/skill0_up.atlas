@@ -1,0 +1,41 @@
+
+skill0_up_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/juqi_00009
+  rotate: false
+  xy: 2, 2
+  size: 450, 450
+  orig: 450, 450
+  offset: 0, 0
+  index: -1
+effect/skill0/kuosan_00007
+  rotate: false
+  xy: 919, 2
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+effect/skill0/ks_00030
+  rotate: true
+  xy: 454, 2
+  size: 450, 463
+  orig: 450, 468
+  offset: 0, 1
+  index: -1
+effect/skill0/guangxian_00012
+  rotate: false
+  xy: 2, 454
+  size: 480, 64
+  orig: 480, 64
+  offset: 0, 0
+  index: -1
+effect/skill0/feijian_00032
+  rotate: false
+  xy: 1281, 2
+  size: 443, 151
+  orig: 443, 151
+  offset: 0, 0
+  index: -1

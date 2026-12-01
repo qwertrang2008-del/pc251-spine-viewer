@@ -1,0 +1,216 @@
+
+eft_skill4_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0_00002
+  rotate: false
+  xy: 266, 374
+  size: 153, 59
+  orig: 175, 60
+  offset: 11, 1
+  index: -1
+ks_000002
+  rotate: false
+  xy: 529, 2
+  size: 125, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+skill4_00000
+  rotate: false
+  xy: 760, 134
+  size: 160, 115
+  orig: 200, 150
+  offset: 23, 13
+  index: -1
+ShockWave0
+  rotate: true
+  xy: 235, 259
+  size: 108, 143
+  orig: 128, 200
+  offset: 5, 24
+  index: -1
+skill4_00006
+  rotate: false
+  xy: 327, 2
+  size: 200, 128
+  orig: 200, 150
+  offset: 0, 0
+  index: -1
+skill4_00009
+  rotate: false
+  xy: 789, 2
+  size: 173, 123
+  orig: 200, 150
+  offset: 4, 7
+  index: -1
+skill4_bomb2_00004
+  rotate: true
+  xy: 2, 259
+  size: 113, 119
+  orig: 125, 125
+  offset: 6, 6
+  index: -1
+skill4_bomb2_00001
+  rotate: false
+  xy: 123, 259
+  size: 110, 110
+  orig: 125, 125
+  offset: 7, 7
+  index: -1
+skill4_bomb2_00000
+  rotate: false
+  xy: 922, 134
+  size: 78, 79
+  orig: 125, 125
+  offset: 24, 23
+  index: -1
+skill4_bomb2_00003
+  rotate: true
+  xy: 175, 134
+  size: 121, 125
+  orig: 125, 125
+  offset: 2, 0
+  index: -1
+skill4_bomb2_00002
+  rotate: true
+  xy: 504, 134
+  size: 117, 122
+  orig: 125, 125
+  offset: 4, 3
+  index: -1
+skill4_00018
+  rotate: false
+  xy: 2, 134
+  size: 171, 123
+  orig: 200, 150
+  offset: 19, 13
+  index: -1
+0_00000
+  rotate: false
+  xy: 500, 374
+  size: 125, 45
+  orig: 175, 60
+  offset: 25, 9
+  index: -1
+skill4_bomb_00009
+  rotate: false
+  xy: 628, 134
+  size: 130, 116
+  orig: 140, 140
+  offset: 9, 12
+  index: -1
+skill4_bomb_00000
+  rotate: true
+  xy: 380, 259
+  size: 104, 124
+  orig: 140, 140
+  offset: 21, 3
+  index: -1
+skill4_bomb_00003
+  rotate: false
+  xy: 656, 2
+  size: 131, 124
+  orig: 140, 140
+  offset: 4, 8
+  index: -1
+skill4_bomb_00006
+  rotate: true
+  xy: 2, 2
+  size: 130, 132
+  orig: 140, 140
+  offset: 7, 8
+  index: -1
+skill4_00012
+  rotate: false
+  xy: 136, 2
+  size: 189, 129
+  orig: 200, 150
+  offset: 0, 10
+  index: -1
+Gradient_00000
+  rotate: true
+  xy: 506, 259
+  size: 93, 124
+  orig: 93, 128
+  offset: 0, 4
+  index: -1
+skill4_mubang_00000
+  rotate: true
+  xy: 421, 374
+  size: 50, 77
+  orig: 100, 100
+  offset: 23, 16
+  index: -1
+skill4_00021
+  rotate: false
+  xy: 302, 134
+  size: 200, 119
+  orig: 200, 150
+  offset: 0, 0
+  index: -1
+soil_01_00001
+  rotate: false
+  xy: 632, 259
+  size: 77, 85
+  orig: 113, 113
+  offset: 20, 11
+  index: -1
+soil_01_00000
+  rotate: false
+  xy: 188, 374
+  size: 76, 67
+  orig: 113, 113
+  offset: 21, 9
+  index: -1
+soil_01_00003
+  rotate: true
+  xy: 711, 259
+  size: 77, 95
+  orig: 113, 113
+  offset: 20, 9
+  index: -1
+soil_01_00002
+  rotate: true
+  xy: 2, 374
+  size: 75, 105
+  orig: 113, 113
+  offset: 21, 6
+  index: -1
+soil_01_00005
+  rotate: true
+  xy: 901, 259
+  size: 77, 82
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+soil_01_00004
+  rotate: true
+  xy: 808, 259
+  size: 77, 91
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+soil_01_00007
+  rotate: true
+  xy: 964, 2
+  size: 77, 58
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+soil_01_00006
+  rotate: false
+  xy: 109, 374
+  size: 77, 72
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+soil_01_00008
+  rotate: false
+  xy: 922, 215
+  size: 77, 24
+  orig: 113, 113
+  offset: 20, 6
+  index: -1

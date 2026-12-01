@@ -1,0 +1,125 @@
+
+eft_skill2_down_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/dim0008
+  rotate: false
+  xy: 1448, 221
+  size: 292, 172
+  orig: 443, 277
+  offset: 93, 13
+  index: -1
+images/skill2/dim0009
+  rotate: false
+  xy: 980, 400
+  size: 288, 166
+  orig: 443, 277
+  offset: 90, 19
+  index: -1
+images/skill2/dim0001
+  rotate: false
+  xy: 1270, 400
+  size: 260, 157
+  orig: 443, 277
+  offset: 72, 28
+  index: -1
+images/skill2/dim0014
+  rotate: false
+  xy: 1106, 221
+  size: 340, 173
+  orig: 443, 277
+  offset: 56, 12
+  index: -1
+images/skill2/dim0012
+  rotate: false
+  xy: 2, 400
+  size: 324, 171
+  orig: 443, 277
+  offset: 66, 14
+  index: -1
+images/skill2/dim0013
+  rotate: false
+  xy: 771, 221
+  size: 333, 174
+  orig: 443, 277
+  offset: 60, 11
+  index: -1
+images/skill2/dim0002
+  rotate: false
+  xy: 2, 221
+  size: 390, 177
+  orig: 443, 277
+  offset: 35, 8
+  index: -1
+images/skill2/dim0003
+  rotate: false
+  xy: 627, 2
+  size: 386, 180
+  orig: 443, 277
+  offset: 32, 5
+  index: -1
+images/skill2/dim0004
+  rotate: false
+  xy: 1015, 2
+  size: 395, 180
+  orig: 443, 277
+  offset: 31, 5
+  index: -1
+images/skill2/faz
+  rotate: false
+  xy: 2, 2
+  size: 223, 217
+  orig: 225, 225
+  offset: 1, 4
+  index: -1
+images/skill2/dim0006
+  rotate: false
+  xy: 227, 2
+  size: 398, 181
+  orig: 443, 277
+  offset: 39, 4
+  index: -1
+images/skill2/quan
+  rotate: false
+  xy: 1822, 2
+  size: 113, 132
+  orig: 143, 135
+  offset: 12, 3
+  index: -1
+images/skill2/dim0011
+  rotate: false
+  xy: 1742, 221
+  size: 301, 169
+  orig: 443, 277
+  offset: 75, 16
+  index: -1
+images/skill2/dim0010
+  rotate: false
+  xy: 671, 400
+  size: 307, 167
+  orig: 443, 277
+  offset: 82, 18
+  index: -1
+images/skill2/dim0005
+  rotate: false
+  xy: 1412, 2
+  size: 408, 179
+  orig: 443, 277
+  offset: 26, 6
+  index: -1
+images/skill2/dim0007
+  rotate: false
+  xy: 394, 221
+  size: 375, 174
+  orig: 443, 277
+  offset: 44, 11
+  index: -1
+images/skill2/dim001
+  rotate: false
+  xy: 328, 400
+  size: 341, 167
+  orig: 443, 277
+  offset: 55, 12
+  index: -1

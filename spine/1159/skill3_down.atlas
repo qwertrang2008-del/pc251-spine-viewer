@@ -1,0 +1,55 @@
+
+skill3_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/skill3_down10004
+  rotate: false
+  xy: 202, 2
+  size: 93, 32
+  orig: 96, 34
+  offset: 1, 1
+  index: -1
+images/skill3/skill3_down10002
+  rotate: false
+  xy: 297, 2
+  size: 93, 31
+  orig: 96, 34
+  offset: 1, 2
+  index: -1
+images/skill3/skill3_down10003
+  rotate: false
+  xy: 392, 2
+  size: 91, 31
+  orig: 96, 34
+  offset: 2, 2
+  index: -1
+images/skill3/skill3_down10001
+  rotate: false
+  xy: 202, 36
+  size: 68, 25
+  orig: 96, 34
+  offset: 12, 5
+  index: -1
+images/skill3/skill3_down0002
+  rotate: false
+  xy: 297, 35
+  size: 85, 27
+  orig: 86, 27
+  offset: 0, 0
+  index: -1
+images/skill3/dilie0
+  rotate: false
+  xy: 2, 2
+  size: 198, 72
+  orig: 205, 120
+  offset: 4, 24
+  index: -1
+images/skill3/skill3_down0001
+  rotate: false
+  xy: 392, 35
+  size: 85, 27
+  orig: 86, 27
+  offset: 0, 0
+  index: -1

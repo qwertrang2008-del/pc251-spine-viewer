@@ -1,0 +1,13 @@
+
+skill02_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/huojian_00000
+  rotate: true
+  xy: 2, 2
+  size: 65, 129
+  orig: 90, 146
+  offset: 8, 3
+  index: -1

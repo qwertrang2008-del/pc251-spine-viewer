@@ -1,0 +1,27 @@
+
+eft_skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bkh0004
+  rotate: true
+  xy: 2, 2
+  size: 106, 111
+  orig: 118, 116
+  offset: 8, 1
+  index: -1
+skill3_glow_00000
+  rotate: false
+  xy: 267, 2
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+skill2_liewen_00003
+  rotate: false
+  xy: 115, 2
+  size: 150, 43
+  orig: 180, 120
+  offset: 15, 34
+  index: -1

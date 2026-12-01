@@ -1,0 +1,13 @@
+
+skill2_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/dilie
+  rotate: false
+  xy: 2, 2
+  size: 280, 123
+  orig: 280, 123
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+eft_skill4_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill4_00001
+  rotate: false
+  xy: 2, 2
+  size: 73, 29
+  orig: 84, 36
+  offset: 7, 4
+  index: -1
+skill4_00002
+  rotate: false
+  xy: 77, 2
+  size: 74, 29
+  orig: 84, 36
+  offset: 6, 4
+  index: -1

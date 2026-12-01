@@ -1,0 +1,166 @@
+
+eft_skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/export/emdao0003
+  rotate: true
+  xy: 234, 2
+  size: 107, 115
+  orig: 129, 134
+  offset: 14, 9
+  index: -1
+images/export/emdao0010
+  rotate: false
+  xy: 111, 113
+  size: 109, 105
+  orig: 129, 134
+  offset: 14, 19
+  index: -1
+images/export/emdao0013
+  rotate: true
+  xy: 467, 2
+  size: 94, 44
+  orig: 129, 134
+  offset: 25, 78
+  index: -1
+images/export/emdao0007
+  rotate: true
+  xy: 222, 113
+  size: 104, 112
+  orig: 129, 134
+  offset: 19, 12
+  index: -1
+images/export/emdao0006
+  rotate: true
+  xy: 2, 2
+  size: 109, 113
+  orig: 129, 134
+  offset: 12, 10
+  index: -1
+images/export/emdao0005
+  rotate: true
+  xy: 351, 2
+  size: 106, 114
+  orig: 129, 134
+  offset: 14, 9
+  index: -1
+images/export/emdao0004
+  rotate: true
+  xy: 117, 2
+  size: 108, 115
+  orig: 129, 134
+  offset: 14, 7
+  index: -1
+images/export/emdao0009
+  rotate: true
+  xy: 2, 113
+  size: 106, 107
+  orig: 129, 134
+  offset: 17, 17
+  index: -1
+images/export/emdao0008
+  rotate: true
+  xy: 336, 113
+  size: 104, 110
+  orig: 129, 134
+  offset: 19, 14
+  index: -1
+images/export/xuli0001
+  rotate: true
+  xy: 448, 113
+  size: 87, 64
+  orig: 144, 81
+  offset: 30, 4
+  index: -1
+images/export/xuli0009
+  rotate: true
+  xy: 2, 221
+  size: 32, 35
+  orig: 144, 81
+  offset: 59, 19
+  index: -1
+
+eft_skill3_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/export/emdao0002
+  rotate: true
+  xy: 334, 2
+  size: 92, 105
+  orig: 129, 134
+  offset: 25, 6
+  index: -1
+images/export/emdao0001
+  rotate: false
+  xy: 2, 2
+  size: 106, 97
+  orig: 129, 134
+  offset: 6, 7
+  index: -1
+images/export/xuli0008
+  rotate: false
+  xy: 314, 101
+  size: 49, 56
+  orig: 144, 81
+  offset: 52, 4
+  index: -1
+images/export/emdao0011
+  rotate: false
+  xy: 222, 2
+  size: 110, 95
+  orig: 129, 134
+  offset: 13, 29
+  index: -1
+images/export/xuli0004
+  rotate: false
+  xy: 88, 101
+  size: 84, 61
+  orig: 144, 81
+  offset: 38, 1
+  index: -1
+images/export/xuli0005
+  rotate: false
+  xy: 174, 101
+  size: 68, 56
+  orig: 144, 81
+  offset: 46, 7
+  index: -1
+images/export/xuli0006
+  rotate: false
+  xy: 244, 101
+  size: 68, 56
+  orig: 144, 81
+  offset: 46, 7
+  index: -1
+images/export/xuli0007
+  rotate: false
+  xy: 365, 101
+  size: 48, 47
+  orig: 144, 81
+  offset: 53, 13
+  index: -1
+images/export/emdao0012
+  rotate: false
+  xy: 110, 2
+  size: 110, 97
+  orig: 129, 134
+  offset: 12, 27
+  index: -1
+images/export/xuli0002
+  rotate: true
+  xy: 441, 2
+  size: 87, 64
+  orig: 144, 81
+  offset: 30, 4
+  index: -1
+images/export/xuli0003
+  rotate: false
+  xy: 2, 101
+  size: 84, 61
+  orig: 144, 81
+  offset: 38, 1
+  index: -1

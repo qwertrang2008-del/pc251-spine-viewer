@@ -1,0 +1,20 @@
+
+skill3_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuandao_00015
+  rotate: false
+  xy: 74, 2
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 1
+  index: -1
+xuanwo_00015
+  rotate: true
+  xy: 2, 2
+  size: 68, 70
+  orig: 75, 75
+  offset: 3, 1
+  index: -1

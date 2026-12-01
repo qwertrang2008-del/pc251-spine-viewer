@@ -1,0 +1,40 @@
+
+skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/fz03_00011
+  rotate: true
+  xy: 306, 2
+  size: 150, 152
+  orig: 150, 152
+  offset: 0, 0
+  index: -1
+skill0/fz02_00011
+  rotate: false
+  xy: 154, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+skill0/fz01_00024
+  rotate: false
+  xy: 2, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+
+skill0_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/kuoshan_00000
+  rotate: true
+  xy: 2, 2
+  size: 137, 138
+  orig: 150, 150
+  offset: 6, 5
+  index: -1

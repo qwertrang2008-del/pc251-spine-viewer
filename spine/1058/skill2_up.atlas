@@ -1,0 +1,124 @@
+
+skill2_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongji_00024
+  rotate: false
+  xy: 195, 88
+  size: 128, 38
+  orig: 250, 50
+  offset: 14, 7
+  index: -1
+chongji_00025
+  rotate: false
+  xy: 195, 46
+  size: 173, 40
+  orig: 250, 50
+  offset: 14, 5
+  index: -1
+chongji_00026
+  rotate: false
+  xy: 195, 2
+  size: 199, 42
+  orig: 250, 50
+  offset: 20, 3
+  index: -1
+chongji_00027
+  rotate: false
+  xy: 2, 128
+  size: 226, 42
+  orig: 250, 50
+  offset: 22, 3
+  index: -1
+chongji_00030
+  rotate: false
+  xy: 193, 172
+  size: 186, 39
+  orig: 250, 50
+  offset: 64, 5
+  index: -1
+chongji_00023
+  rotate: false
+  xy: 396, 2
+  size: 116, 38
+  orig: 250, 50
+  offset: 14, 7
+  index: -1
+chongji_00032
+  rotate: false
+  xy: 187, 213
+  size: 177, 35
+  orig: 250, 50
+  offset: 72, 8
+  index: -1
+chongji_00031
+  rotate: false
+  xy: 2, 213
+  size: 183, 39
+  orig: 250, 50
+  offset: 67, 5
+  index: -1
+zhuandao_00015
+  rotate: false
+  xy: 130, 2
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 1
+  index: -1
+chongji_00028
+  rotate: false
+  xy: 230, 128
+  size: 226, 42
+  orig: 250, 50
+  offset: 24, 3
+  index: -1
+chongji_00029
+  rotate: false
+  xy: 2, 172
+  size: 189, 39
+  orig: 250, 50
+  offset: 61, 5
+  index: -1
+chongji_00035
+  rotate: false
+  xy: 366, 213
+  size: 143, 31
+  orig: 250, 50
+  offset: 107, 11
+  index: -1
+kuosankai_00016
+  rotate: false
+  xy: 396, 42
+  size: 91, 32
+  orig: 125, 50
+  offset: 16, 10
+  index: -1
+p_ray19_00000
+  rotate: false
+  xy: 2, 2
+  size: 126, 124
+  orig: 128, 128
+  offset: 2, 4
+  index: -1
+
+skill2_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongji_00033
+  rotate: false
+  xy: 2, 2
+  size: 154, 31
+  orig: 250, 50
+  offset: 93, 12
+  index: -1
+chongji_00034
+  rotate: false
+  xy: 158, 2
+  size: 147, 30
+  orig: 250, 50
+  offset: 102, 12
+  index: -1

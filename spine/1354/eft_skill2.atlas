@@ -1,0 +1,354 @@
+
+eft_skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+l07_00000
+  rotate: false
+  xy: 260, 2
+  size: 221, 241
+  orig: 256, 256
+  offset: 18, 9
+  index: -1
+ks_000002
+  rotate: false
+  xy: 882, 2
+  size: 125, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Comp 1_00000
+  rotate: false
+  xy: 2, 2
+  size: 256, 255
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fire_die_00019
+  rotate: false
+  xy: 258, 378
+  size: 149, 99
+  orig: 150, 180
+  offset: 1, 60
+  index: -1
+fire_die_00017
+  rotate: false
+  xy: 383, 259
+  size: 142, 115
+  orig: 150, 180
+  offset: 3, 34
+  index: -1
+fire_die_00015
+  rotate: false
+  xy: 237, 259
+  size: 144, 115
+  orig: 150, 180
+  offset: 6, 23
+  index: -1
+fire_00000
+  rotate: false
+  xy: 530, 378
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+fire_die_00013
+  rotate: false
+  xy: 128, 378
+  size: 128, 102
+  orig: 150, 180
+  offset: 15, 9
+  index: -1
+fire_00006
+  rotate: false
+  xy: 628, 378
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+fire_die_00011
+  rotate: false
+  xy: 409, 378
+  size: 119, 97
+  orig: 150, 180
+  offset: 20, 0
+  index: -1
+3dlight001_00000
+  rotate: false
+  xy: 752, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+skill2ring_00003
+  rotate: false
+  xy: 646, 259
+  size: 253, 114
+  orig: 270, 150
+  offset: 15, 19
+  index: -1
+skill2ring_000030
+  rotate: false
+  xy: 2, 259
+  size: 233, 117
+  orig: 270, 150
+  offset: 20, 23
+  index: -1
+fire_00024
+  rotate: false
+  xy: 922, 378
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+fire_00012
+  rotate: false
+  xy: 726, 378
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+bbzz_00008
+  rotate: false
+  xy: 901, 259
+  size: 114, 109
+  orig: 145, 123
+  offset: 12, 9
+  index: -1
+bbzz_00006
+  rotate: false
+  xy: 619, 133
+  size: 126, 118
+  orig: 145, 123
+  offset: 3, 4
+  index: -1
+bbzz_00004
+  rotate: false
+  xy: 752, 132
+  size: 123, 121
+  orig: 145, 123
+  offset: 6, 2
+  index: -1
+fire_00018
+  rotate: false
+  xy: 824, 378
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+bbzz_00002
+  rotate: false
+  xy: 882, 132
+  size: 123, 121
+  orig: 145, 123
+  offset: 6, 2
+  index: -1
+bbzz_00000
+  rotate: false
+  xy: 527, 259
+  size: 117, 114
+  orig: 145, 123
+  offset: 8, 5
+  index: -1
+skill2_bomb_00009
+  rotate: false
+  xy: 483, 137
+  size: 129, 116
+  orig: 140, 140
+  offset: 10, 12
+  index: -1
+skill2_bomb_00006
+  rotate: false
+  xy: 483, 2
+  size: 134, 133
+  orig: 140, 140
+  offset: 5, 7
+  index: -1
+skill2_bomb_00003
+  rotate: false
+  xy: 619, 2
+  size: 131, 129
+  orig: 140, 140
+  offset: 6, 7
+  index: -1
+skill2_bomb_00000
+  rotate: true
+  xy: 2, 378
+  size: 107, 124
+  orig: 140, 140
+  offset: 19, 4
+  index: -1
+
+eft_skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fire_die_00001
+  rotate: false
+  xy: 450, 2
+  size: 62, 60
+  orig: 150, 180
+  offset: 50, 44
+  index: -1
+fire_00060
+  rotate: false
+  xy: 2, 2
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+soil_01_00006
+  rotate: false
+  xy: 109, 179
+  size: 77, 72
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+bbzz_00010
+  rotate: false
+  xy: 450, 100
+  size: 40, 40
+  orig: 145, 123
+  offset: 51, 38
+  index: -1
+smallfire_00000
+  rotate: true
+  xy: 450, 142
+  size: 35, 40
+  orig: 45, 45
+  offset: 0, 1
+  index: -1
+smallfire_00006
+  rotate: false
+  xy: 437, 179
+  size: 35, 40
+  orig: 45, 45
+  offset: 0, 1
+  index: -1
+fire_die_00005
+  rotate: true
+  xy: 363, 100
+  size: 75, 85
+  orig: 150, 180
+  offset: 42, 21
+  index: -1
+skill2_mubang
+  rotate: true
+  xy: 345, 179
+  size: 53, 90
+  orig: 68, 126
+  offset: 9, 11
+  index: -1
+soil_01_00001
+  rotate: true
+  xy: 2, 100
+  size: 77, 85
+  orig: 113, 113
+  offset: 20, 11
+  index: -1
+soil_01_00000
+  rotate: false
+  xy: 188, 179
+  size: 76, 67
+  orig: 113, 113
+  offset: 21, 9
+  index: -1
+soil_01_00003
+  rotate: true
+  xy: 89, 100
+  size: 77, 95
+  orig: 113, 113
+  offset: 20, 9
+  index: -1
+soil_01_00002
+  rotate: true
+  xy: 2, 179
+  size: 75, 105
+  orig: 113, 113
+  offset: 21, 6
+  index: -1
+soil_01_00005
+  rotate: true
+  xy: 279, 100
+  size: 77, 82
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+soil_01_00004
+  rotate: true
+  xy: 186, 100
+  size: 77, 91
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+soil_01_00007
+  rotate: false
+  xy: 266, 179
+  size: 77, 58
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+fire_die_00021
+  rotate: false
+  xy: 309, 2
+  size: 139, 82
+  orig: 150, 180
+  offset: 4, 83
+  index: -1
+fire_die_00009
+  rotate: false
+  xy: 100, 2
+  size: 107, 94
+  orig: 150, 180
+  offset: 26, 6
+  index: -1
+fire_die_00007
+  rotate: false
+  xy: 209, 2
+  size: 98, 89
+  orig: 150, 180
+  offset: 30, 14
+  index: -1
+smallfire_00012
+  rotate: false
+  xy: 474, 179
+  size: 35, 39
+  orig: 45, 45
+  offset: 0, 1
+  index: -1
+
+eft_skill2_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+smallfire_00024
+  rotate: true
+  xy: 43, 2
+  size: 35, 37
+  orig: 45, 45
+  offset: 0, 1
+  index: -1
+soil_01_00008
+  rotate: false
+  xy: 123, 2
+  size: 77, 24
+  orig: 113, 113
+  offset: 20, 6
+  index: -1
+smallfire_00018
+  rotate: true
+  xy: 2, 2
+  size: 35, 39
+  orig: 45, 45
+  offset: 0, 1
+  index: -1
+smallfire_00030
+  rotate: true
+  xy: 82, 2
+  size: 35, 39
+  orig: 45, 45
+  offset: 0, 1
+  index: -1

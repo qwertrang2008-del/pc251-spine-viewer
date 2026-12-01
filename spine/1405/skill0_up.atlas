@@ -1,0 +1,76 @@
+
+skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0_chu0007
+  rotate: false
+  xy: 2, 308
+  size: 215, 80
+  orig: 285, 181
+  offset: 24, 49
+  index: -1
+images/effects/skill0_bao0001
+  rotate: false
+  xy: 274, 2
+  size: 231, 152
+  orig: 254, 172
+  offset: 10, 12
+  index: -1
+images/effects/skill0_chu0008
+  rotate: false
+  xy: 721, 245
+  size: 188, 59
+  orig: 285, 181
+  offset: 43, 61
+  index: -1
+images/effects/guang
+  rotate: false
+  xy: 777, 2
+  size: 175, 143
+  orig: 193, 155
+  offset: 8, 7
+  index: -1
+images/effects/skill0_chu0006
+  rotate: false
+  xy: 721, 163
+  size: 245, 80
+  orig: 285, 181
+  offset: 1, 49
+  index: -1
+images/effects/skill0_chu0005
+  rotate: false
+  xy: 471, 163
+  size: 248, 81
+  orig: 285, 181
+  offset: 1, 48
+  index: -1
+images/effects/skill0_chu0004
+  rotate: false
+  xy: 2, 2
+  size: 270, 159
+  orig: 285, 181
+  offset: 1, 9
+  index: -1
+images/effects/skill0_chu0003
+  rotate: false
+  xy: 507, 2
+  size: 268, 146
+  orig: 285, 181
+  offset: 1, 16
+  index: -1
+images/effects/skill0_chu0002
+  rotate: false
+  xy: 212, 163
+  size: 257, 133
+  orig: 285, 181
+  offset: 14, 23
+  index: -1
+images/effects/skill0_chu0001
+  rotate: false
+  xy: 2, 163
+  size: 208, 143
+  orig: 285, 181
+  offset: 63, 31
+  index: -1

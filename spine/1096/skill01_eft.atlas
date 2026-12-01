@@ -1,0 +1,55 @@
+
+skill01_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/guang_00000
+  rotate: false
+  xy: 2, 188
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+skill1/baoza_00002
+  rotate: false
+  xy: 600, 2
+  size: 200, 157
+  orig: 200, 200
+  offset: 0, 19
+  index: -1
+skill1/baoza_00003
+  rotate: false
+  xy: 399, 2
+  size: 199, 181
+  orig: 200, 200
+  offset: 0, 4
+  index: -1
+skill1/baoza_00001
+  rotate: false
+  xy: 802, 2
+  size: 143, 108
+  orig: 200, 200
+  offset: 16, 38
+  index: -1
+skill1/baoza_00000
+  rotate: false
+  xy: 947, 2
+  size: 74, 85
+  orig: 200, 200
+  offset: 41, 62
+  index: -1
+skill1/baoza_00005
+  rotate: true
+  xy: 204, 2
+  size: 183, 193
+  orig: 200, 200
+  offset: 9, 0
+  index: -1
+skill1/baoza_00004
+  rotate: false
+  xy: 2, 2
+  size: 200, 184
+  orig: 200, 200
+  offset: 0, 5
+  index: -1

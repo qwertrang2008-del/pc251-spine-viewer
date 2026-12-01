@@ -1,0 +1,62 @@
+
+skill03_buff_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill02/chib_00025
+  rotate: false
+  xy: 815, 144
+  size: 131, 136
+  orig: 280, 280
+  offset: 73, 76
+  index: -1
+effect/skill02/chib_00026
+  rotate: false
+  xy: 2, 2
+  size: 280, 280
+  orig: 280, 280
+  offset: 0, 0
+  index: -1
+effect/skill02/chib_00027
+  rotate: false
+  xy: 284, 2
+  size: 280, 280
+  orig: 280, 280
+  offset: 0, 0
+  index: -1
+effect/skill02/chib_00028
+  rotate: false
+  xy: 566, 2
+  size: 247, 264
+  orig: 280, 280
+  offset: 0, 0
+  index: -1
+effect/skill0/g_00044
+  rotate: false
+  xy: 815, 2
+  size: 141, 140
+  orig: 160, 160
+  offset: 10, 10
+  index: -1
+effect/skill02/cb_s_00034
+  rotate: false
+  xy: 2, 284
+  size: 131, 86
+  orig: 160, 120
+  offset: 16, 24
+  index: -1
+effect/skill0/yin_h_00045
+  rotate: true
+  xy: 958, 2
+  size: 81, 63
+  orig: 104, 104
+  offset: 11, 20
+  index: -1
+effect/skill02/cb_x_00034
+  rotate: true
+  xy: 958, 85
+  size: 129, 52
+  orig: 160, 120
+  offset: 17, 18
+  index: -1

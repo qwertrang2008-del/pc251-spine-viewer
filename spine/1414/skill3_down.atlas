@@ -1,0 +1,13 @@
+
+skill3_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/skill3_di
+  rotate: true
+  xy: 2, 2
+  size: 84, 85
+  orig: 90, 90
+  offset: 2, 3
+  index: -1

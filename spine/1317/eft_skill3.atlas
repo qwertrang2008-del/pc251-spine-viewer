@@ -1,0 +1,111 @@
+
+eft_skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/jianguang0008
+  rotate: true
+  xy: 370, 166
+  size: 28, 63
+  orig: 52, 148
+  offset: 18, 40
+  index: -1
+images/effects/jianguang0009
+  rotate: true
+  xy: 245, 166
+  size: 26, 48
+  orig: 52, 148
+  offset: 19, 59
+  index: -1
+images/effects/jianguang0010
+  rotate: false
+  xy: 494, 43
+  size: 5, 8
+  orig: 52, 148
+  offset: 40, 70
+  index: -1
+images/effects/quan
+  rotate: false
+  xy: 112, 2
+  size: 286, 91
+  orig: 290, 97
+  offset: 0, 5
+  index: -1
+images/effects/jianguang0003
+  rotate: true
+  xy: 2, 201
+  size: 50, 133
+  orig: 52, 148
+  offset: 0, 4
+  index: -1
+images/effects/guangman2
+  rotate: false
+  xy: 2, 112
+  size: 115, 87
+  orig: 115, 87
+  offset: 0, 0
+  index: -1
+images/effects/jianguang0001
+  rotate: true
+  xy: 119, 112
+  size: 52, 124
+  orig: 52, 148
+  offset: 0, 14
+  index: -1
+images/effects/jianguang0006
+  rotate: true
+  xy: 275, 201
+  size: 47, 120
+  orig: 52, 148
+  offset: 5, 21
+  index: -1
+images/effects/jianguang0007
+  rotate: false
+  xy: 400, 2
+  size: 46, 84
+  orig: 52, 148
+  offset: 6, 24
+  index: -1
+images/effects/jianguang0004
+  rotate: true
+  xy: 370, 112
+  size: 52, 131
+  orig: 52, 148
+  offset: 0, 11
+  index: -1
+images/effects/dilie
+  rotate: true
+  xy: 494, 2
+  size: 39, 13
+  orig: 56, 56
+  offset: 9, 2
+  index: -1
+images/effects/guangman
+  rotate: false
+  xy: 2, 2
+  size: 108, 108
+  orig: 109, 109
+  offset: 0, 1
+  index: -1
+images/effects/qizi
+  rotate: false
+  xy: 448, 2
+  size: 44, 63
+  orig: 44, 63
+  offset: 0, 0
+  index: -1
+images/effects/jianguang0005
+  rotate: true
+  xy: 137, 201
+  size: 47, 136
+  orig: 52, 148
+  offset: 5, 11
+  index: -1
+images/effects/jianguang0002
+  rotate: true
+  xy: 245, 112
+  size: 52, 123
+  orig: 52, 148
+  offset: 0, 22
+  index: -1

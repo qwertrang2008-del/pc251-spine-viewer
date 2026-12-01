@@ -1,0 +1,384 @@
+
+eft_skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/xiaoshi10004
+  rotate: false
+  xy: 944, 174
+  size: 49, 46
+  orig: 59, 109
+  offset: 4, 20
+  index: -1
+images/effect/skill0/xiaoshi10005
+  rotate: false
+  xy: 895, 412
+  size: 50, 32
+  orig: 59, 109
+  offset: 3, 27
+  index: -1
+images/effect/skill0/xiaoshi0008
+  rotate: false
+  xy: 840, 412
+  size: 53, 32
+  orig: 59, 113
+  offset: 2, 29
+  index: -1
+images/effect/skill0/xiaoshi10001
+  rotate: true
+  xy: 503, 412
+  size: 46, 64
+  orig: 59, 109
+  offset: 6, 11
+  index: -1
+images/effect/skill0/xiaoshi10002
+  rotate: true
+  xy: 388, 412
+  size: 48, 61
+  orig: 59, 109
+  offset: 5, 11
+  index: -1
+images/effect/skill0/xiaoshi10003
+  rotate: true
+  xy: 227, 412
+  size: 49, 56
+  orig: 59, 109
+  offset: 4, 14
+  index: -1
+images/effect/skill0/xiaoshi0004
+  rotate: false
+  xy: 451, 412
+  size: 50, 46
+  orig: 59, 113
+  offset: 4, 24
+  index: -1
+images/effect/skill0/xiaoshi0005
+  rotate: false
+  xy: 933, 370
+  size: 52, 37
+  orig: 59, 113
+  offset: 3, 31
+  index: -1
+images/effect/skill0/xiaoshi0006
+  rotate: false
+  xy: 785, 412
+  size: 53, 37
+  orig: 59, 113
+  offset: 2, 31
+  index: -1
+images/effect/skill0/xiaoshi0007
+  rotate: false
+  xy: 2, 463
+  size: 53, 31
+  orig: 59, 113
+  offset: 2, 30
+  index: -1
+images/effect/skill0/xiaoshi0001
+  rotate: true
+  xy: 285, 412
+  size: 48, 101
+  orig: 59, 113
+  offset: 6, 6
+  index: -1
+images/effect/skill0/xiaoshi0002
+  rotate: true
+  xy: 78, 412
+  size: 49, 82
+  orig: 59, 113
+  offset: 5, 12
+  index: -1
+images/effect/skill0/ka1
+  rotate: false
+  xy: 933, 319
+  size: 67, 49
+  orig: 85, 84
+  offset: 6, 18
+  index: -1
+images/effect/skill0/ka2
+  rotate: false
+  xy: 2, 412
+  size: 74, 49
+  orig: 85, 85
+  offset: 5, 18
+  index: -1
+images/effect/skill0/kai_00010
+  rotate: false
+  xy: 464, 222
+  size: 149, 93
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00011
+  rotate: false
+  xy: 793, 122
+  size: 149, 95
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/bai
+  rotate: false
+  xy: 999, 2
+  size: 19, 11
+  orig: 19, 11
+  offset: 0, 0
+  index: -1
+images/effect/skill0/xing0011
+  rotate: true
+  xy: 155, 319
+  size: 88, 149
+  orig: 320, 240
+  offset: 102, 24
+  index: -1
+images/effect/skill0/xing0013
+  rotate: true
+  xy: 158, 222
+  size: 94, 153
+  orig: 320, 240
+  offset: 100, 20
+  index: -1
+images/effect/skill0/xing0012
+  rotate: true
+  xy: 2, 319
+  size: 91, 151
+  orig: 320, 240
+  offset: 101, 22
+  index: -1
+images/effect/skill0/xing0015
+  rotate: true
+  xy: 479, 122
+  size: 97, 156
+  orig: 320, 240
+  offset: 99, 18
+  index: -1
+images/effect/skill0/xing0014
+  rotate: true
+  xy: 2, 222
+  size: 95, 154
+  orig: 320, 240
+  offset: 100, 19
+  index: -1
+images/effect/skill0/xing0017
+  rotate: true
+  xy: 318, 122
+  size: 98, 159
+  orig: 320, 240
+  offset: 99, 16
+  index: -1
+images/effect/skill0/xing0016
+  rotate: true
+  xy: 158, 122
+  size: 98, 158
+  orig: 320, 240
+  offset: 98, 17
+  index: -1
+images/effect/skill0/ka
+  rotate: false
+  xy: 926, 222
+  size: 72, 49
+  orig: 84, 84
+  offset: 6, 18
+  index: -1
+images/effect/skill0/xiaoshi20001
+  rotate: true
+  xy: 726, 412
+  size: 41, 57
+  orig: 59, 109
+  offset: 6, 11
+  index: -1
+images/effect/skill0/xing0019
+  rotate: true
+  xy: 306, 319
+  size: 83, 140
+  orig: 320, 240
+  offset: 115, 15
+  index: -1
+images/effect/skill0/zhuan
+  rotate: true
+  xy: 569, 412
+  size: 46, 51
+  orig: 50, 53
+  offset: 1, 2
+  index: -1
+images/effect/skill0/xing0018
+  rotate: true
+  xy: 615, 222
+  size: 93, 157
+  orig: 320, 240
+  offset: 104, 16
+  index: -1
+images/effect/skill0/huan0001
+  rotate: false
+  xy: 944, 122
+  size: 49, 50
+  orig: 52, 52
+  offset: 0, 2
+  index: -1
+images/effect/skill0/xiaoshi0012
+  rotate: false
+  xy: 219, 463
+  size: 53, 31
+  orig: 59, 113
+  offset: 0, 25
+  index: -1
+images/effect/skill0/xiaoshi0011
+  rotate: false
+  xy: 165, 463
+  size: 52, 31
+  orig: 59, 113
+  offset: 1, 26
+  index: -1
+images/effect/skill0/xiaoshi0010
+  rotate: false
+  xy: 111, 463
+  size: 52, 31
+  orig: 59, 113
+  offset: 1, 27
+  index: -1
+images/effect/skill2/bao
+  rotate: true
+  xy: 921, 2
+  size: 108, 76
+  orig: 108, 76
+  offset: 0, 0
+  index: -1
+images/effect/skill0/xiaoshi0003
+  rotate: true
+  xy: 162, 412
+  size: 49, 63
+  orig: 59, 113
+  offset: 4, 18
+  index: -1
+images/effect/skill0/xing0020
+  rotate: true
+  xy: 448, 319
+  size: 80, 138
+  orig: 320, 240
+  offset: 119, 15
+  index: -1
+images/effect/skill0/xing0021
+  rotate: true
+  xy: 588, 319
+  size: 70, 124
+  orig: 320, 240
+  offset: 129, 14
+  index: -1
+images/effect/skill0/xing0022
+  rotate: true
+  xy: 714, 319
+  size: 60, 111
+  orig: 320, 240
+  offset: 140, 13
+  index: -1
+images/effect/skill0/xing0023
+  rotate: true
+  xy: 827, 319
+  size: 60, 104
+  orig: 320, 240
+  offset: 141, 12
+  index: -1
+images/effect/skill0/xiaoshi0009
+  rotate: false
+  xy: 57, 463
+  size: 52, 31
+  orig: 59, 113
+  offset: 1, 28
+  index: -1
+images/effect/skill0/xiaoshi20005
+  rotate: false
+  xy: 947, 412
+  size: 45, 32
+  orig: 59, 109
+  offset: 3, 27
+  index: -1
+images/effect/skill0/xiaoshi20004
+  rotate: false
+  xy: 622, 412
+  size: 44, 46
+  orig: 59, 109
+  offset: 4, 20
+  index: -1
+images/effect/skill0/xiaoshi20003
+  rotate: true
+  xy: 926, 273
+  size: 44, 53
+  orig: 59, 109
+  offset: 4, 14
+  index: -1
+images/effect/skill0/xiaoshi20002
+  rotate: true
+  xy: 668, 412
+  size: 42, 56
+  orig: 59, 109
+  offset: 5, 11
+  index: -1
+images/effect/skill0/kai_00009
+  rotate: false
+  xy: 313, 222
+  size: 149, 93
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00008
+  rotate: false
+  xy: 774, 222
+  size: 150, 92
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00007
+  rotate: false
+  xy: 637, 122
+  size: 154, 95
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00006
+  rotate: false
+  xy: 294, 2
+  size: 154, 113
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00005
+  rotate: false
+  xy: 450, 2
+  size: 155, 112
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00004
+  rotate: false
+  xy: 763, 2
+  size: 156, 111
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00003
+  rotate: false
+  xy: 607, 2
+  size: 154, 111
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00002
+  rotate: false
+  xy: 136, 2
+  size: 156, 117
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00001
+  rotate: false
+  xy: 2, 122
+  size: 154, 98
+  orig: 198, 118
+  offset: 0, 0
+  index: -1
+images/effect/skill0/kai_00000
+  rotate: false
+  xy: 2, 2
+  size: 132, 118
+  orig: 198, 118
+  offset: 0, 0
+  index: -1

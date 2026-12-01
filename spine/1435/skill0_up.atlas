@@ -1,0 +1,496 @@
+
+skill0_up_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/fazhen0001
+  rotate: false
+  xy: 711, 2
+  size: 169, 167
+  orig: 171, 167
+  offset: 2, 0
+  index: -1
+skill02/liandao_1_00002
+  rotate: false
+  xy: 520, 351
+  size: 203, 114
+  orig: 210, 154
+  offset: 5, 28
+  index: -1
+skill02/liandao_1_00003
+  rotate: false
+  xy: 867, 351
+  size: 202, 113
+  orig: 210, 154
+  offset: 7, 29
+  index: -1
+skill03/dabaodian_00000
+  rotate: false
+  xy: 918, 494
+  size: 105, 89
+  orig: 105, 102
+  offset: 0, 7
+  index: -1
+skill02/liandao_1_00001
+  rotate: false
+  xy: 1470, 351
+  size: 164, 110
+  orig: 210, 154
+  offset: 2, 32
+  index: -1
+skill02/liandao_1_00006
+  rotate: false
+  xy: 2, 494
+  size: 192, 103
+  orig: 210, 154
+  offset: 15, 36
+  index: -1
+skill02/liandao_1_00004
+  rotate: false
+  xy: 1071, 351
+  size: 198, 113
+  orig: 210, 154
+  offset: 10, 29
+  index: -1
+skill0/shandian_a0012
+  rotate: false
+  xy: 1628, 318
+  size: 67, 29
+  orig: 202, 242
+  offset: 123, 46
+  index: -1
+skill0/guangquan_a02
+  rotate: false
+  xy: 209, 351
+  size: 175, 131
+  orig: 175, 175
+  offset: 0, 44
+  index: -1
+skill0/guangdian0001
+  rotate: false
+  xy: 353, 183
+  size: 135, 135
+  orig: 140, 140
+  offset: 2, 3
+  index: -1
+skill0/guangdian0002
+  rotate: false
+  xy: 534, 179
+  size: 138, 139
+  orig: 140, 140
+  offset: 0, 1
+  index: -1
+skill0/guangdian0003
+  rotate: false
+  xy: 1096, 167
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+skill0/guangdian0004
+  rotate: false
+  xy: 711, 171
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+skill02/suishantian_00000
+  rotate: false
+  xy: 1015, 599
+  size: 56, 43
+  orig: 132, 62
+  offset: 0, 8
+  index: -1
+skill03/guangshu_1_00000
+  rotate: true
+  xy: 1148, 494
+  size: 86, 355
+  orig: 90, 358
+  offset: 0, 3
+  index: -1
+skill0/Flash11009_00000
+  rotate: false
+  xy: 1455, 2
+  size: 171, 160
+  orig: 179, 179
+  offset: 0, 15
+  index: -1
+skill0/shandian_a0009
+  rotate: false
+  xy: 745, 599
+  size: 82, 52
+  orig: 202, 242
+  offset: 102, 25
+  index: -1
+skill0/guangquan_a
+  rotate: false
+  xy: 534, 2
+  size: 175, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1
+skill02/kuosan_00000
+  rotate: false
+  xy: 353, 2
+  size: 179, 179
+  orig: 179, 179
+  offset: 0, 0
+  index: -1
+skill0/baodian_00006
+  rotate: false
+  xy: 1096, 2
+  size: 167, 163
+  orig: 210, 189
+  offset: 43, 17
+  index: -1
+skill03/guang_00000_00000
+  rotate: false
+  xy: 1628, 2
+  size: 171, 160
+  orig: 179, 179
+  offset: 0, 15
+  index: -1
+skill0/shandian_a0004
+  rotate: true
+  xy: 1636, 351
+  size: 109, 215
+  orig: 202, 242
+  offset: 62, 14
+  index: -1
+skill0/shandian_a0007
+  rotate: true
+  xy: 403, 494
+  size: 92, 180
+  orig: 202, 242
+  offset: 51, 16
+  index: -1
+skill0/shandian_a0006
+  rotate: true
+  xy: 1505, 494
+  size: 85, 198
+  orig: 202, 242
+  offset: 51, 12
+  index: -1
+skill0/shandian_a0001
+  rotate: true
+  xy: 711, 494
+  size: 91, 205
+  orig: 202, 242
+  offset: 52, 26
+  index: -1
+skill0/shandian_a0003
+  rotate: true
+  xy: 882, 2
+  size: 164, 212
+  orig: 202, 242
+  offset: 10, 19
+  index: -1
+skill0/shandian_a0002
+  rotate: true
+  xy: 2, 351
+  size: 141, 205
+  orig: 202, 242
+  offset: 9, 28
+  index: -1
+skill0/shandian_a0011
+  rotate: true
+  xy: 490, 183
+  size: 77, 38
+  orig: 202, 242
+  offset: 114, 41
+  index: -1
+skill0/shoujishandian0003
+  rotate: true
+  xy: 84, 599
+  size: 78, 79
+  orig: 92, 92
+  offset: 5, 7
+  index: -1
+skill0/shoujishandian0002
+  rotate: true
+  xy: 2, 599
+  size: 78, 80
+  orig: 92, 92
+  offset: 5, 6
+  index: -1
+skill0/shoujishandian0001
+  rotate: true
+  xy: 1943, 494
+  size: 80, 81
+  orig: 92, 92
+  offset: 5, 5
+  index: -1
+skill0/shandianqiu_a0004
+  rotate: false
+  xy: 829, 599
+  size: 51, 51
+  orig: 83, 80
+  offset: 11, 13
+  index: -1
+skill0/shandianqiu_a0003
+  rotate: false
+  xy: 1979, 429
+  size: 65, 59
+  orig: 83, 80
+  offset: 7, 11
+  index: -1
+skill0/shandianqiu_a0002
+  rotate: true
+  xy: 1979, 351
+  size: 76, 68
+  orig: 83, 80
+  offset: 5, 9
+  index: -1
+skill0/shandianqiu_a0001
+  rotate: false
+  xy: 243, 599
+  size: 73, 75
+  orig: 83, 80
+  offset: 4, 3
+  index: -1
+skill0/shoujishandian0004
+  rotate: false
+  xy: 165, 599
+  size: 76, 77
+  orig: 92, 92
+  offset: 7, 8
+  index: -1
+skill03/guangci_00000
+  rotate: true
+  xy: 594, 599
+  size: 53, 149
+  orig: 55, 218
+  offset: 0, 32
+  index: -1
+skill0/luolei0005
+  rotate: false
+  xy: 725, 351
+  size: 140, 113
+  orig: 140, 113
+  offset: 0, 0
+  index: -1
+skill02/suishantian_00004
+  rotate: true
+  xy: 674, 179
+  size: 102, 26
+  orig: 132, 62
+  offset: 30, 4
+  index: -1
+skill02/suishantian_00007
+  rotate: true
+  xy: 853, 171
+  size: 95, 27
+  orig: 132, 62
+  offset: 32, 1
+  index: -1
+skill0/shoujishandian0005
+  rotate: true
+  xy: 2007, 2
+  size: 65, 40
+  orig: 92, 92
+  offset: 13, 24
+  index: -1
+skill02/suishantian_00006
+  rotate: false
+  xy: 1265, 318
+  size: 93, 27
+  orig: 132, 62
+  offset: 32, 0
+  index: -1
+skill0/gongjishandian_a0007
+  rotate: true
+  xy: 1970, 266
+  size: 53, 16
+  orig: 140, 98
+  offset: 79, 17
+  index: -1
+skill0/gongjishandian_a0008
+  rotate: false
+  xy: 1801, 324
+  size: 46, 11
+  orig: 140, 98
+  offset: 86, 19
+  index: -1
+skill02/suishantian_00001
+  rotate: true
+  xy: 530, 599
+  size: 53, 62
+  orig: 132, 62
+  offset: 31, 0
+  index: -1
+skill02/suishantian_00003
+  rotate: true
+  xy: 1970, 163
+  size: 101, 32
+  orig: 132, 62
+  offset: 30, 3
+  index: -1
+skill02/liandao_1_00005
+  rotate: false
+  xy: 1271, 351
+  size: 197, 111
+  orig: 210, 154
+  offset: 11, 31
+  index: -1
+skill0/shandian_a0008
+  rotate: false
+  xy: 1853, 351
+  size: 124, 109
+  orig: 202, 242
+  offset: 54, 24
+  index: -1
+skill02/suishantian_00005
+  rotate: false
+  xy: 711, 313
+  size: 100, 36
+  orig: 132, 62
+  offset: 30, 1
+  index: -1
+skill0/gongjishandian_a0006
+  rotate: false
+  xy: 424, 599
+  size: 104, 61
+  orig: 140, 98
+  offset: 30, 8
+  index: -1
+skill0/gongjishandian_a0005
+  rotate: false
+  xy: 318, 599
+  size: 104, 61
+  orig: 140, 98
+  offset: 30, 8
+  index: -1
+skill0/gongjishandian_a0004
+  rotate: false
+  xy: 1824, 494
+  size: 117, 80
+  orig: 140, 98
+  offset: 17, 5
+  index: -1
+skill0/gongjishandian_a0003
+  rotate: false
+  xy: 1705, 494
+  size: 117, 80
+  orig: 140, 98
+  offset: 17, 5
+  index: -1
+skill0/gongjishandian_a0002
+  rotate: false
+  xy: 1025, 494
+  size: 121, 87
+  orig: 140, 98
+  offset: 12, 3
+  index: -1
+skill0/gongjishandian_a0001
+  rotate: false
+  xy: 585, 494
+  size: 124, 91
+  orig: 140, 98
+  offset: 5, 4
+  index: -1
+skill02/suishantian_00002
+  rotate: true
+  xy: 1424, 166
+  size: 90, 27
+  orig: 132, 62
+  offset: 34, 3
+  index: -1
+skill0/shoujishandian0007
+  rotate: false
+  xy: 1096, 309
+  size: 66, 39
+  orig: 92, 92
+  offset: 13, 25
+  index: -1
+skill0/shandian_a0005
+  rotate: true
+  xy: 196, 494
+  size: 97, 205
+  orig: 202, 242
+  offset: 68, 12
+  index: -1
+skill0/shandian_a0010
+  rotate: false
+  xy: 882, 599
+  size: 80, 48
+  orig: 202, 242
+  offset: 109, 32
+  index: -1
+skill0/shoujishandian0006
+  rotate: true
+  xy: 2007, 69
+  size: 66, 39
+  orig: 92, 92
+  offset: 13, 25
+  index: -1
+skill0/baodian_00007
+  rotate: false
+  xy: 1628, 164
+  size: 161, 152
+  orig: 210, 189
+  offset: 43, 15
+  index: -1
+skill03/fazhen0003_00000
+  rotate: false
+  xy: 2, 2
+  size: 349, 347
+  orig: 349, 347
+  offset: 0, 0
+  index: -1
+skill0/baodian_00005
+  rotate: false
+  xy: 1801, 163
+  size: 167, 159
+  orig: 210, 189
+  offset: 43, 17
+  index: -1
+skill0/baodian_00004
+  rotate: false
+  xy: 1801, 2
+  size: 204, 159
+  orig: 210, 189
+  offset: 1, 10
+  index: -1
+skill0/baodian_00003
+  rotate: false
+  xy: 882, 168
+  size: 198, 158
+  orig: 210, 189
+  offset: 1, 9
+  index: -1
+skill0/baodian_00002
+  rotate: false
+  xy: 1265, 2
+  size: 188, 162
+  orig: 210, 189
+  offset: 3, 0
+  index: -1
+skill0/baodian_00001
+  rotate: true
+  xy: 1455, 164
+  size: 177, 151
+  orig: 210, 189
+  offset: 4, 1
+  index: -1
+skill0/baodian_00000
+  rotate: false
+  xy: 1265, 166
+  size: 157, 150
+  orig: 210, 189
+  offset: 6, 1
+  index: -1
+skill0/shoujishandian0000
+  rotate: true
+  xy: 964, 599
+  size: 47, 49
+  orig: 92, 92
+  offset: 21, 7
+  index: -1
+skill0/baodian_00008
+  rotate: true
+  xy: 386, 351
+  size: 120, 132
+  orig: 210, 189
+  offset: 85, 12
+  index: -1

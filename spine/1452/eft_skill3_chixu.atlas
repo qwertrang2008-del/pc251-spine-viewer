@@ -1,0 +1,118 @@
+
+eft_skill3_chixu_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3_icebomb_00016
+  rotate: false
+  xy: 416, 100
+  size: 39, 41
+  orig: 75, 68
+  offset: 18, 13
+  index: -1
+bz_00002
+  rotate: true
+  xy: 468, 45
+  size: 46, 40
+  orig: 50, 48
+  offset: 2, 0
+  index: -1
+skill3_icebomb_00008
+  rotate: false
+  xy: 341, 2
+  size: 73, 52
+  orig: 75, 68
+  offset: 2, 12
+  index: -1
+bz_00001
+  rotate: false
+  xy: 341, 56
+  size: 45, 48
+  orig: 50, 48
+  offset: 3, 0
+  index: -1
+skill3_icebomb_00006
+  rotate: false
+  xy: 187, 2
+  size: 75, 68
+  orig: 75, 68
+  offset: 0, 0
+  index: -1
+effect/skill3_ice_00000
+  rotate: false
+  xy: 2, 2
+  size: 183, 176
+  orig: 200, 200
+  offset: 9, 12
+  index: -1
+skill3_icebomb_00004
+  rotate: false
+  xy: 264, 2
+  size: 75, 66
+  orig: 75, 68
+  offset: 0, 0
+  index: -1
+bz_00005
+  rotate: false
+  xy: 416, 2
+  size: 50, 46
+  orig: 50, 48
+  offset: 0, 0
+  index: -1
+bz_00004
+  rotate: false
+  xy: 264, 70
+  size: 48, 45
+  orig: 50, 48
+  offset: 0, 0
+  index: -1
+skill3_icebomb_00012
+  rotate: false
+  xy: 264, 117
+  size: 47, 45
+  orig: 75, 68
+  offset: 13, 10
+  index: -1
+skill3_icebomb_00010
+  rotate: false
+  xy: 187, 72
+  size: 52, 43
+  orig: 75, 68
+  offset: 9, 11
+  index: -1
+bz_00006
+  rotate: false
+  xy: 187, 117
+  size: 48, 32
+  orig: 50, 48
+  offset: 1, 14
+  index: -1
+bz_00000
+  rotate: false
+  xy: 416, 50
+  size: 45, 48
+  orig: 50, 48
+  offset: 3, 0
+  index: -1
+effect/aice_00000
+  rotate: false
+  xy: 2, 180
+  size: 88, 41
+  orig: 100, 41
+  offset: 10, 0
+  index: -1
+skill3_icebomb_00000
+  rotate: false
+  xy: 468, 2
+  size: 41, 41
+  orig: 75, 68
+  offset: 18, 0
+  index: -1
+bz_00003
+  rotate: true
+  xy: 341, 106
+  size: 48, 45
+  orig: 50, 48
+  offset: 0, 0
+  index: -1

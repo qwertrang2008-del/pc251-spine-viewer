@@ -1,0 +1,146 @@
+
+skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/zishen_00001
+  rotate: false
+  xy: 2, 2
+  size: 144, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00002
+  rotate: false
+  xy: 148, 2
+  size: 144, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00003
+  rotate: false
+  xy: 294, 2
+  size: 141, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00004
+  rotate: false
+  xy: 437, 2
+  size: 136, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00005
+  rotate: false
+  xy: 575, 2
+  size: 144, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00006
+  rotate: false
+  xy: 721, 2
+  size: 144, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00007
+  rotate: false
+  xy: 867, 2
+  size: 144, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00008
+  rotate: false
+  xy: 2, 120
+  size: 134, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00009
+  rotate: false
+  xy: 138, 120
+  size: 135, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00020
+  rotate: false
+  xy: 699, 238
+  size: 136, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00019
+  rotate: false
+  xy: 560, 238
+  size: 137, 116
+  orig: 160, 160
+  offset: 9, 24
+  index: -1
+images/effect/skill0/zishen_00018
+  rotate: false
+  xy: 414, 238
+  size: 144, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00017
+  rotate: false
+  xy: 279, 238
+  size: 133, 116
+  orig: 160, 160
+  offset: 10, 24
+  index: -1
+images/effect/skill0/zishen_00016
+  rotate: false
+  xy: 140, 238
+  size: 137, 116
+  orig: 160, 160
+  offset: 10, 24
+  index: -1
+images/effect/skill0/zishen_00015
+  rotate: false
+  xy: 2, 238
+  size: 136, 116
+  orig: 160, 160
+  offset: 10, 24
+  index: -1
+images/effect/skill0/zishen_00014
+  rotate: false
+  xy: 843, 120
+  size: 136, 116
+  orig: 160, 160
+  offset: 10, 24
+  index: -1
+images/effect/skill0/zishen_00013
+  rotate: false
+  xy: 703, 120
+  size: 138, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00012
+  rotate: false
+  xy: 561, 120
+  size: 140, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00011
+  rotate: false
+  xy: 421, 120
+  size: 138, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1
+images/effect/skill0/zishen_00010
+  rotate: false
+  xy: 275, 120
+  size: 144, 116
+  orig: 160, 160
+  offset: 8, 24
+  index: -1

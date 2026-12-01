@@ -1,0 +1,34 @@
+
+skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/fire2_00001
+  rotate: false
+  xy: 137, 2
+  size: 70, 39
+  orig: 75, 45
+  offset: 4, 3
+  index: -1
+images/skill2/fire2_00000
+  rotate: false
+  xy: 68, 2
+  size: 67, 40
+  orig: 75, 45
+  offset: 7, 2
+  index: -1
+images/skill2/fire2_00003
+  rotate: false
+  xy: 2, 2
+  size: 64, 43
+  orig: 75, 45
+  offset: 10, 0
+  index: -1
+images/skill2/fire2_00002
+  rotate: false
+  xy: 209, 2
+  size: 63, 39
+  orig: 75, 45
+  offset: 11, 4
+  index: -1

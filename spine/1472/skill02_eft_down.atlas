@@ -1,0 +1,13 @@
+
+skill02_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/skill02_bz_00002
+  rotate: false
+  xy: 2, 2
+  size: 215, 215
+  orig: 280, 280
+  offset: 37, 30
+  index: -1

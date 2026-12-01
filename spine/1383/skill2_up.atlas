@@ -1,0 +1,48 @@
+
+skill2_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/fire30005
+  rotate: false
+  xy: 313, 2
+  size: 32, 30
+  orig: 86, 86
+  offset: 12, 24
+  index: -1
+images/skill2/fire30004
+  rotate: true
+  xy: 236, 2
+  size: 51, 75
+  orig: 86, 86
+  offset: 0, 4
+  index: -1
+images/skill2/fire30003
+  rotate: true
+  xy: 159, 2
+  size: 51, 75
+  orig: 86, 86
+  offset: 1, 5
+  index: -1
+images/skill2/fire30002
+  rotate: true
+  xy: 2, 2
+  size: 68, 72
+  orig: 86, 86
+  offset: 6, 1
+  index: -1
+images/skill2/fire30001
+  rotate: false
+  xy: 76, 2
+  size: 81, 65
+  orig: 86, 86
+  offset: 5, 9
+  index: -1
+images/skill2/line
+  rotate: true
+  xy: 347, 2
+  size: 15, 34
+  orig: 20, 38
+  offset: 0, 4
+  index: -1

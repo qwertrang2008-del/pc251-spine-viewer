@@ -1,0 +1,20 @@
+
+skill0_since_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/sincelan
+  rotate: false
+  xy: 41, 2
+  size: 37, 28
+  orig: 37, 28
+  offset: 0, 0
+  index: -1
+skill0/since_bai
+  rotate: false
+  xy: 2, 2
+  size: 37, 28
+  orig: 37, 28
+  offset: 0, 0
+  index: -1

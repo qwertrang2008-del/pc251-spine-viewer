@@ -1,0 +1,26 @@
+
+skill3_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/dl_00035
+  rotate: false
+  xy: 2, 2
+  size: 374, 138
+  orig: 384, 168
+  offset: 0, 12
+  index: -1
+
+skill3_eft_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/kuosan_00032
+  rotate: false
+  xy: 2, 2
+  size: 271, 114
+  orig: 280, 122
+  offset: 0, 2
+  index: -1

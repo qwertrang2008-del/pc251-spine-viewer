@@ -1,0 +1,174 @@
+
+1308_fore_effect.png
+size: 245,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/baodian0001
+  rotate: false
+  xy: 2, 267
+  size: 109, 104
+  orig: 109, 104
+  offset: 0, 0
+  index: -1
+effect/baodian0002
+  rotate: false
+  xy: 90, 88
+  size: 80, 80
+  orig: 109, 104
+  offset: 14, 12
+  index: -1
+effect/baodian0003
+  rotate: false
+  xy: 38, 4
+  size: 82, 82
+  orig: 109, 104
+  offset: 13, 10
+  index: -1
+effect/baodian0004
+  rotate: true
+  xy: 2, 88
+  size: 85, 86
+  orig: 109, 104
+  offset: 12, 8
+  index: -1
+effect/baodian0005
+  rotate: false
+  xy: 95, 170
+  size: 88, 87
+  orig: 109, 104
+  offset: 10, 8
+  index: -1
+effect/baodian0006
+  rotate: true
+  xy: 113, 259
+  size: 90, 91
+  orig: 109, 104
+  offset: 9, 6
+  index: -1
+effect/baodian0007
+  rotate: true
+  xy: 2, 175
+  size: 90, 91
+  orig: 109, 104
+  offset: 9, 6
+  index: -1
+effect/chuanci0001
+  rotate: false
+  xy: 2, 434
+  size: 193, 84
+  orig: 193, 84
+  offset: 0, 0
+  index: -1
+effect/chuanci0002
+  rotate: false
+  xy: 2, 383
+  size: 188, 49
+  orig: 193, 84
+  offset: 5, 18
+  index: -1
+effect/chuanci0003
+  rotate: true
+  xy: 197, 351
+  size: 167, 39
+  orig: 193, 84
+  offset: 21, 20
+  index: -1
+effect/chuanci0004
+  rotate: false
+  xy: 2, 373
+  size: 138, 8
+  orig: 193, 84
+  offset: 35, 39
+  index: -1
+effect/hudie0001
+  rotate: false
+  xy: 185, 198
+  size: 31, 32
+  orig: 38, 34
+  offset: 0, 2
+  index: -1
+effect/hudie0002
+  rotate: false
+  xy: 193, 3
+  size: 31, 33
+  orig: 38, 34
+  offset: 0, 1
+  index: -1
+effect/hudie0003
+  rotate: false
+  xy: 204, 72
+  size: 34, 33
+  orig: 38, 34
+  offset: 1, 0
+  index: -1
+effect/hudie0004
+  rotate: true
+  xy: 172, 101
+  size: 35, 30
+  orig: 38, 34
+  offset: 3, 0
+  index: -1
+effect/hudie0005
+  rotate: false
+  xy: 204, 107
+  size: 35, 29
+  orig: 38, 34
+  offset: 3, 0
+  index: -1
+effect/hudie0006
+  rotate: false
+  xy: 142, 351
+  size: 36, 30
+  orig: 38, 34
+  offset: 2, 0
+  index: -1
+effect/hudie0007
+  rotate: false
+  xy: 206, 319
+  size: 36, 30
+  orig: 38, 34
+  offset: 0, 2
+  index: -1
+effect/hudie0008
+  rotate: false
+  xy: 193, 38
+  size: 33, 32
+  orig: 38, 34
+  offset: 0, 2
+  index: -1
+effect/pengshe0001
+  rotate: false
+  xy: 172, 138
+  size: 71, 30
+  orig: 110, 36
+  offset: 0, 2
+  index: -1
+effect/pengshe0002
+  rotate: true
+  xy: 158, 11
+  size: 75, 33
+  orig: 110, 36
+  offset: 4, 0
+  index: -1
+effect/pengshe0003
+  rotate: true
+  xy: 122, 10
+  size: 76, 34
+  orig: 110, 36
+  offset: 13, 0
+  index: -1
+effect/pengshe0004
+  rotate: true
+  xy: 2, 2
+  size: 84, 34
+  orig: 110, 36
+  offset: 18, 0
+  index: -1
+effect/pengshe0005
+  rotate: true
+  xy: 206, 232
+  size: 85, 35
+  orig: 110, 36
+  offset: 25, 0
+  index: -1

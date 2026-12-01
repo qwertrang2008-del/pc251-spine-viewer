@@ -1,0 +1,258 @@
+
+skill0_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/bingkuaiposui0011
+  rotate: true
+  xy: 788, 252
+  size: 34, 118
+  orig: 34, 118
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0010
+  rotate: true
+  xy: 703, 254
+  size: 27, 45
+  orig: 27, 45
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0004
+  rotate: true
+  xy: 703, 202
+  size: 50, 83
+  orig: 50, 83
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0005
+  rotate: false
+  xy: 894, 76
+  size: 47, 86
+  orig: 47, 86
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0006
+  rotate: true
+  xy: 663, 156
+  size: 37, 111
+  orig: 37, 111
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0007
+  rotate: true
+  xy: 2, 290
+  size: 40, 129
+  orig: 40, 129
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0000
+  rotate: true
+  xy: 553, 258
+  size: 28, 88
+  orig: 28, 88
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0001
+  rotate: true
+  xy: 133, 290
+  size: 27, 120
+  orig: 27, 120
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0002
+  rotate: true
+  xy: 976, 202
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0003
+  rotate: false
+  xy: 910, 238
+  size: 28, 44
+  orig: 28, 44
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0014
+  rotate: true
+  xy: 894, 164
+  size: 22, 39
+  orig: 22, 39
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0008
+  rotate: true
+  xy: 553, 202
+  size: 54, 148
+  orig: 54, 148
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0009
+  rotate: true
+  xy: 547, 179
+  size: 20, 47
+  orig: 20, 47
+  offset: 0, 0
+  index: -1
+skill0/gaoliang_00014
+  rotate: false
+  xy: 2, 2
+  size: 205, 198
+  orig: 210, 210
+  offset: 3, 12
+  index: -1
+skill0/hanyan
+  rotate: false
+  xy: 494, 2
+  size: 167, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1
+skill0/bingzhuzi
+  rotate: true
+  xy: 209, 2
+  size: 176, 283
+  orig: 176, 385
+  offset: 0, 0
+  index: -1
+skill0/baoguang_00037dabaodian
+  rotate: true
+  xy: 833, 2
+  size: 72, 109
+  orig: 72, 109
+  offset: 0, 0
+  index: -1
+skill0/xingxing_00000
+  rotate: false
+  xy: 976, 233
+  size: 29, 30
+  orig: 32, 30
+  offset: 1, 0
+  index: -1
+skill0/bingci05
+  rotate: true
+  xy: 663, 95
+  size: 59, 112
+  orig: 59, 112
+  offset: 0, 0
+  index: -1
+skill0/bingci04
+  rotate: true
+  xy: 398, 202
+  size: 57, 83
+  orig: 57, 84
+  offset: 0, 1
+  index: -1
+skill0/bingci07
+  rotate: true
+  xy: 483, 202
+  size: 57, 68
+  orig: 57, 68
+  offset: 0, 0
+  index: -1
+skill0/bingci06
+  rotate: true
+  xy: 944, 69
+  size: 67, 63
+  orig: 67, 63
+  offset: 0, 0
+  index: -1
+skill0/bingci01
+  rotate: false
+  xy: 833, 76
+  size: 59, 112
+  orig: 59, 112
+  offset: 0, 0
+  index: -1
+skill0/bingkuaiposui0012
+  rotate: true
+  xy: 596, 179
+  size: 19, 36
+  orig: 19, 36
+  offset: 0, 0
+  index: -1
+skill0/bingci03
+  rotate: true
+  xy: 299, 202
+  size: 57, 97
+  orig: 57, 97
+  offset: 0, 0
+  index: -1
+skill0/bingci02
+  rotate: true
+  xy: 788, 202
+  size: 48, 120
+  orig: 48, 120
+  offset: 0, 0
+  index: -1
+skill0/bingci09
+  rotate: true
+  xy: 494, 179
+  size: 21, 51
+  orig: 22, 52
+  offset: 0, 0
+  index: -1
+skill0/bingci08
+  rotate: false
+  xy: 228, 202
+  size: 69, 58
+  orig: 69, 58
+  offset: 0, 0
+  index: -1
+skill03/baodian_00021
+  rotate: false
+  xy: 663, 2
+  size: 168, 91
+  orig: 175, 105
+  offset: 1, 8
+  index: -1
+skill0/bingci12
+  rotate: false
+  xy: 777, 95
+  size: 34, 59
+  orig: 39, 62
+  offset: 0, 3
+  index: -1
+skill0/bingci10
+  rotate: true
+  xy: 643, 258
+  size: 22, 57
+  orig: 22, 57
+  offset: 0, 0
+  index: -1
+skill0/bingci13
+  rotate: true
+  xy: 299, 261
+  size: 23, 86
+  orig: 23, 86
+  offset: 0, 0
+  index: -1
+skill03/suduxian_00021
+  rotate: false
+  xy: 2, 202
+  size: 224, 86
+  orig: 224, 105
+  offset: 0, 6
+  index: -1
+skill0/bingci11
+  rotate: true
+  xy: 910, 202
+  size: 34, 64
+  orig: 34, 64
+  offset: 0, 0
+  index: -1
+skill0/xing_00000
+  rotate: false
+  xy: 944, 2
+  size: 66, 65
+  orig: 70, 81
+  offset: 3, 9
+  index: -1
+skill0/bingkuaiposui0013
+  rotate: true
+  xy: 209, 180
+  size: 18, 73
+  orig: 18, 73
+  offset: 0, 0
+  index: -1

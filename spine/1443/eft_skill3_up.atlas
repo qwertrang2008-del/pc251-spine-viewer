@@ -1,0 +1,188 @@
+
+eft_skill3_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/xingdian
+  rotate: false
+  xy: 677, 2
+  size: 128, 125
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+skill02/shouji_00014
+  rotate: false
+  xy: 536, 2
+  size: 139, 143
+  orig: 200, 200
+  offset: 50, 28
+  index: -1
+skill02/shouji_00015
+  rotate: true
+  xy: 807, 2
+  size: 125, 145
+  orig: 200, 200
+  offset: 62, 28
+  index: -1
+skill02/shouji_00016
+  rotate: false
+  xy: 954, 2
+  size: 65, 101
+  orig: 200, 200
+  offset: 86, 81
+  index: -1
+skill03/huahen_00023
+  rotate: false
+  xy: 834, 345
+  size: 147, 34
+  orig: 160, 50
+  offset: 7, 10
+  index: -1
+skill02/shouji_00011
+  rotate: true
+  xy: 2, 2
+  size: 169, 173
+  orig: 200, 200
+  offset: 7, 7
+  index: -1
+skill02/shouji_00012
+  rotate: false
+  xy: 177, 2
+  size: 188, 155
+  orig: 200, 200
+  offset: 8, 20
+  index: -1
+skill02/shouji_00013
+  rotate: false
+  xy: 367, 2
+  size: 167, 143
+  orig: 200, 200
+  offset: 21, 29
+  index: -1
+skill0/suduxian0023
+  rotate: true
+  xy: 651, 345
+  size: 45, 181
+  orig: 45, 181
+  offset: 0, 0
+  index: -1
+skill03/bingqichuxian20_00004
+  rotate: false
+  xy: 328, 345
+  size: 139, 57
+  orig: 200, 75
+  offset: 25, 10
+  index: -1
+skill03/liangguang_00024
+  rotate: false
+  xy: 104, 173
+  size: 78, 78
+  orig: 100, 100
+  offset: 8, 11
+  index: -1
+skill03/kuosanyinbo_00024
+  rotate: true
+  xy: 553, 345
+  size: 48, 96
+  orig: 80, 100
+  offset: 17, 3
+  index: -1
+skill03/bingqichuxian20_00005
+  rotate: false
+  xy: 168, 345
+  size: 158, 61
+  orig: 200, 75
+  offset: 12, 7
+  index: -1
+skill03/bingqichuxian20_00007
+  rotate: false
+  xy: 737, 272
+  size: 174, 64
+  orig: 200, 75
+  offset: 9, 5
+  index: -1
+skill03/bingqichuxian20_00006
+  rotate: false
+  xy: 2, 345
+  size: 164, 63
+  orig: 200, 75
+  offset: 10, 5
+  index: -1
+skill03/bingqichuxian20_00003
+  rotate: false
+  xy: 913, 272
+  size: 93, 56
+  orig: 200, 75
+  offset: 50, 11
+  index: -1
+skill03/bingqichuxian20_00002
+  rotate: false
+  xy: 469, 345
+  size: 82, 51
+  orig: 200, 75
+  offset: 52, 14
+  index: -1
+skill03/daliangdian_00024
+  rotate: false
+  xy: 2, 173
+  size: 100, 97
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+skill03/bingqichuxian20_00009
+  rotate: false
+  xy: 189, 272
+  size: 181, 67
+  orig: 200, 75
+  offset: 8, 5
+  index: -1
+skill03/bingqichuxian20_00008
+  rotate: false
+  xy: 557, 272
+  size: 178, 66
+  orig: 200, 75
+  offset: 8, 5
+  index: -1
+skill03/bingqichuxian20_00014
+  rotate: false
+  xy: 184, 173
+  size: 194, 74
+  orig: 200, 75
+  offset: 0, 1
+  index: -1
+skill03/bingqichuxian20_00015
+  rotate: false
+  xy: 380, 173
+  size: 194, 74
+  orig: 200, 75
+  offset: 0, 1
+  index: -1
+skill03/bingqichuxian20_00012
+  rotate: false
+  xy: 576, 173
+  size: 187, 72
+  orig: 200, 75
+  offset: 5, 1
+  index: -1
+skill03/bingqichuxian20_00013
+  rotate: false
+  xy: 765, 173
+  size: 193, 72
+  orig: 200, 75
+  offset: 1, 1
+  index: -1
+skill03/bingqichuxian20_00010
+  rotate: false
+  xy: 372, 272
+  size: 183, 67
+  orig: 200, 75
+  offset: 7, 5
+  index: -1
+skill03/bingqichuxian20_00011
+  rotate: false
+  xy: 2, 272
+  size: 185, 71
+  orig: 200, 75
+  offset: 6, 2
+  index: -1

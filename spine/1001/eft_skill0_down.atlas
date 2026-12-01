@@ -1,0 +1,89 @@
+
+eft_skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/eft_down20007
+  rotate: false
+  xy: 2, 2
+  size: 240, 117
+  orig: 265, 148
+  offset: 11, 16
+  index: -1
+images/effect/skill0/eft_down20005
+  rotate: false
+  xy: 2, 121
+  size: 235, 111
+  orig: 265, 148
+  offset: 16, 21
+  index: -1
+images/effect/skill0/eft_down20003
+  rotate: false
+  xy: 244, 2
+  size: 240, 111
+  orig: 265, 148
+  offset: 17, 20
+  index: -1
+images/effect/skill0/eft_down20001
+  rotate: false
+  xy: 239, 121
+  size: 208, 95
+  orig: 265, 148
+  offset: 33, 33
+  index: -1
+
+eft_skill0_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/eft_down10005
+  rotate: false
+  xy: 2, 2
+  size: 105, 60
+  orig: 120, 64
+  offset: 8, 2
+  index: -1
+images/effect/skill0/eft_down10007
+  rotate: false
+  xy: 221, 2
+  size: 108, 59
+  orig: 120, 64
+  offset: 5, 4
+  index: -1
+images/effect/skill0/eft_down10001
+  rotate: false
+  xy: 225, 64
+  size: 103, 53
+  orig: 120, 64
+  offset: 10, 7
+  index: -1
+images/effect/skill0/eft_down10003
+  rotate: false
+  xy: 2, 64
+  size: 106, 55
+  orig: 120, 64
+  offset: 9, 6
+  index: -1
+images/effect/skill0/eft_down10013
+  rotate: false
+  xy: 331, 2
+  size: 109, 57
+  orig: 120, 64
+  offset: 4, 4
+  index: -1
+images/effect/skill0/eft_down10011
+  rotate: false
+  xy: 110, 64
+  size: 113, 55
+  orig: 120, 64
+  offset: 0, 6
+  index: -1
+images/effect/skill0/eft_down10009
+  rotate: false
+  xy: 109, 2
+  size: 110, 60
+  orig: 120, 64
+  offset: 2, 3
+  index: -1

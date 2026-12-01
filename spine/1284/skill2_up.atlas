@@ -1,0 +1,167 @@
+
+skill2_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/tuowei_00020
+  rotate: true
+  xy: 584, 361
+  size: 55, 197
+  orig: 105, 210
+  offset: 50, 13
+  index: -1
+effect/skill2/tuowei_00021
+  rotate: true
+  xy: 783, 361
+  size: 55, 197
+  orig: 105, 210
+  offset: 50, 13
+  index: -1
+effect/skill2/daji_00023
+  rotate: false
+  xy: 2, 2
+  size: 231, 231
+  orig: 231, 231
+  offset: 0, 0
+  index: -1
+effect/skill2/xian_00023
+  rotate: false
+  xy: 189, 235
+  size: 111, 115
+  orig: 196, 196
+  offset: 56, 81
+  index: -1
+effect/skill2/xian_00022
+  rotate: true
+  xy: 859, 2
+  size: 124, 141
+  orig: 196, 196
+  offset: 44, 55
+  index: -1
+effect/skill2/xian_00021
+  rotate: true
+  xy: 691, 2
+  size: 125, 166
+  orig: 196, 196
+  offset: 43, 30
+  index: -1
+effect/skill2/xian_00020
+  rotate: true
+  xy: 2, 235
+  size: 124, 185
+  orig: 196, 196
+  offset: 43, 11
+  index: -1
+effect/skill2/xian_00025
+  rotate: false
+  xy: 87, 361
+  size: 96, 63
+  orig: 196, 196
+  offset: 56, 133
+  index: -1
+effect/skill2/gc_00015
+  rotate: false
+  xy: 468, 2
+  size: 221, 136
+  orig: 245, 140
+  offset: 15, 4
+  index: -1
+effect/skill2/fenghuang_00021
+  rotate: true
+  xy: 2, 428
+  size: 52, 63
+  orig: 91, 175
+  offset: 0, 112
+  index: -1
+effect/skill2/fenghuang_00020
+  rotate: false
+  xy: 468, 140
+  size: 91, 91
+  orig: 91, 175
+  offset: 0, 84
+  index: -1
+effect/skill2/tuowei_00019
+  rotate: true
+  xy: 385, 361
+  size: 55, 197
+  orig: 105, 210
+  offset: 50, 13
+  index: -1
+effect/skill2/tuowei_00018
+  rotate: true
+  xy: 185, 361
+  size: 55, 198
+  orig: 105, 210
+  offset: 50, 12
+  index: -1
+effect/skill2/xian_00018
+  rotate: true
+  xy: 683, 235
+  size: 91, 146
+  orig: 196, 196
+  offset: 69, 8
+  index: -1
+effect/skill2/xian_00019
+  rotate: true
+  xy: 302, 235
+  size: 109, 182
+  orig: 196, 196
+  offset: 50, 9
+  index: -1
+effect/skill2/xian_00016
+  rotate: false
+  xy: 2, 361
+  size: 83, 65
+  orig: 196, 196
+  offset: 77, 7
+  index: -1
+effect/skill2/xian_00017
+  rotate: true
+  xy: 831, 235
+  size: 83, 108
+  orig: 196, 196
+  offset: 77, 8
+  index: -1
+effect/skill2/kuosan_00015
+  rotate: false
+  xy: 235, 2
+  size: 231, 231
+  orig: 231, 231
+  offset: 0, 0
+  index: -1
+effect/skill2/xian_00024
+  rotate: false
+  xy: 561, 140
+  size: 100, 89
+  orig: 196, 196
+  offset: 56, 107
+  index: -1
+effect/skill2/fenghuang_00019
+  rotate: true
+  xy: 691, 129
+  size: 91, 139
+  orig: 91, 175
+  offset: 0, 36
+  index: -1
+effect/skill2/tw_00022
+  rotate: true
+  xy: 486, 235
+  size: 105, 195
+  orig: 105, 210
+  offset: 0, 15
+  index: -1
+effect/skill2/fenghuang_00016
+  rotate: false
+  xy: 941, 235
+  size: 81, 82
+  orig: 91, 175
+  offset: 0, 6
+  index: -1
+effect/skill2/fenghuang_00017
+  rotate: true
+  xy: 859, 128
+  size: 91, 139
+  orig: 91, 175
+  offset: 0, 6
+  index: -1

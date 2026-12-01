@@ -1,0 +1,76 @@
+
+skill3_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoji_eft_00024
+  rotate: false
+  xy: 241, 147
+  size: 62, 96
+  orig: 300, 150
+  offset: 183, 49
+  index: -1
+baoji_eft_00017
+  rotate: false
+  xy: 635, 147
+  size: 115, 51
+  orig: 300, 150
+  offset: 15, 36
+  index: -1
+baoji_eft_00018
+  rotate: false
+  xy: 430, 147
+  size: 203, 53
+  orig: 300, 150
+  offset: 36, 34
+  index: -1
+baoji_eft_00026
+  rotate: false
+  xy: 305, 147
+  size: 61, 78
+  orig: 300, 150
+  offset: 190, 52
+  index: -1
+baoji_eft_00025
+  rotate: false
+  xy: 368, 147
+  size: 60, 78
+  orig: 300, 150
+  offset: 186, 51
+  index: -1
+baoji_eft_00019
+  rotate: false
+  xy: 2, 2
+  size: 287, 143
+  orig: 300, 150
+  offset: 0, 0
+  index: -1
+baoji_eft_00023
+  rotate: false
+  xy: 547, 2
+  size: 205, 137
+  orig: 300, 150
+  offset: 71, 0
+  index: -1
+baoji_eft_00022
+  rotate: false
+  xy: 2, 147
+  size: 237, 135
+  orig: 300, 150
+  offset: 63, 0
+  index: -1
+baoji_eft_00021
+  rotate: false
+  xy: 754, 2
+  size: 244, 135
+  orig: 300, 150
+  offset: 56, 0
+  index: -1
+baoji_eft_00020
+  rotate: false
+  xy: 291, 2
+  size: 254, 138
+  orig: 300, 150
+  offset: 20, 0
+  index: -1

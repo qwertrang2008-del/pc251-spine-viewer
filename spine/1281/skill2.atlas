@@ -1,0 +1,47 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/xing_00003
+  rotate: false
+  xy: 240, 2
+  size: 167, 151
+  orig: 245, 168
+  offset: 75, 10
+  index: -1
+effect/skill2/xing_00005
+  rotate: false
+  xy: 2, 2
+  size: 236, 161
+  orig: 245, 168
+  offset: 0, 0
+  index: -1
+effect/skill2/xing_00010
+  rotate: false
+  xy: 2, 165
+  size: 163, 84
+  orig: 245, 168
+  offset: 5, 13
+  index: -1
+
+skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/xing_00009
+  rotate: false
+  xy: 227, 2
+  size: 155, 95
+  orig: 245, 168
+  offset: 4, 4
+  index: -1
+effect/skill2/xing_00007
+  rotate: false
+  xy: 2, 2
+  size: 223, 128
+  orig: 245, 168
+  offset: 0, 3
+  index: -1

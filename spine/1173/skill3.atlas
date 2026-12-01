@@ -1,0 +1,123 @@
+
+skill3_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/jian30006
+  rotate: false
+  xy: 381, 203
+  size: 378, 191
+  orig: 410, 227
+  offset: 11, 18
+  index: -1
+skill3/huan3
+  rotate: false
+  xy: 247, 400
+  size: 121, 39
+  orig: 126, 51
+  offset: 1, 10
+  index: -1
+skill3/jian30004
+  rotate: false
+  xy: 2, 2
+  size: 368, 199
+  orig: 410, 227
+  offset: 15, 14
+  index: -1
+skill3/jian30005
+  rotate: false
+  xy: 2, 203
+  size: 377, 195
+  orig: 410, 227
+  offset: 4, 16
+  index: -1
+skill3/jian30002
+  rotate: false
+  xy: 761, 203
+  size: 240, 163
+  orig: 410, 227
+  offset: 157, 43
+  index: -1
+skill3/jian30003
+  rotate: false
+  xy: 372, 2
+  size: 284, 196
+  orig: 410, 227
+  offset: 93, 16
+  index: -1
+skill3/jian30001
+  rotate: false
+  xy: 658, 2
+  size: 213, 174
+  orig: 410, 227
+  offset: 177, 37
+  index: -1
+skill3/jian30010
+  rotate: true
+  xy: 2, 400
+  size: 104, 120
+  orig: 317, 176
+  offset: 110, 30
+  index: -1
+skill2/jg
+  rotate: true
+  xy: 124, 400
+  size: 67, 121
+  orig: 82, 155
+  offset: 4, 16
+  index: -1
+skill3/liang
+  rotate: false
+  xy: 370, 400
+  size: 180, 36
+  orig: 182, 37
+  offset: 1, 1
+  index: -1
+skill2/shuag
+  rotate: true
+  xy: 873, 2
+  size: 168, 135
+  orig: 205, 138
+  offset: 2, 3
+  index: -1
+skill2/xueh
+  rotate: false
+  xy: 1010, 2
+  size: 11, 12
+  orig: 16, 16
+  offset: 1, 4
+  index: -1
+
+skill3_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/jian30009
+  rotate: true
+  xy: 382, 2
+  size: 176, 128
+  orig: 317, 176
+  offset: 91, 26
+  index: -1
+skill3/jian30007
+  rotate: false
+  xy: 2, 2
+  size: 378, 190
+  orig: 410, 227
+  offset: 16, 19
+  index: -1
+
+skill3_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/jian30008
+  rotate: false
+  xy: 2, 2
+  size: 259, 143
+  orig: 317, 176
+  offset: 38, 16
+  index: -1

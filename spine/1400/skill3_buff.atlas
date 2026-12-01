@@ -1,0 +1,20 @@
+
+skill3_buff_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bufftubiao
+  rotate: false
+  xy: 123, 2
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+images/quan
+  rotate: false
+  xy: 2, 2
+  size: 119, 118
+  orig: 119, 118
+  offset: 0, 0
+  index: -1

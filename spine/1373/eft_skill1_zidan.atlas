@@ -1,0 +1,41 @@
+
+eft_skill1_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/zidanfire_00000
+  rotate: false
+  xy: 96, 2
+  size: 48, 23
+  orig: 56, 35
+  offset: 5, 7
+  index: -1
+images/skill1/zidanfire_00001
+  rotate: false
+  xy: 146, 2
+  size: 48, 23
+  orig: 56, 35
+  offset: 5, 7
+  index: -1
+images/skill1/zidanfire_00002
+  rotate: false
+  xy: 196, 2
+  size: 51, 21
+  orig: 56, 35
+  offset: 5, 7
+  index: -1
+images/skill1/zidanfire_00003
+  rotate: false
+  xy: 249, 2
+  size: 47, 21
+  orig: 56, 35
+  offset: 6, 8
+  index: -1
+images/Missile
+  rotate: false
+  xy: 2, 2
+  size: 92, 48
+  orig: 92, 48
+  offset: 0, 0
+  index: -1

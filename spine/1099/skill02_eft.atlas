@@ -1,0 +1,132 @@
+
+skill02_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/baoguang_00017
+  rotate: false
+  xy: 239, 186
+  size: 194, 133
+  orig: 200, 150
+  offset: 2, 9
+  index: -1
+skill2/shitou
+  rotate: true
+  xy: 695, 335
+  size: 88, 120
+  orig: 100, 153
+  offset: 7, 8
+  index: -1
+skill2/fenceng_00019
+  rotate: true
+  xy: 144, 335
+  size: 110, 126
+  orig: 200, 150
+  offset: 50, 14
+  index: -1
+skill2/baodian_00001
+  rotate: false
+  xy: 500, 2
+  size: 250, 169
+  orig: 250, 188
+  offset: 0, 6
+  index: -1
+skill2/baodian_00000
+  rotate: false
+  xy: 2, 186
+  size: 235, 147
+  orig: 250, 188
+  offset: 8, 9
+  index: -1
+skill2/baodian_00003
+  rotate: false
+  xy: 254, 2
+  size: 244, 174
+  orig: 250, 188
+  offset: 4, 2
+  index: -1
+skill2/baodian_00002
+  rotate: false
+  xy: 2, 2
+  size: 250, 182
+  orig: 250, 188
+  offset: 0, 0
+  index: -1
+skill2/fenceng_00018
+  rotate: true
+  xy: 272, 335
+  size: 109, 134
+  orig: 200, 150
+  offset: 47, 8
+  index: -1
+skill2/fenceng_00015
+  rotate: false
+  xy: 575, 186
+  size: 169, 115
+  orig: 200, 150
+  offset: 21, 8
+  index: -1
+skill2/guangquan_00003
+  rotate: false
+  xy: 817, 335
+  size: 175, 57
+  orig: 180, 80
+  offset: 3, 9
+  index: -1
+skill2/fenceng_00014
+  rotate: false
+  xy: 570, 335
+  size: 123, 95
+  orig: 200, 150
+  offset: 21, 10
+  index: -1
+skill0/kuosankai
+  rotate: false
+  xy: 817, 394
+  size: 165, 31
+  orig: 200, 50
+  offset: 18, 12
+  index: -1
+skill2/fenceng_00016
+  rotate: false
+  xy: 435, 186
+  size: 138, 119
+  orig: 200, 150
+  offset: 45, 9
+  index: -1
+skill2/kuosanguang_00000
+  rotate: false
+  xy: 408, 335
+  size: 160, 100
+  orig: 160, 100
+  offset: 0, 0
+  index: -1
+skill2/guangkuosan_00017
+  rotate: false
+  xy: 752, 2
+  size: 197, 150
+  orig: 200, 150
+  offset: 3, 0
+  index: -1
+skill2/tu_00017
+  rotate: false
+  xy: 746, 186
+  size: 242, 115
+  orig: 250, 150
+  offset: 0, 5
+  index: -1
+skill2/fenceng_00020
+  rotate: true
+  xy: 951, 2
+  size: 78, 43
+  orig: 200, 150
+  offset: 98, 17
+  index: -1
+skill2/fenceng_00017
+  rotate: true
+  xy: 2, 335
+  size: 110, 140
+  orig: 200, 150
+  offset: 46, 8
+  index: -1

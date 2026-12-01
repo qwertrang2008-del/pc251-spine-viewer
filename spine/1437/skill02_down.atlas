@@ -1,0 +1,20 @@
+
+skill02_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/ray10_00000
+  rotate: false
+  xy: 165, 2
+  size: 173, 52
+  orig: 175, 56
+  offset: 2, 2
+  index: -1
+skill02/guangdian_00000
+  rotate: true
+  xy: 2, 2
+  size: 159, 161
+  orig: 179, 179
+  offset: 9, 8
+  index: -1

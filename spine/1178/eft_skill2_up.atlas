@@ -1,0 +1,62 @@
+
+eft_skill2_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/heidi
+  rotate: false
+  xy: 147, 153
+  size: 58, 54
+  orig: 58, 54
+  offset: 0, 0
+  index: -1
+images/effects/guangman3
+  rotate: false
+  xy: 2, 2
+  size: 149, 149
+  orig: 152, 152
+  offset: 0, 3
+  index: -1
+images/effects/shouji0006
+  rotate: true
+  xy: 850, 2
+  size: 130, 149
+  orig: 231, 190
+  offset: 52, 16
+  index: -1
+images/effects/shouji0005
+  rotate: true
+  xy: 700, 2
+  size: 130, 148
+  orig: 231, 190
+  offset: 52, 16
+  index: -1
+images/effects/shouji0004
+  rotate: true
+  xy: 2, 153
+  size: 113, 143
+  orig: 231, 190
+  offset: 64, 18
+  index: -1
+images/effects/shouji0003
+  rotate: false
+  xy: 514, 2
+  size: 184, 141
+  orig: 231, 190
+  offset: 24, 17
+  index: -1
+images/effects/shouji0002
+  rotate: false
+  xy: 153, 2
+  size: 177, 145
+  orig: 231, 190
+  offset: 24, 14
+  index: -1
+images/effects/shouji0001
+  rotate: false
+  xy: 332, 2
+  size: 180, 144
+  orig: 231, 190
+  offset: 24, 15
+  index: -1

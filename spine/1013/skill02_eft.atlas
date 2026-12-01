@@ -1,0 +1,153 @@
+
+skill02_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02_up/guang01_00039
+  rotate: false
+  xy: 947, 111
+  size: 45, 34
+  orig: 49, 35
+  offset: 1, 0
+  index: -1
+skill02_up/eft_shuihua_00038
+  rotate: false
+  xy: 578, 153
+  size: 130, 109
+  orig: 189, 175
+  offset: 35, 21
+  index: -1
+skill02_up/eft_shuihua_00046
+  rotate: true
+  xy: 316, 2
+  size: 149, 160
+  orig: 189, 175
+  offset: 12, 7
+  index: -1
+skill02_up/eft_shuihua_00047
+  rotate: true
+  xy: 152, 153
+  size: 134, 154
+  orig: 189, 175
+  offset: 29, 13
+  index: -1
+skill02_up/eft_shuihua_00044
+  rotate: true
+  xy: 786, 2
+  size: 146, 159
+  orig: 189, 175
+  offset: 12, 7
+  index: -1
+skill02_up/eft_shuihua_00045
+  rotate: true
+  xy: 154, 2
+  size: 149, 160
+  orig: 189, 175
+  offset: 12, 7
+  index: -1
+skill02_up/eft_shuihua_00042
+  rotate: false
+  xy: 2, 2
+  size: 150, 149
+  orig: 189, 175
+  offset: 12, 6
+  index: -1
+skill02_up/eft_shuihua_00043
+  rotate: true
+  xy: 629, 2
+  size: 146, 155
+  orig: 189, 175
+  offset: 12, 7
+  index: -1
+skill02_up/eft_shuihua_00040
+  rotate: false
+  xy: 2, 153
+  size: 148, 137
+  orig: 189, 175
+  offset: 18, 9
+  index: -1
+skill02_up/eft_shuihua_00041
+  rotate: false
+  xy: 478, 2
+  size: 149, 147
+  orig: 189, 175
+  offset: 13, 6
+  index: -1
+skill02_up/eft_shuihua_00061
+  rotate: true
+  xy: 990, 153
+  size: 48, 33
+  orig: 189, 175
+  offset: 80, 29
+  index: -1
+skill02_up/eft_shuihua_00063
+  rotate: true
+  xy: 990, 203
+  size: 51, 18
+  orig: 189, 175
+  offset: 78, 29
+  index: -1
+skill02_up/eft_shuihua_00065
+  rotate: false
+  xy: 829, 236
+  size: 56, 17
+  orig: 189, 175
+  offset: 75, 29
+  index: -1
+skill02_up/eft_shuihua_00049
+  rotate: false
+  xy: 448, 153
+  size: 128, 128
+  orig: 189, 175
+  offset: 38, 11
+  index: -1
+skill02_up/eft_shuihua_00039
+  rotate: false
+  xy: 308, 153
+  size: 138, 128
+  orig: 189, 175
+  offset: 28, 9
+  index: -1
+skill02_up/guang02_00039
+  rotate: true
+  xy: 829, 153
+  size: 81, 159
+  orig: 84, 175
+  offset: 0, 10
+  index: -1
+skill02_up/eft_shuihua_00051
+  rotate: false
+  xy: 710, 153
+  size: 117, 83
+  orig: 189, 175
+  offset: 41, 10
+  index: -1
+skill02_up/eft_shuihua_00053
+  rotate: true
+  xy: 947, 2
+  size: 107, 77
+  orig: 189, 175
+  offset: 50, 7
+  index: -1
+skill02_up/eft_shuihua_00055
+  rotate: false
+  xy: 2, 292
+  size: 110, 75
+  orig: 189, 175
+  offset: 46, 10
+  index: -1
+skill02_up/eft_shuihua_00057
+  rotate: false
+  xy: 114, 292
+  size: 107, 73
+  orig: 189, 175
+  offset: 49, 8
+  index: -1
+skill02_up/eft_shuihua_00059
+  rotate: false
+  xy: 223, 292
+  size: 65, 57
+  orig: 189, 175
+  offset: 62, 12
+  index: -1

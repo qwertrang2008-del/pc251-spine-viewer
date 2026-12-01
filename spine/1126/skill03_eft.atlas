@@ -1,0 +1,153 @@
+
+skill03_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/bingdao_chuxian_00000
+  rotate: false
+  xy: 935, 105
+  size: 15, 39
+  orig: 175, 280
+  offset: 50, 15
+  index: -1
+skill03/bingdao_chuxian_00002
+  rotate: true
+  xy: 740, 119
+  size: 40, 137
+  orig: 175, 280
+  offset: 49, 14
+  index: -1
+skill03/bingdao_chuxian_00004
+  rotate: true
+  xy: 2, 275
+  size: 73, 233
+  orig: 175, 280
+  offset: 37, 14
+  index: -1
+skill03/bingdao_chuxian_00006
+  rotate: true
+  xy: 648, 275
+  size: 57, 178
+  orig: 175, 280
+  offset: 41, 15
+  index: -1
+skill03/chuxian_00003
+  rotate: false
+  xy: 434, 164
+  size: 138, 96
+  orig: 168, 126
+  offset: 26, 7
+  index: -1
+skill03/chuxian_00002
+  rotate: false
+  xy: 684, 164
+  size: 130, 92
+  orig: 168, 126
+  offset: 28, 7
+  index: -1
+skill03/chuxian_00001
+  rotate: false
+  xy: 302, 164
+  size: 130, 96
+  orig: 168, 126
+  offset: 21, 7
+  index: -1
+skill03/chuxian_00000
+  rotate: false
+  xy: 2, 164
+  size: 158, 109
+  orig: 168, 126
+  offset: 1, 7
+  index: -1
+skill03/chuxian_00007
+  rotate: false
+  xy: 348, 275
+  size: 92, 70
+  orig: 168, 126
+  offset: 66, 7
+  index: -1
+skill03/chuxian_00006
+  rotate: false
+  xy: 442, 275
+  size: 95, 69
+  orig: 168, 126
+  offset: 59, 7
+  index: -1
+skill03/chuxian_00005
+  rotate: false
+  xy: 539, 275
+  size: 107, 62
+  orig: 168, 126
+  offset: 52, 7
+  index: -1
+skill03/chuxian_00004
+  rotate: false
+  xy: 162, 164
+  size: 138, 102
+  orig: 168, 126
+  offset: 27, 7
+  index: -1
+skill03/skill03_eft_00016
+  rotate: false
+  xy: 2, 2
+  size: 217, 160
+  orig: 224, 161
+  offset: 0, 0
+  index: -1
+skill03/skill03_eft_00017
+  rotate: false
+  xy: 740, 2
+  size: 193, 115
+  orig: 224, 161
+  offset: 10, 18
+  index: -1
+skill03/skill03_eft_00018
+  rotate: false
+  xy: 560, 2
+  size: 178, 122
+  orig: 224, 161
+  offset: 24, 15
+  index: -1
+skill03/skill03_eft_00019
+  rotate: false
+  xy: 387, 2
+  size: 171, 131
+  orig: 224, 161
+  offset: 38, 10
+  index: -1
+skill0/baoguang_00037dabaodian
+  rotate: true
+  xy: 237, 275
+  size: 72, 109
+  orig: 72, 109
+  offset: 0, 0
+  index: -1
+skill03/skill03_eft_00021
+  rotate: false
+  xy: 816, 164
+  size: 116, 90
+  orig: 224, 161
+  offset: 66, 11
+  index: -1
+skill03/skill03_eft_00020
+  rotate: false
+  xy: 221, 2
+  size: 164, 141
+  orig: 224, 161
+  offset: 52, 1
+  index: -1
+skill03/skill03_eft_00023
+  rotate: true
+  xy: 935, 2
+  size: 101, 88
+  orig: 224, 161
+  offset: 93, 7
+  index: -1
+skill03/skill03_eft_00022
+  rotate: false
+  xy: 574, 164
+  size: 108, 95
+  orig: 224, 161
+  offset: 80, 4
+  index: -1

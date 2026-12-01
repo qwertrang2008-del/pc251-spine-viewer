@@ -1,0 +1,34 @@
+
+skill0_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/baokaiquanh
+  rotate: false
+  xy: 183, 2
+  size: 143, 144
+  orig: 158, 158
+  offset: 8, 7
+  index: -1
+Light_Red
+  rotate: false
+  xy: 328, 90
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+skill0_2/dilie030507
+  rotate: false
+  xy: 328, 2
+  size: 173, 86
+  orig: 173, 86
+  offset: 0, 0
+  index: -1
+skill0_2/kuosankai_00023
+  rotate: true
+  xy: 2, 2
+  size: 150, 179
+  orig: 180, 180
+  offset: 8, 1
+  index: -1

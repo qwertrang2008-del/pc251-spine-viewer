@@ -1,0 +1,76 @@
+
+skill03_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/yanwubaoza_00042
+  rotate: false
+  xy: 823, 2
+  size: 158, 150
+  orig: 180, 180
+  offset: 12, 17
+  index: -1
+skill3/yanwubaoza_00043
+  rotate: false
+  xy: 332, 2
+  size: 171, 158
+  orig: 180, 180
+  offset: 9, 15
+  index: -1
+skill3/yanwubaoza_00040
+  rotate: true
+  xy: 167, 2
+  size: 162, 163
+  orig: 180, 180
+  offset: 8, 2
+  index: -1
+skill3/yanwubaoza_00041
+  rotate: false
+  xy: 338, 166
+  size: 162, 140
+  orig: 180, 180
+  offset: 8, 17
+  index: -1
+skill3/yanwubaoza_00046
+  rotate: false
+  xy: 2, 166
+  size: 165, 148
+  orig: 180, 180
+  offset: 15, 12
+  index: -1
+skill3/yanwubaoza_00047
+  rotate: false
+  xy: 505, 2
+  size: 157, 157
+  orig: 180, 180
+  offset: 23, 6
+  index: -1
+skill3/yanwubaoza_00044
+  rotate: false
+  xy: 169, 166
+  size: 167, 141
+  orig: 180, 180
+  offset: 13, 16
+  index: -1
+skill3/yanwubaoza_00045
+  rotate: false
+  xy: 502, 166
+  size: 167, 139
+  orig: 180, 180
+  offset: 13, 16
+  index: -1
+skill3/yanwubaoza_00048
+  rotate: false
+  xy: 664, 2
+  size: 157, 157
+  orig: 180, 180
+  offset: 23, 6
+  index: -1
+skill3/yanwubaoza_00039
+  rotate: true
+  xy: 2, 2
+  size: 162, 163
+  orig: 180, 180
+  offset: 8, 2
+  index: -1

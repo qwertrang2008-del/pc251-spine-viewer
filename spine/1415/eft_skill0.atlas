@@ -1,0 +1,131 @@
+
+eft_skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0/dgs0009
+  rotate: false
+  xy: 227, 461
+  size: 222, 43
+  orig: 496, 475
+  offset: 117, 207
+  index: -1
+images/effects/skill0/dgs0008
+  rotate: false
+  xy: 2, 264
+  size: 302, 195
+  orig: 496, 475
+  offset: 57, 129
+  index: -1
+images/effects/skill0/dgs0010
+  rotate: false
+  xy: 451, 461
+  size: 223, 42
+  orig: 496, 475
+  offset: 111, 208
+  index: -1
+images/effects/skill0/dgs0011
+  rotate: false
+  xy: 2, 461
+  size: 223, 45
+  orig: 496, 475
+  offset: 105, 206
+  index: -1
+images/effects/skill0/dgs0003
+  rotate: false
+  xy: 608, 264
+  size: 315, 162
+  orig: 496, 475
+  offset: 48, 154
+  index: -1
+images/effects/skill0/dgs0002
+  rotate: false
+  xy: 606, 2
+  size: 300, 231
+  orig: 496, 475
+  offset: 32, 89
+  index: -1
+images/effects/skill0/dgs0001
+  rotate: false
+  xy: 2, 2
+  size: 302, 260
+  orig: 496, 475
+  offset: 28, 98
+  index: -1
+images/effects/skill0/dgs0007
+  rotate: false
+  xy: 306, 264
+  size: 300, 186
+  orig: 496, 475
+  offset: 59, 134
+  index: -1
+images/effects/skill0/dgs0006
+  rotate: false
+  xy: 306, 2
+  size: 298, 248
+  orig: 496, 475
+  offset: 60, 139
+  index: -1
+images/effects/skill0/dg1
+  rotate: true
+  xy: 908, 90
+  size: 161, 53
+  orig: 624, 83
+  offset: 50, 13
+  index: -1
+images/effects/skill0/bai
+  rotate: false
+  xy: 997, 2
+  size: 27, 15
+  orig: 27, 15
+  offset: 0, 0
+  index: -1
+images/effects/skill0/bao
+  rotate: false
+  xy: 908, 2
+  size: 87, 86
+  orig: 99, 99
+  offset: 5, 7
+  index: -1
+
+eft_skill0_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill3dibu
+  rotate: false
+  xy: 2, 161
+  size: 541, 52
+  orig: 544, 55
+  offset: 0, 2
+  index: -1
+images/effects/skill0/dg2
+  rotate: false
+  xy: 600, 66
+  size: 371, 59
+  orig: 624, 83
+  offset: 78, 13
+  index: -1
+images/effects/skill0/dg3
+  rotate: false
+  xy: 600, 2
+  size: 373, 62
+  orig: 625, 88
+  offset: 171, 14
+  index: -1
+images/effects/skill0/dgs0005
+  rotate: false
+  xy: 301, 2
+  size: 297, 155
+  orig: 496, 475
+  offset: 60, 153
+  index: -1
+images/effects/skill0/dgs0004
+  rotate: false
+  xy: 2, 2
+  size: 297, 157
+  orig: 496, 475
+  offset: 63, 149
+  index: -1

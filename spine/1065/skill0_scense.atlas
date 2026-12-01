@@ -1,0 +1,27 @@
+
+skill0_scense_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0_scense/line
+  rotate: false
+  xy: 260, 2
+  size: 62, 73
+  orig: 62, 73
+  offset: 0, 0
+  index: -1
+images/effect/skill0_scense/heibian
+  rotate: false
+  xy: 324, 2
+  size: 54, 40
+  orig: 54, 40
+  offset: 0, 0
+  index: -1
+images/effect/skill0_scense/dicen
+  rotate: false
+  xy: 2, 2
+  size: 256, 95
+  orig: 259, 96
+  offset: 0, 1
+  index: -1

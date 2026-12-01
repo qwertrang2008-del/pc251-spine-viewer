@@ -1,0 +1,34 @@
+
+skill01_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/qiangkou_00055
+  rotate: false
+  xy: 174, 2
+  size: 78, 23
+  orig: 125, 40
+  offset: 16, 9
+  index: -1
+skill1/qiangkou_00054
+  rotate: false
+  xy: 254, 2
+  size: 63, 19
+  orig: 125, 40
+  offset: 18, 12
+  index: -1
+skill1/qiangkou_00057
+  rotate: false
+  xy: 2, 2
+  size: 100, 33
+  orig: 125, 40
+  offset: 5, 4
+  index: -1
+skill1/qiangkou_00056
+  rotate: false
+  xy: 104, 2
+  size: 68, 30
+  orig: 125, 40
+  offset: 11, 7
+  index: -1

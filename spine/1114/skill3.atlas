@@ -1,0 +1,496 @@
+
+skill3_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effet2/skill2/juqi_00013
+  rotate: true
+  xy: 1234, 492
+  size: 103, 124
+  orig: 161, 161
+  offset: 22, 21
+  index: -1
+effet2/skill2/huiju_00005
+  rotate: true
+  xy: 1105, 603
+  size: 73, 105
+  orig: 161, 161
+  offset: 0, 13
+  index: -1
+effet2/skill2/qiu_00021
+  rotate: true
+  xy: 2, 492
+  size: 109, 110
+  orig: 140, 140
+  offset: 15, 18
+  index: -1
+effet2/skill2/juqi_00007
+  rotate: true
+  xy: 1466, 603
+  size: 68, 97
+  orig: 161, 161
+  offset: 17, 45
+  index: -1
+effet2/skill2/bao_00030
+  rotate: true
+  xy: 2, 356
+  size: 134, 200
+  orig: 224, 259
+  offset: 16, 41
+  index: -1
+effet2/skill2/bao_00031
+  rotate: true
+  xy: 354, 356
+  size: 126, 202
+  orig: 224, 259
+  offset: 16, 39
+  index: -1
+effet2/skill2/bao_00032
+  rotate: true
+  xy: 1719, 197
+  size: 135, 184
+  orig: 224, 259
+  offset: 16, 56
+  index: -1
+effet2/skill2/bao_00033
+  rotate: true
+  xy: 1360, 492
+  size: 102, 180
+  orig: 224, 259
+  offset: 16, 61
+  index: -1
+effet2/skill2/bao_00034
+  rotate: true
+  xy: 161, 197
+  size: 153, 185
+  orig: 224, 259
+  offset: 17, 56
+  index: -1
+effet2/skill2/bao_00035
+  rotate: true
+  xy: 1729, 2
+  size: 158, 184
+  orig: 224, 259
+  offset: 16, 56
+  index: -1
+effet2/skill2/bao_00036
+  rotate: true
+  xy: 1542, 2
+  size: 160, 185
+  orig: 224, 259
+  offset: 16, 55
+  index: -1
+effet2/skill2/huiju_00014
+  rotate: false
+  xy: 1804, 603
+  size: 61, 50
+  orig: 161, 161
+  offset: 77, 21
+  index: -1
+effet2/skill2/ci_00013
+  rotate: true
+  xy: 137, 603
+  size: 95, 112
+  orig: 210, 182
+  offset: 44, 33
+  index: -1
+effet2/skill2/ci_00012
+  rotate: true
+  xy: 388, 492
+  size: 106, 114
+  orig: 210, 182
+  offset: 42, 32
+  index: -1
+effet2/skill2/ci_00011
+  rotate: false
+  xy: 1344, 356
+  size: 116, 118
+  orig: 210, 182
+  offset: 40, 30
+  index: -1
+effet2/skill2/ci_00010
+  rotate: true
+  xy: 1212, 356
+  size: 122, 130
+  orig: 210, 182
+  offset: 40, 25
+  index: -1
+effet2/skill2/ci_00017
+  rotate: true
+  xy: 1565, 603
+  size: 59, 77
+  orig: 210, 182
+  offset: 62, 49
+  index: -1
+effet2/skill2/ci_00016
+  rotate: true
+  xy: 1286, 603
+  size: 70, 90
+  orig: 210, 182
+  offset: 56, 43
+  index: -1
+effet2/skill2/ci_00015
+  rotate: true
+  xy: 698, 603
+  size: 80, 99
+  orig: 210, 182
+  offset: 51, 39
+  index: -1
+effet2/skill2/ci_00014
+  rotate: true
+  xy: 386, 603
+  size: 87, 107
+  orig: 210, 182
+  offset: 47, 35
+  index: -1
+effet2/skill2/juqi_00010
+  rotate: true
+  xy: 1768, 492
+  size: 98, 137
+  orig: 161, 161
+  offset: 15, 20
+  index: -1
+effet2/skill2/juqi_00011
+  rotate: true
+  xy: 1096, 492
+  size: 103, 136
+  orig: 161, 161
+  offset: 15, 18
+  index: -1
+effet2/skill2/juqi_00012
+  rotate: true
+  xy: 662, 492
+  size: 104, 136
+  orig: 161, 161
+  offset: 17, 17
+  index: -1
+effet2/skill2/huiju_00010
+  rotate: true
+  xy: 949, 492
+  size: 104, 145
+  orig: 161, 161
+  offset: 36, 0
+  index: -1
+effet2/skill2/juqi_00014
+  rotate: true
+  xy: 1900, 356
+  size: 109, 118
+  orig: 161, 161
+  offset: 28, 15
+  index: -1
+effet2/skill2/juqi_00015
+  rotate: true
+  xy: 114, 492
+  size: 108, 110
+  orig: 161, 161
+  offset: 38, 11
+  index: -1
+effet2/skill2/juqi_00016
+  rotate: true
+  xy: 1907, 492
+  size: 97, 102
+  orig: 161, 161
+  offset: 48, 10
+  index: -1
+effet2/skill2/juqi_00017
+  rotate: true
+  xy: 612, 603
+  size: 83, 84
+  orig: 161, 161
+  offset: 63, 9
+  index: -1
+effet2/skill2/xing_00031
+  rotate: false
+  xy: 1915, 158
+  size: 32, 32
+  orig: 35, 35
+  offset: 3, 1
+  index: -1
+effet2/skill2/juqi_00006
+  rotate: true
+  xy: 1725, 603
+  size: 52, 77
+  orig: 161, 161
+  offset: 20, 57
+  index: -1
+effet2/skill2/juqi_00018
+  rotate: false
+  xy: 1029, 603
+  size: 74, 75
+  orig: 161, 161
+  offset: 72, 10
+  index: -1
+effet2/skill2/juqi_00019
+  rotate: false
+  xy: 1212, 603
+  size: 72, 71
+  orig: 161, 161
+  offset: 74, 11
+  index: -1
+effet2/skill2/huiju_00015
+  rotate: false
+  xy: 1867, 603
+  size: 50, 47
+  orig: 161, 161
+  offset: 87, 22
+  index: -1
+effet2/skill2/juqi_00009
+  rotate: true
+  xy: 251, 603
+  size: 95, 133
+  orig: 161, 161
+  offset: 15, 23
+  index: -1
+effet2/skill2/juqi_00008
+  rotate: true
+  xy: 495, 603
+  size: 83, 115
+  orig: 161, 161
+  offset: 16, 36
+  index: -1
+effet2/skill2/bao_00023
+  rotate: true
+  xy: 1100, 2
+  size: 172, 230
+  orig: 224, 259
+  offset: 16, 0
+  index: -1
+effet2/skill2/bao_00022
+  rotate: true
+  xy: 1462, 197
+  size: 135, 255
+  orig: 224, 259
+  offset: 16, 0
+  index: -1
+effet2/skill2/boli_00023
+  rotate: false
+  xy: 927, 197
+  size: 150, 140
+  orig: 280, 385
+  offset: 90, 0
+  index: -1
+effet2/skill2/bao_00027
+  rotate: true
+  xy: 1332, 2
+  size: 171, 208
+  orig: 224, 259
+  offset: 16, 33
+  index: -1
+effet2/skill2/bao_00026
+  rotate: true
+  xy: 242, 2
+  size: 193, 205
+  orig: 224, 259
+  offset: 16, 34
+  index: -1
+effet2/skill2/bao_00025
+  rotate: true
+  xy: 2, 2
+  size: 193, 238
+  orig: 224, 259
+  offset: 16, 3
+  index: -1
+effet2/skill2/bao_00024
+  rotate: true
+  xy: 449, 2
+  size: 187, 232
+  orig: 224, 259
+  offset: 16, 3
+  index: -1
+effet2/skill2/huiju_00008
+  rotate: true
+  xy: 1059, 356
+  size: 122, 151
+  orig: 161, 161
+  offset: 20, 10
+  index: -1
+effet2/skill2/bao_00029
+  rotate: true
+  xy: 683, 2
+  size: 179, 200
+  orig: 224, 259
+  offset: 16, 41
+  index: -1
+effet2/skill2/bao_00028
+  rotate: true
+  xy: 885, 2
+  size: 175, 213
+  orig: 224, 259
+  offset: 16, 28
+  index: -1
+effet2/skill2/skill2_00022
+  rotate: false
+  xy: 2, 701
+  size: 365, 50
+  orig: 385, 140
+  offset: 9, 37
+  index: -1
+effet2/skill2/huiju_00009
+  rotate: true
+  xy: 1462, 356
+  size: 114, 148
+  orig: 161, 161
+  offset: 27, 13
+  index: -1
+effet2/skill2/ci_00004
+  rotate: true
+  xy: 799, 603
+  size: 78, 113
+  orig: 210, 182
+  offset: 67, 8
+  index: -1
+effet2/skill2/ci_00005
+  rotate: true
+  xy: 226, 492
+  size: 107, 160
+  orig: 210, 182
+  offset: 68, 9
+  index: -1
+effet2/skill2/ci_00006
+  rotate: true
+  xy: 504, 492
+  size: 104, 156
+  orig: 210, 182
+  offset: 68, 10
+  index: -1
+effet2/skill2/ci_00007
+  rotate: false
+  xy: 1915, 2
+  size: 128, 154
+  orig: 210, 182
+  offset: 44, 11
+  index: -1
+effet2/skill2/boli_00024
+  rotate: true
+  xy: 348, 197
+  size: 149, 238
+  orig: 280, 385
+  offset: 89, 0
+  index: -1
+effet2/skill2/boli_00025
+  rotate: true
+  xy: 588, 197
+  size: 149, 337
+  orig: 280, 385
+  offset: 88, 0
+  index: -1
+effet2/skill2/boli_00026
+  rotate: true
+  xy: 1079, 197
+  size: 139, 381
+  orig: 280, 385
+  offset: 92, 4
+  index: -1
+effet2/skill2/boli_00027
+  rotate: true
+  xy: 710, 356
+  size: 125, 347
+  orig: 280, 385
+  offset: 99, 38
+  index: -1
+effet2/skill2/boli_00028
+  rotate: true
+  xy: 1612, 356
+  size: 112, 286
+  orig: 280, 385
+  offset: 105, 99
+  index: -1
+effet2/skill2/boli_00029
+  rotate: true
+  xy: 1542, 492
+  size: 102, 224
+  orig: 280, 385
+  offset: 109, 161
+  index: -1
+effet2/skill2/huiju_00006
+  rotate: true
+  xy: 800, 492
+  size: 104, 147
+  orig: 161, 161
+  offset: 1, 14
+  index: -1
+effet2/skill2/huiju_00007
+  rotate: true
+  xy: 204, 356
+  size: 128, 148
+  orig: 161, 161
+  offset: 3, 13
+  index: -1
+effet2/skill2/ci_00008
+  rotate: true
+  xy: 558, 356
+  size: 126, 150
+  orig: 210, 182
+  offset: 44, 14
+  index: -1
+effet2/skill2/ci_00009
+  rotate: true
+  xy: 1905, 197
+  size: 128, 142
+  orig: 210, 182
+  offset: 39, 19
+  index: -1
+effet2/skill2/juqi_00005
+  rotate: false
+  xy: 1986, 603
+  size: 40, 44
+  orig: 161, 161
+  offset: 25, 72
+  index: -1
+effet2/skill2/boli_00022
+  rotate: false
+  xy: 1725, 657
+  size: 71, 40
+  orig: 280, 385
+  offset: 103, 1
+  index: -1
+effet2/skill2/huiju_00013
+  rotate: true
+  xy: 1378, 603
+  size: 68, 86
+  orig: 161, 161
+  offset: 71, 4
+  index: -1
+effet2/skill2/kuosan_00022
+  rotate: false
+  xy: 2, 197
+  size: 157, 157
+  orig: 161, 161
+  offset: 3, 1
+  index: -1
+effet2/skill2/huiju_00012
+  rotate: true
+  xy: 914, 603
+  size: 78, 113
+  orig: 161, 161
+  offset: 61, 1
+  index: -1
+effet2/skill2/ci_00003
+  rotate: false
+  xy: 1644, 603
+  size: 79, 53
+  orig: 210, 182
+  offset: 67, 6
+  index: -1
+effet2/skill2/ci_00018
+  rotate: true
+  xy: 1919, 603
+  size: 45, 65
+  orig: 210, 182
+  offset: 69, 54
+  index: -1
+effet2/skill2/huiju_00011
+  rotate: true
+  xy: 2, 603
+  size: 96, 133
+  orig: 161, 161
+  offset: 44, 0
+  index: -1
+effet2/skill2/shitou_00030
+  rotate: false
+  xy: 1729, 162
+  size: 21, 14
+  orig: 70, 70
+  offset: 26, 27
+  index: -1

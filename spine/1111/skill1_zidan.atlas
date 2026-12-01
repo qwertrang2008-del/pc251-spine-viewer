@@ -1,0 +1,20 @@
+
+skill1_zidan_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effet0/skill0/sjjian_00049
+  rotate: true
+  xy: 2, 2
+  size: 177, 520
+  orig: 280, 525
+  offset: 62, 0
+  index: -1
+effet0/skill0/fei_00022
+  rotate: false
+  xy: 524, 2
+  size: 233, 163
+  orig: 245, 182
+  offset: 10, 0
+  index: -1

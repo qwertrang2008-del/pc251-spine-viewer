@@ -1,0 +1,138 @@
+
+skill03_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03/xxxxx
+  rotate: false
+  xy: 945, 280
+  size: 45, 45
+  orig: 45, 45
+  offset: 0, 0
+  index: -1
+03/ld_00007
+  rotate: true
+  xy: 482, 280
+  size: 198, 212
+  orig: 540, 540
+  offset: 276, 195
+  index: -1
+03/ld_00002
+  rotate: false
+  xy: 873, 137
+  size: 115, 87
+  orig: 540, 540
+  offset: 217, 156
+  index: -1
+03/ld_00003
+  rotate: false
+  xy: 873, 2
+  size: 140, 133
+  orig: 540, 540
+  offset: 292, 188
+  index: -1
+0/skill03huidao_00000
+  rotate: false
+  xy: 227, 280
+  size: 253, 209
+  orig: 450, 243
+  offset: 164, 30
+  index: -1
+03/ld_00008
+  rotate: false
+  xy: 696, 280
+  size: 194, 184
+  orig: 540, 540
+  offset: 216, 156
+  index: -1
+03/baodian_00023
+  rotate: true
+  xy: 2, 280
+  size: 216, 223
+  orig: 540, 493
+  offset: 254, 189
+  index: -1
+03/baodian_00021
+  rotate: false
+  xy: 2, 2
+  size: 290, 276
+  orig: 540, 493
+  offset: 162, 138
+  index: -1
+03/baodian_00016
+  rotate: false
+  xy: 294, 2
+  size: 282, 273
+  orig: 540, 493
+  offset: 124, 103
+  index: -1
+03/baodian_00017
+  rotate: false
+  xy: 578, 2
+  size: 293, 273
+  orig: 540, 493
+  offset: 135, 120
+  index: -1
+03/ld_00010
+  rotate: true
+  xy: 892, 280
+  size: 162, 51
+  orig: 540, 540
+  offset: 108, 155
+  index: -1
+
+skill03_eft_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03/skill03guangci_00011_00011
+  rotate: false
+  xy: 376, 262
+  size: 309, 36
+  orig: 405, 315
+  offset: 43, 57
+  index: -1
+0/skill03huidao_00003
+  rotate: false
+  xy: 290, 142
+  size: 302, 60
+  orig: 450, 243
+  offset: 25, 8
+  index: -1
+0/skill03huidao_00002
+  rotate: false
+  xy: 2, 262
+  size: 372, 116
+  orig: 450, 243
+  offset: 25, 6
+  index: -1
+0/skill03huidao_00001
+  rotate: false
+  xy: 290, 2
+  size: 326, 138
+  orig: 450, 243
+  offset: 97, 25
+  index: -1
+03/ld_00009
+  rotate: false
+  xy: 618, 2
+  size: 191, 117
+  orig: 540, 540
+  offset: 156, 156
+  index: -1
+03/baodian_00019
+  rotate: false
+  xy: 2, 2
+  size: 286, 258
+  orig: 540, 493
+  offset: 161, 133
+  index: -1
+0/skill03huidao_00004
+  rotate: false
+  xy: 811, 2
+  size: 213, 49
+  orig: 450, 243
+  offset: 3, 7
+  index: -1

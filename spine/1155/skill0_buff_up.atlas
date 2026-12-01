@@ -1,0 +1,125 @@
+
+skill0_buff_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0/buff0019
+  rotate: true
+  xy: 2, 62
+  size: 55, 78
+  orig: 60, 100
+  offset: 1, 6
+  index: -1
+images/skill0/buff0009
+  rotate: true
+  xy: 268, 62
+  size: 52, 70
+  orig: 60, 100
+  offset: 2, 18
+  index: -1
+images/skill0/buff0015
+  rotate: true
+  xy: 91, 2
+  size: 57, 74
+  orig: 60, 100
+  offset: 0, 7
+  index: -1
+images/skill0/buff0021
+  rotate: true
+  xy: 325, 2
+  size: 56, 72
+  orig: 60, 100
+  offset: 1, 13
+  index: -1
+images/skill0/buff0017
+  rotate: true
+  xy: 255, 2
+  size: 56, 68
+  orig: 60, 100
+  offset: 1, 15
+  index: -1
+images/skill0/buff0005
+  rotate: true
+  xy: 399, 2
+  size: 55, 85
+  orig: 60, 100
+  offset: 1, 9
+  index: -1
+images/skill0/buff0011
+  rotate: false
+  xy: 452, 62
+  size: 42, 49
+  orig: 60, 100
+  offset: 12, 24
+  index: -1
+images/skill0/buff0003
+  rotate: true
+  xy: 2, 2
+  size: 58, 87
+  orig: 60, 100
+  offset: 0, 6
+  index: -1
+images/skill0/buff0013
+  rotate: true
+  xy: 198, 119
+  size: 44, 65
+  orig: 60, 100
+  offset: 12, 13
+  index: -1
+images/skill0/buff0001
+  rotate: true
+  xy: 167, 2
+  size: 56, 86
+  orig: 60, 100
+  offset: 1, 4
+  index: -1
+images/skill0/buff_shandian0002
+  rotate: true
+  xy: 340, 62
+  size: 52, 110
+  orig: 72, 126
+  offset: 8, 4
+  index: -1
+images/skill0/buff_shandian0003
+  rotate: true
+  xy: 163, 62
+  size: 53, 103
+  orig: 72, 126
+  offset: 10, 6
+  index: -1
+images/skill0/buff_shandian0004
+  rotate: true
+  xy: 114, 119
+  size: 46, 82
+  orig: 72, 126
+  offset: 16, 9
+  index: -1
+images/skill0/buff_shandian0001
+  rotate: true
+  xy: 2, 119
+  size: 51, 110
+  orig: 72, 126
+  offset: 7, 6
+  index: -1
+images/skill0/buff0007
+  rotate: true
+  xy: 82, 62
+  size: 53, 79
+  orig: 60, 100
+  offset: 1, 16
+  index: -1
+images/skill0/lizidian0
+  rotate: false
+  xy: 486, 2
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+images/skill0/buff_shandian0005
+  rotate: true
+  xy: 265, 119
+  size: 37, 56
+  orig: 72, 126
+  offset: 18, 26
+  index: -1

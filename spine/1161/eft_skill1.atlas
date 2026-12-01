@@ -1,0 +1,118 @@
+
+eft_skill1_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/quan
+  rotate: false
+  xy: 723, 217
+  size: 202, 135
+  orig: 214, 208
+  offset: 7, 73
+  index: -1
+images/skill2/diguang
+  rotate: false
+  xy: 994, 2
+  size: 16, 5
+  orig: 17, 5
+  offset: 0, 0
+  index: -1
+images/skill1/eft_skill10004
+  rotate: false
+  xy: 2, 423
+  size: 82, 63
+  orig: 98, 82
+  offset: 12, 13
+  index: -1
+images/skill2/skill0_bao_00001
+  rotate: false
+  xy: 2, 217
+  size: 248, 204
+  orig: 250, 225
+  offset: 2, 7
+  index: -1
+images/skill1/eft_skill10001
+  rotate: false
+  xy: 86, 423
+  size: 68, 62
+  orig: 98, 82
+  offset: 13, 13
+  index: -1
+images/skill1/eft_skill10003
+  rotate: false
+  xy: 927, 285
+  size: 76, 65
+  orig: 98, 82
+  offset: 13, 12
+  index: -1
+images/skill2/skill0_bao_00000
+  rotate: false
+  xy: 252, 217
+  size: 250, 190
+  orig: 250, 225
+  offset: 0, 7
+  index: -1
+images/skill2/skill0_bao_00002
+  rotate: false
+  xy: 504, 2
+  size: 244, 209
+  orig: 250, 225
+  offset: 6, 8
+  index: -1
+images/skill2/skill0_bao_00003
+  rotate: false
+  xy: 2, 2
+  size: 249, 213
+  orig: 250, 225
+  offset: 1, 9
+  index: -1
+images/skill2/skill0_bao_00004
+  rotate: false
+  xy: 253, 2
+  size: 249, 211
+  orig: 250, 225
+  offset: 1, 9
+  index: -1
+images/skill2/skill0_bao_00005
+  rotate: false
+  xy: 750, 2
+  size: 242, 208
+  orig: 250, 225
+  offset: 5, 9
+  index: -1
+images/skill2/skill0_bao_00006
+  rotate: false
+  xy: 504, 217
+  size: 217, 174
+  orig: 250, 225
+  offset: 2, 10
+  index: -1
+images/skill1/eft_skill10005
+  rotate: false
+  xy: 156, 423
+  size: 74, 59
+  orig: 98, 82
+  offset: 12, 11
+  index: -1
+images/skill1/eft_skill10006
+  rotate: false
+  xy: 798, 354
+  size: 78, 64
+  orig: 98, 82
+  offset: 11, 8
+  index: -1
+images/skill1/eft_skill10002
+  rotate: false
+  xy: 723, 354
+  size: 73, 64
+  orig: 98, 82
+  offset: 14, 12
+  index: -1
+images/skill1/eft_skill10007
+  rotate: false
+  xy: 927, 217
+  size: 77, 66
+  orig: 98, 82
+  offset: 15, 8
+  index: -1

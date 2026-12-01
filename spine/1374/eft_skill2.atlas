@@ -1,0 +1,61 @@
+
+eft_skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/b_00001
+  rotate: false
+  xy: 2, 2
+  size: 153, 148
+  orig: 196, 196
+  offset: 13, 27
+  index: -1
+images/skill2/b_00003
+  rotate: false
+  xy: 157, 2
+  size: 148, 143
+  orig: 196, 196
+  offset: 18, 30
+  index: -1
+images/skill2/b_00002
+  rotate: false
+  xy: 307, 2
+  size: 144, 135
+  orig: 196, 196
+  offset: 21, 32
+  index: -1
+images/skill0_2/jisuanqi_00040001
+  rotate: false
+  xy: 453, 2
+  size: 33, 32
+  orig: 33, 32
+  offset: 0, 0
+  index: -1
+
+eft_skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/b_00004
+  rotate: false
+  xy: 2, 2
+  size: 146, 135
+  orig: 196, 196
+  offset: 18, 31
+  index: -1
+images/skill2/0_00000
+  rotate: false
+  xy: 280, 2
+  size: 110, 106
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+images/skill2/b_00000
+  rotate: false
+  xy: 150, 2
+  size: 128, 129
+  orig: 196, 196
+  offset: 28, 34
+  index: -1

@@ -1,0 +1,27 @@
+
+skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0_down0004
+  rotate: false
+  xy: 2, 2
+  size: 192, 192
+  orig: 199, 199
+  offset: 0, 7
+  index: -1
+images/effect/skill0_down0002
+  rotate: false
+  xy: 196, 2
+  size: 170, 169
+  orig: 176, 176
+  offset: 1, 4
+  index: -1
+images/effect/skill0_down0003
+  rotate: false
+  xy: 368, 2
+  size: 142, 142
+  orig: 158, 149
+  offset: 6, 5
+  index: -1

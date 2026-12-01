@@ -1,0 +1,68 @@
+
+eft_skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_bomb_00005
+  rotate: false
+  xy: 136, 2
+  size: 132, 127
+  orig: 140, 137
+  offset: 5, 8
+  index: -1
+skill0_bomb_00006
+  rotate: false
+  xy: 270, 2
+  size: 126, 127
+  orig: 140, 137
+  offset: 6, 8
+  index: -1
+skill2_liewen
+  rotate: false
+  xy: 273, 132
+  size: 115, 15
+  orig: 116, 15
+  offset: 0, 0
+  index: -1
+skill0_bomb_00002
+  rotate: false
+  xy: 2, 132
+  size: 133, 119
+  orig: 140, 137
+  offset: 5, 8
+  index: -1
+skill0_bomb_00003
+  rotate: false
+  xy: 137, 132
+  size: 134, 118
+  orig: 140, 137
+  offset: 4, 12
+  index: -1
+skill3_ring_00000
+  rotate: false
+  xy: 398, 2
+  size: 75, 37
+  orig: 90, 53
+  offset: 7, 9
+  index: -1
+bao0003
+  rotate: true
+  xy: 2, 2
+  size: 128, 132
+  orig: 148, 145
+  offset: 10, 8
+  index: -1
+
+eft_skill2_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_bomb_00004
+  rotate: false
+  xy: 2, 2
+  size: 132, 124
+  orig: 140, 137
+  offset: 5, 9
+  index: -1

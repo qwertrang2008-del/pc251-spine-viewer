@@ -1,0 +1,76 @@
+
+eft_skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02_boom/skill02_boom_00014
+  rotate: false
+  xy: 485, 2
+  size: 230, 218
+  orig: 240, 240
+  offset: 3, 15
+  index: -1
+skill02_boom/skill02_boom_00015
+  rotate: false
+  xy: 244, 2
+  size: 239, 230
+  orig: 240, 240
+  offset: 0, 9
+  index: -1
+skill02_boom/skill02_boom_00016
+  rotate: false
+  xy: 2, 2
+  size: 240, 234
+  orig: 240, 240
+  offset: 0, 6
+  index: -1
+skill02_boom/skill02_boom_00017
+  rotate: false
+  xy: 638, 238
+  size: 123, 121
+  orig: 240, 240
+  offset: 56, 64
+  index: -1
+skill02_boom/skill02_boom_00010
+  rotate: false
+  xy: 373, 238
+  size: 135, 127
+  orig: 240, 240
+  offset: 57, 53
+  index: -1
+skill02_boom/skill02_boom_00011
+  rotate: false
+  xy: 209, 238
+  size: 162, 153
+  orig: 240, 240
+  offset: 38, 47
+  index: -1
+skill02_boom/skill02_boom_00012
+  rotate: false
+  xy: 2, 238
+  size: 205, 194
+  orig: 240, 240
+  offset: 16, 27
+  index: -1
+skill02_boom/skill02_boom_00013
+  rotate: false
+  xy: 717, 2
+  size: 218, 207
+  orig: 240, 240
+  offset: 9, 21
+  index: -1
+skill02_boom/skill02_boom_00018
+  rotate: false
+  xy: 510, 238
+  size: 126, 123
+  orig: 240, 240
+  offset: 55, 63
+  index: -1
+skill02_boom/skill02_boom_00019
+  rotate: false
+  xy: 763, 238
+  size: 109, 106
+  orig: 180, 180
+  offset: 30, 36
+  index: -1

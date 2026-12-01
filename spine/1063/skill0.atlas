@@ -1,0 +1,222 @@
+
+skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/sdg
+  rotate: false
+  xy: 815, 277
+  size: 54, 32
+  orig: 76, 33
+  offset: 11, 1
+  index: -1
+images/effect/skill0/sd0013
+  rotate: false
+  xy: 920, 265
+  size: 69, 39
+  orig: 227, 386
+  offset: 132, 85
+  index: -1
+images/effect/skill0/sd0010
+  rotate: false
+  xy: 920, 172
+  size: 88, 91
+  orig: 227, 386
+  offset: 109, 44
+  index: -1
+images/effect/skill0/sd0011
+  rotate: false
+  xy: 421, 418
+  size: 87, 76
+  orig: 227, 386
+  offset: 115, 58
+  index: -1
+images/effect/skill3/skill3_end0022
+  rotate: true
+  xy: 970, 55
+  size: 62, 45
+  orig: 190, 227
+  offset: 66, 84
+  index: -1
+images/effect/skill3/skill3_end0020
+  rotate: true
+  xy: 816, 418
+  size: 70, 127
+  orig: 190, 227
+  offset: 61, 48
+  index: -1
+images/effect/skill0/bao0003
+  rotate: false
+  xy: 492, 2
+  size: 147, 150
+  orig: 170, 166
+  offset: 12, 10
+  index: -1
+images/effect/skill0/bao0002
+  rotate: false
+  xy: 156, 172
+  size: 141, 139
+  orig: 170, 166
+  offset: 10, 9
+  index: -1
+images/effect/skill0/bao0001
+  rotate: false
+  xy: 815, 172
+  size: 103, 103
+  orig: 170, 166
+  offset: 31, 34
+  index: -1
+images/effect/skill0/bao0005
+  rotate: true
+  xy: 2, 172
+  size: 142, 152
+  orig: 170, 166
+  offset: 15, 8
+  index: -1
+images/effect/skill0/bao0004
+  rotate: false
+  xy: 340, 2
+  size: 150, 157
+  orig: 170, 166
+  offset: 12, 5
+  index: -1
+images/effect/skill0/sd0001
+  rotate: false
+  xy: 935, 316
+  size: 83, 84
+  orig: 227, 386
+  offset: 61, 284
+  index: -1
+images/effect/skill0/sd0003
+  rotate: true
+  xy: 641, 2
+  size: 145, 327
+  orig: 227, 386
+  offset: 17, 44
+  index: -1
+images/effect/skill0/sd0002
+  rotate: true
+  xy: 2, 316
+  size: 100, 325
+  orig: 227, 386
+  offset: 55, 40
+  index: -1
+images/effect/skill0/sd0005
+  rotate: true
+  xy: 472, 172
+  size: 115, 341
+  orig: 227, 386
+  offset: 67, 24
+  index: -1
+images/effect/skill0/sd0004
+  rotate: true
+  xy: 2, 2
+  size: 168, 336
+  orig: 227, 386
+  offset: 19, 32
+  index: -1
+images/effect/skill0/sd0006
+  rotate: true
+  xy: 329, 316
+  size: 100, 323
+  orig: 227, 386
+  offset: 75, 22
+  index: -1
+images/effect/skill0/sd0009
+  rotate: true
+  xy: 299, 172
+  size: 130, 171
+  orig: 227, 386
+  offset: 61, 41
+  index: -1
+images/effect/skill0/sd0008
+  rotate: true
+  xy: 654, 316
+  size: 100, 279
+  orig: 227, 386
+  offset: 58, 32
+  index: -1
+images/effect/skill0/sdg1
+  rotate: false
+  xy: 970, 2
+  size: 48, 51
+  orig: 69, 69
+  offset: 9, 10
+  index: -1
+images/effect/skill3/skill3_end0018
+  rotate: true
+  xy: 510, 418
+  size: 76, 152
+  orig: 190, 227
+  offset: 60, 28
+  index: -1
+images/effect/skill3/skill3_end0019
+  rotate: true
+  xy: 664, 418
+  size: 73, 150
+  orig: 190, 227
+  offset: 60, 30
+  index: -1
+images/effect/skill3/skill3_end0016
+  rotate: true
+  xy: 2, 418
+  size: 79, 148
+  orig: 190, 227
+  offset: 57, 29
+  index: -1
+images/effect/skill3/skill3_end0017
+  rotate: true
+  xy: 267, 418
+  size: 77, 152
+  orig: 190, 227
+  offset: 57, 25
+  index: -1
+images/effect/skill3/skill3_end0015
+  rotate: true
+  xy: 152, 418
+  size: 78, 113
+  orig: 190, 227
+  offset: 60, 60
+  index: -1
+
+skill0_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/qiang
+  rotate: true
+  xy: 86, 97
+  size: 38, 122
+  orig: 38, 122
+  offset: 0, 0
+  index: -1
+images/effect/skill3/skill3_end0021
+  rotate: true
+  xy: 410, 2
+  size: 65, 90
+  orig: 190, 227
+  offset: 64, 71
+  index: -1
+images/effect/skill3/skill3_end0014
+  rotate: true
+  xy: 310, 2
+  size: 65, 98
+  orig: 190, 227
+  offset: 63, 85
+  index: -1
+images/effect/skill0/sd0012
+  rotate: false
+  xy: 2, 97
+  size: 82, 58
+  orig: 227, 386
+  offset: 120, 76
+  index: -1
+images/effect/skill0/sd0007
+  rotate: true
+  xy: 2, 2
+  size: 93, 306
+  orig: 227, 386
+  offset: 56, 24
+  index: -1

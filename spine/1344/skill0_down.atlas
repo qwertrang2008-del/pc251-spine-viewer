@@ -1,0 +1,27 @@
+
+skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/kuoshankai_00029
+  rotate: false
+  xy: 206, 2
+  size: 247, 81
+  orig: 280, 81
+  offset: 10, 0
+  index: -1
+skill0/dili01_00038
+  rotate: false
+  xy: 2, 105
+  size: 140, 55
+  orig: 140, 56
+  offset: 0, 0
+  index: -1
+skill0/dilie030507
+  rotate: false
+  xy: 2, 2
+  size: 202, 101
+  orig: 202, 101
+  offset: 0, 0
+  index: -1

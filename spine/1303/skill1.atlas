@@ -1,0 +1,48 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_chong_00003
+  rotate: false
+  xy: 2, 2
+  size: 84, 33
+  orig: 120, 40
+  offset: 36, 4
+  index: -1
+skill1_chong_00002
+  rotate: false
+  xy: 88, 2
+  size: 109, 32
+  orig: 120, 40
+  offset: 10, 5
+  index: -1
+skill1_chong_00001
+  rotate: false
+  xy: 281, 2
+  size: 113, 31
+  orig: 120, 40
+  offset: 0, 5
+  index: -1
+skill1_chong_00000
+  rotate: false
+  xy: 2, 37
+  size: 104, 17
+  orig: 120, 40
+  offset: 9, 12
+  index: -1
+skill1_chong_00005
+  rotate: false
+  xy: 396, 2
+  size: 42, 31
+  orig: 120, 40
+  offset: 53, 6
+  index: -1
+skill1_chong_00004
+  rotate: false
+  xy: 199, 2
+  size: 80, 32
+  orig: 120, 40
+  offset: 40, 5
+  index: -1

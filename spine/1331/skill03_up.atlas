@@ -1,0 +1,83 @@
+
+skill03_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/skill03_00016
+  rotate: false
+  xy: 2, 2
+  size: 176, 162
+  orig: 240, 240
+  offset: 20, 43
+  index: -1
+skill03/skill03_00017
+  rotate: false
+  xy: 180, 2
+  size: 167, 162
+  orig: 240, 240
+  offset: 29, 43
+  index: -1
+skill03/skill03_00021
+  rotate: true
+  xy: 202, 166
+  size: 122, 197
+  orig: 240, 240
+  offset: 54, 19
+  index: -1
+skill03/skill03_00015
+  rotate: false
+  xy: 540, 2
+  size: 148, 140
+  orig: 240, 240
+  offset: 38, 46
+  index: -1
+skill02/guangquan_00012
+  rotate: true
+  xy: 724, 166
+  size: 67, 158
+  orig: 112, 176
+  offset: 25, 6
+  index: -1
+skill03/skill03_00022
+  rotate: true
+  xy: 401, 166
+  size: 112, 195
+  orig: 240, 240
+  offset: 54, 19
+  index: -1
+skill03/skill03_00014
+  rotate: false
+  xy: 598, 166
+  size: 124, 76
+  orig: 240, 240
+  offset: 54, 82
+  index: -1
+skill03/skill03_00018
+  rotate: true
+  xy: 349, 2
+  size: 148, 189
+  orig: 240, 240
+  offset: 37, 26
+  index: -1
+skill03/skill03_00020
+  rotate: true
+  xy: 2, 166
+  size: 124, 198
+  orig: 240, 240
+  offset: 54, 19
+  index: -1
+skill03/guangdian_00023
+  rotate: false
+  xy: 890, 2
+  size: 103, 103
+  orig: 144, 144
+  offset: 18, 18
+  index: -1
+skill03/skill03_00019
+  rotate: true
+  xy: 690, 2
+  size: 132, 198
+  orig: 240, 240
+  offset: 46, 19
+  index: -1

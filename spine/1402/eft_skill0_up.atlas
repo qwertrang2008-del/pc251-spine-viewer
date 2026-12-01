@@ -1,0 +1,138 @@
+
+eft_skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/baozha0005
+  rotate: false
+  xy: 2, 221
+  size: 280, 206
+  orig: 351, 270
+  offset: 33, 37
+  index: -1
+images/effects/baozha0006
+  rotate: false
+  xy: 284, 221
+  size: 280, 206
+  orig: 351, 270
+  offset: 33, 37
+  index: -1
+images/effects/baozha0007
+  rotate: false
+  xy: 2, 2
+  size: 279, 217
+  orig: 351, 270
+  offset: 34, 37
+  index: -1
+images/effects/baozha0008
+  rotate: false
+  xy: 283, 2
+  size: 279, 217
+  orig: 351, 270
+  offset: 34, 37
+  index: -1
+images/effects/baozha0013
+  rotate: false
+  xy: 805, 221
+  size: 211, 195
+  orig: 351, 270
+  offset: 62, 52
+  index: -1
+images/effects/baozha0012
+  rotate: false
+  xy: 564, 2
+  size: 211, 209
+  orig: 351, 270
+  offset: 62, 38
+  index: -1
+images/effects/baozha0011
+  rotate: false
+  xy: 777, 2
+  size: 237, 208
+  orig: 351, 270
+  offset: 47, 38
+  index: -1
+images/effects/baozha0010
+  rotate: false
+  xy: 566, 221
+  size: 237, 206
+  orig: 351, 270
+  offset: 47, 37
+  index: -1
+images/effects/lizidian0
+  rotate: false
+  xy: 1016, 2
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+images/effects/heiyan
+  rotate: false
+  xy: 2, 429
+  size: 86, 70
+  orig: 95, 76
+  offset: 3, 4
+  index: -1
+
+eft_skill0_up_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/baozha0001
+  rotate: false
+  xy: 2, 208
+  size: 248, 194
+  orig: 351, 270
+  offset: 42, 28
+  index: -1
+images/effects/baozha0002
+  rotate: false
+  xy: 252, 208
+  size: 266, 186
+  orig: 351, 270
+  offset: 35, 32
+  index: -1
+images/effects/baozha0003
+  rotate: false
+  xy: 520, 2
+  size: 284, 196
+  orig: 351, 270
+  offset: 28, 31
+  index: -1
+images/effects/baozha0004
+  rotate: false
+  xy: 242, 2
+  size: 276, 199
+  orig: 351, 270
+  offset: 34, 37
+  index: -1
+images/effects/skill0_line
+  rotate: false
+  xy: 753, 208
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1
+images/effects/baozha0009
+  rotate: false
+  xy: 2, 2
+  size: 238, 204
+  orig: 351, 270
+  offset: 49, 37
+  index: -1
+images/effects/skill0_bao0001
+  rotate: false
+  xy: 520, 208
+  size: 231, 152
+  orig: 254, 172
+  offset: 10, 12
+  index: -1
+images/effects/guang
+  rotate: false
+  xy: 806, 2
+  size: 175, 143
+  orig: 193, 155
+  offset: 8, 7
+  index: -1

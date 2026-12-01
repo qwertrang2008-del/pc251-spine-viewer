@@ -1,0 +1,153 @@
+
+skill0_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/huojianguang
+  rotate: false
+  xy: 500, 15
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+skill0/xian_00035
+  rotate: false
+  xy: 184, 41
+  size: 24, 21
+  orig: 44, 40
+  offset: 8, 3
+  index: -1
+skill0/xian_00034
+  rotate: false
+  xy: 117, 41
+  size: 29, 25
+  orig: 44, 40
+  offset: 5, 2
+  index: -1
+skill0/xian_00019
+  rotate: false
+  xy: 166, 2
+  size: 37, 35
+  orig: 44, 40
+  offset: 2, 2
+  index: -1
+skill0/xian_00036
+  rotate: false
+  xy: 210, 41
+  size: 18, 17
+  orig: 44, 40
+  offset: 11, 4
+  index: -1
+skill0/xian_00031
+  rotate: false
+  xy: 2, 41
+  size: 39, 32
+  orig: 44, 40
+  offset: 3, 2
+  index: -1
+skill0/xian_00030
+  rotate: false
+  xy: 420, 2
+  size: 41, 34
+  orig: 44, 40
+  offset: 2, 2
+  index: -1
+skill0/xian_00033
+  rotate: false
+  xy: 82, 41
+  size: 33, 28
+  orig: 44, 40
+  offset: 4, 2
+  index: -1
+skill0/xian_00032
+  rotate: false
+  xy: 43, 41
+  size: 37, 30
+  orig: 44, 40
+  offset: 3, 2
+  index: -1
+skill0/xian_00017
+  rotate: false
+  xy: 41, 2
+  size: 37, 37
+  orig: 44, 40
+  offset: 2, 1
+  index: -1
+skill0/xian_00015
+  rotate: false
+  xy: 2, 2
+  size: 37, 37
+  orig: 44, 40
+  offset: 2, 1
+  index: -1
+skill0/xian_00037
+  rotate: false
+  xy: 500, 2
+  size: 12, 11
+  orig: 44, 40
+  offset: 14, 7
+  index: -1
+skill0/xian_00026
+  rotate: false
+  xy: 334, 2
+  size: 41, 35
+  orig: 44, 40
+  offset: 2, 3
+  index: -1
+skill0/xian_00027
+  rotate: false
+  xy: 80, 2
+  size: 41, 36
+  orig: 44, 40
+  offset: 2, 2
+  index: -1
+skill0/xian_00024
+  rotate: false
+  xy: 248, 2
+  size: 41, 35
+  orig: 44, 40
+  offset: 2, 3
+  index: -1
+skill0/xian_00025
+  rotate: false
+  xy: 291, 2
+  size: 41, 35
+  orig: 44, 40
+  offset: 2, 3
+  index: -1
+skill0/xian_00022
+  rotate: true
+  xy: 463, 2
+  size: 32, 35
+  orig: 44, 40
+  offset: 9, 3
+  index: -1
+skill0/xian_00023
+  rotate: false
+  xy: 205, 2
+  size: 41, 35
+  orig: 44, 40
+  offset: 2, 3
+  index: -1
+skill0/xian_00021
+  rotate: false
+  xy: 148, 41
+  size: 34, 24
+  orig: 44, 40
+  offset: 4, 3
+  index: -1
+skill0/xian_00028
+  rotate: false
+  xy: 123, 2
+  size: 41, 36
+  orig: 44, 40
+  offset: 2, 2
+  index: -1
+skill0/xian_00029
+  rotate: false
+  xy: 377, 2
+  size: 41, 35
+  orig: 44, 40
+  offset: 2, 2
+  index: -1

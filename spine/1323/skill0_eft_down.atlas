@@ -1,0 +1,47 @@
+
+skill0_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/dilie_00030
+  rotate: false
+  xy: 2, 130
+  size: 202, 98
+  orig: 210, 126
+  offset: 5, 14
+  index: -1
+skill0/cengtu_00054
+  rotate: false
+  xy: 2, 2
+  size: 378, 126
+  orig: 378, 126
+  offset: 0, 0
+  index: -1
+skill0/dadilie_00054
+  rotate: false
+  xy: 206, 130
+  size: 281, 85
+  orig: 315, 105
+  offset: 16, 7
+  index: -1
+skill0/guangdian_00015
+  rotate: false
+  xy: 382, 2
+  size: 90, 90
+  orig: 105, 105
+  offset: 9, 6
+  index: -1
+
+skill0_eft_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/guangquan_00030
+  rotate: false
+  xy: 2, 2
+  size: 175, 80
+  orig: 175, 105
+  offset: 0, 5
+  index: -1

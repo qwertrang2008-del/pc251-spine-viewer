@@ -1,0 +1,160 @@
+
+skill02_eft_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/guangquan_00009
+  rotate: true
+  xy: 468, 485
+  size: 48, 163
+  orig: 105, 210
+  offset: 26, 24
+  index: -1
+skill02/xuanwo_00010
+  rotate: true
+  xy: 568, 268
+  size: 196, 279
+  orig: 315, 294
+  offset: 27, 2
+  index: -1
+skill02/xuanwo_00011
+  rotate: true
+  xy: 297, 2
+  size: 260, 293
+  orig: 315, 294
+  offset: 26, 0
+  index: -1
+skill02/xuanwo_00012
+  rotate: true
+  xy: 888, 2
+  size: 255, 294
+  orig: 315, 294
+  offset: 21, 0
+  index: -1
+skill02/xuanwo_00013
+  rotate: true
+  xy: 592, 2
+  size: 259, 294
+  orig: 315, 294
+  offset: 16, 0
+  index: -1
+skill02/xuanwo_00014
+  rotate: true
+  xy: 2, 2
+  size: 264, 293
+  orig: 315, 294
+  offset: 11, 1
+  index: -1
+skill02/xuanwo_00015
+  rotate: true
+  xy: 1184, 2
+  size: 241, 257
+  orig: 315, 294
+  offset: 34, 12
+  index: -1
+skill02/xuanwo_00016
+  rotate: true
+  xy: 1443, 2
+  size: 241, 257
+  orig: 315, 294
+  offset: 34, 12
+  index: -1
+skill02/xuanwo_00017
+  rotate: true
+  xy: 1702, 2
+  size: 241, 259
+  orig: 315, 294
+  offset: 34, 11
+  index: -1
+skill02/xuanwo_00018
+  rotate: true
+  xy: 1626, 268
+  size: 177, 262
+  orig: 315, 294
+  offset: 34, 8
+  index: -1
+skill02/xuanwo_00019
+  rotate: true
+  xy: 849, 268
+  size: 195, 275
+  orig: 315, 294
+  offset: 27, 7
+  index: -1
+skill0/Comp 2_00000
+  rotate: false
+  xy: 1126, 268
+  size: 236, 188
+  orig: 280, 280
+  offset: 21, 52
+  index: -1
+skill02/xuanwo_00023
+  rotate: false
+  xy: 2000, 268
+  size: 41, 130
+  orig: 315, 294
+  offset: 70, 73
+  index: -1
+skill02/xuanwo_00008
+  rotate: true
+  xy: 1364, 268
+  size: 178, 260
+  orig: 315, 294
+  offset: 34, 10
+  index: -1
+skill02/xuanwo_00007
+  rotate: true
+  xy: 2, 485
+  size: 144, 208
+  orig: 315, 294
+  offset: 46, 34
+  index: -1
+skill02/xuanwo_00006
+  rotate: false
+  xy: 1890, 268
+  size: 108, 157
+  orig: 315, 294
+  offset: 59, 58
+  index: -1
+skill02/xuanwo_00005
+  rotate: false
+  xy: 1963, 160
+  size: 71, 105
+  orig: 315, 294
+  offset: 73, 83
+  index: -1
+skill02/xuanwo_00004
+  rotate: false
+  xy: 2000, 400
+  size: 36, 53
+  orig: 315, 294
+  offset: 85, 108
+  index: -1
+skill02/xuanwo_00021
+  rotate: true
+  xy: 212, 485
+  size: 143, 254
+  orig: 315, 294
+  offset: 46, 10
+  index: -1
+skill02/xuanwo_00020
+  rotate: true
+  xy: 284, 268
+  size: 213, 282
+  orig: 315, 294
+  offset: 20, 4
+  index: -1
+skill02/xuanwo_00009
+  rotate: true
+  xy: 2, 268
+  size: 215, 280
+  orig: 315, 294
+  offset: 20, 4
+  index: -1
+skill02/xuanwo_00022
+  rotate: false
+  xy: 1963, 2
+  size: 78, 156
+  orig: 315, 294
+  offset: 66, 60
+  index: -1

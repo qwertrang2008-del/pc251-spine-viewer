@@ -1,0 +1,250 @@
+
+eft_skill2_up_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/l_0015
+  rotate: true
+  xy: 1400, 743
+  size: 91, 223
+  orig: 159, 278
+  offset: 32, 43
+  index: -1
+images/skill2/l_0014
+  rotate: true
+  xy: 1167, 743
+  size: 92, 231
+  orig: 159, 278
+  offset: 28, 35
+  index: -1
+images/skill2/l_0017
+  rotate: true
+  xy: 932, 842
+  size: 64, 230
+  orig: 159, 278
+  offset: 32, 36
+  index: -1
+images/skill2/l_0016
+  rotate: true
+  xy: 700, 842
+  size: 64, 230
+  orig: 159, 278
+  offset: 32, 36
+  index: -1
+images/skill2/l_0011
+  rotate: true
+  xy: 1625, 743
+  size: 86, 231
+  orig: 159, 278
+  offset: 27, 35
+  index: -1
+images/skill2/l_0010
+  rotate: true
+  xy: 934, 743
+  size: 92, 231
+  orig: 159, 278
+  offset: 29, 35
+  index: -1
+images/skill2/l_0013
+  rotate: false
+  xy: 1878, 409
+  size: 101, 231
+  orig: 159, 278
+  offset: 31, 35
+  index: -1
+images/skill2/l_0012
+  rotate: true
+  xy: 2, 743
+  size: 97, 231
+  orig: 159, 278
+  offset: 26, 35
+  index: -1
+images/skill2/l_0019
+  rotate: true
+  xy: 467, 842
+  size: 68, 231
+  orig: 159, 278
+  offset: 33, 35
+  index: -1
+images/skill2/l_0018
+  rotate: false
+  xy: 1981, 409
+  size: 66, 231
+  orig: 159, 278
+  offset: 33, 35
+  index: -1
+images/skill2/baokai_00005
+  rotate: false
+  xy: 2, 409
+  size: 393, 332
+  orig: 405, 365
+  offset: 6, 33
+  index: -1
+images/skill2/baokai_00004
+  rotate: false
+  xy: 1396, 2
+  size: 386, 332
+  orig: 405, 365
+  offset: 6, 33
+  index: -1
+images/skill2/baokai_00007
+  rotate: false
+  xy: 1507, 409
+  size: 369, 300
+  orig: 405, 365
+  offset: 27, 64
+  index: -1
+images/skill2/baokai_00006
+  rotate: false
+  xy: 784, 409
+  size: 379, 329
+  orig: 405, 365
+  offset: 12, 35
+  index: -1
+images/skill2/baokai_00001
+  rotate: false
+  xy: 583, 2
+  size: 405, 365
+  orig: 405, 365
+  offset: 0, 0
+  index: -1
+images/skill2/baokai_00000
+  rotate: true
+  xy: 2, 2
+  size: 405, 579
+  orig: 405, 579
+  offset: 0, 0
+  index: -1
+images/skill2/baokai_00003
+  rotate: false
+  xy: 397, 409
+  size: 385, 329
+  orig: 405, 365
+  offset: 7, 36
+  index: -1
+images/skill2/baokai_00002
+  rotate: false
+  xy: 990, 2
+  size: 404, 341
+  orig: 405, 365
+  offset: 0, 24
+  index: -1
+images/skill2/baokai_00008
+  rotate: false
+  xy: 1165, 409
+  size: 340, 301
+  orig: 405, 365
+  offset: 49, 62
+  index: -1
+images/skill2/l_0023
+  rotate: true
+  xy: 1423, 842
+  size: 44, 231
+  orig: 159, 278
+  offset: 46, 35
+  index: -1
+images/skill2/l_0008
+  rotate: true
+  xy: 235, 743
+  size: 96, 231
+  orig: 159, 278
+  offset: 28, 35
+  index: -1
+images/skill2/l_0009
+  rotate: true
+  xy: 468, 743
+  size: 95, 231
+  orig: 159, 278
+  offset: 27, 35
+  index: -1
+images/skill2/l_0024
+  rotate: true
+  xy: 990, 345
+  size: 46, 227
+  orig: 159, 278
+  offset: 45, 39
+  index: -1
+images/skill2/l_0020
+  rotate: true
+  xy: 1396, 336
+  size: 70, 230
+  orig: 159, 278
+  offset: 33, 36
+  index: -1
+images/skill2/l_0007
+  rotate: true
+  xy: 701, 743
+  size: 94, 231
+  orig: 159, 278
+  offset: 28, 35
+  index: -1
+images/skill2/l_0022
+  rotate: true
+  xy: 2, 842
+  size: 75, 230
+  orig: 159, 278
+  offset: 33, 36
+  index: -1
+images/skill2/l_0021
+  rotate: true
+  xy: 234, 842
+  size: 72, 231
+  orig: 159, 278
+  offset: 33, 35
+  index: -1
+images/skill2/bao2
+  rotate: true
+  xy: 1784, 273
+  size: 132, 136
+  orig: 154, 153
+  offset: 16, 11
+  index: -1
+images/skill2/baokai_00014
+  rotate: true
+  xy: 583, 369
+  size: 27, 232
+  orig: 405, 365
+  offset: 186, 104
+  index: -1
+images/skill2/baokai_00012
+  rotate: false
+  xy: 1784, 2
+  size: 244, 269
+  orig: 405, 365
+  offset: 114, 76
+  index: -1
+images/skill2/baokai_00013
+  rotate: true
+  xy: 1164, 842
+  size: 45, 257
+  orig: 405, 365
+  offset: 169, 90
+  index: -1
+
+eft_skill2_up_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/baokai_00010
+  rotate: false
+  xy: 648, 2
+  size: 285, 286
+  orig: 405, 365
+  offset: 117, 64
+  index: -1
+images/skill2/baokai_00011
+  rotate: false
+  xy: 357, 2
+  size: 289, 286
+  orig: 405, 365
+  offset: 114, 64
+  index: -1
+images/skill2/baokai_00009
+  rotate: false
+  xy: 2, 2
+  size: 353, 290
+  orig: 405, 365
+  offset: 50, 65
+  index: -1

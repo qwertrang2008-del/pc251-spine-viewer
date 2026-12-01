@@ -1,0 +1,159 @@
+
+eft_skill3_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dilie
+  rotate: false
+  xy: 2, 2
+  size: 192, 50
+  orig: 194, 50
+  offset: 0, 0
+  index: -1
+d0001
+  rotate: false
+  xy: 2, 54
+  size: 152, 44
+  orig: 198, 59
+  offset: 28, 8
+  index: -1
+d0003
+  rotate: false
+  xy: 304, 146
+  size: 150, 42
+  orig: 198, 59
+  offset: 28, 9
+  index: -1
+d0011
+  rotate: false
+  xy: 2, 146
+  size: 149, 43
+  orig: 198, 59
+  offset: 29, 10
+  index: -1
+d0005
+  rotate: false
+  xy: 310, 100
+  size: 148, 43
+  orig: 198, 59
+  offset: 29, 9
+  index: -1
+d0017
+  rotate: false
+  xy: 156, 54
+  size: 152, 44
+  orig: 198, 59
+  offset: 28, 8
+  index: -1
+d0029
+  rotate: false
+  xy: 153, 146
+  size: 149, 43
+  orig: 198, 59
+  offset: 29, 10
+  index: -1
+d0015
+  rotate: false
+  xy: 196, 2
+  size: 151, 45
+  orig: 198, 59
+  offset: 28, 8
+  index: -1
+d0009
+  rotate: false
+  xy: 156, 191
+  size: 146, 42
+  orig: 198, 59
+  offset: 30, 10
+  index: -1
+d0031
+  rotate: false
+  xy: 2, 100
+  size: 151, 44
+  orig: 198, 59
+  offset: 29, 9
+  index: -1
+d0019
+  rotate: false
+  xy: 304, 191
+  size: 150, 42
+  orig: 198, 59
+  offset: 28, 9
+  index: -1
+d0033
+  rotate: false
+  xy: 349, 2
+  size: 151, 45
+  orig: 198, 59
+  offset: 28, 8
+  index: -1
+d0013
+  rotate: false
+  xy: 310, 54
+  size: 151, 44
+  orig: 198, 59
+  offset: 29, 9
+  index: -1
+di
+  rotate: false
+  xy: 155, 100
+  size: 153, 44
+  orig: 158, 47
+  offset: 2, 2
+  index: -1
+d0007
+  rotate: false
+  xy: 2, 191
+  size: 152, 42
+  orig: 198, 59
+  offset: 23, 10
+  index: -1
+
+eft_skill3_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d0027
+  rotate: false
+  xy: 2, 46
+  size: 146, 41
+  orig: 198, 59
+  offset: 30, 11
+  index: -1
+diquan
+  rotate: false
+  xy: 303, 46
+  size: 79, 23
+  orig: 81, 25
+  offset: 0, 2
+  index: -1
+d0025
+  rotate: false
+  xy: 300, 2
+  size: 151, 42
+  orig: 198, 59
+  offset: 23, 10
+  index: -1
+d0023
+  rotate: false
+  xy: 152, 2
+  size: 146, 42
+  orig: 198, 59
+  offset: 29, 10
+  index: -1
+d0021
+  rotate: false
+  xy: 2, 2
+  size: 148, 42
+  orig: 198, 59
+  offset: 29, 9
+  index: -1
+diq
+  rotate: false
+  xy: 150, 46
+  size: 151, 41
+  orig: 153, 43
+  offset: 0, 2
+  index: -1

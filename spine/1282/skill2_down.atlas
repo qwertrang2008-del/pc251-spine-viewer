@@ -1,0 +1,54 @@
+
+skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/shou_00009
+  rotate: false
+  xy: 461, 2
+  size: 33, 17
+  orig: 56, 56
+  offset: 11, 19
+  index: -1
+effect/skill2/fazhen_00025
+  rotate: false
+  xy: 2, 2
+  size: 231, 231
+  orig: 231, 231
+  offset: 0, 0
+  index: -1
+effect/skill2/dafaz_00009
+  rotate: false
+  xy: 235, 2
+  size: 224, 224
+  orig: 224, 224
+  offset: 0, 0
+  index: -1
+
+skill2_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/xuanwo_00025
+  rotate: false
+  xy: 2, 2
+  size: 196, 196
+  orig: 196, 196
+  offset: 0, 0
+  index: -1
+effect/skill2/guang_00008
+  rotate: false
+  xy: 328, 2
+  size: 176, 64
+  orig: 196, 105
+  offset: 11, 30
+  index: -1
+effect/skill2/ss_00004
+  rotate: false
+  xy: 200, 2
+  size: 126, 127
+  orig: 140, 140
+  offset: 8, 7
+  index: -1

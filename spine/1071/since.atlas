@@ -1,0 +1,13 @@
+
+since_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/renwubili02
+  rotate: false
+  xy: 2, 2
+  size: 105, 61
+  orig: 105, 61
+  offset: 0, 0
+  index: -1

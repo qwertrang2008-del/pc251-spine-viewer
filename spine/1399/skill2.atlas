@@ -1,0 +1,180 @@
+
+skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_bomb02_0005
+  rotate: false
+  xy: 754, 2
+  size: 224, 153
+  orig: 250, 161
+  offset: 14, 0
+  index: -1
+0_00000
+  rotate: false
+  xy: 2, 2
+  size: 314, 304
+  orig: 320, 320
+  offset: 0, 0
+  index: -1
+skill0_bomb02_0004
+  rotate: false
+  xy: 532, 2
+  size: 220, 153
+  orig: 250, 161
+  offset: 18, 0
+  index: -1
+skill2_glow_00005
+  rotate: false
+  xy: 532, 157
+  size: 104, 107
+  orig: 135, 215
+  offset: 15, 14
+  index: -1
+skill0_bomb02_0002
+  rotate: false
+  xy: 318, 163
+  size: 141, 103
+  orig: 250, 161
+  offset: 57, 12
+  index: -1
+skill2_glow_00007
+  rotate: true
+  xy: 980, 2
+  size: 98, 30
+  orig: 135, 215
+  offset: 19, 14
+  index: -1
+skill2_glow_00006
+  rotate: false
+  xy: 218, 308
+  size: 102, 99
+  orig: 135, 215
+  offset: 17, 14
+  index: -1
+skill0_bomb02_0007
+  rotate: false
+  xy: 2, 308
+  size: 214, 151
+  orig: 250, 161
+  offset: 21, 0
+  index: -1
+skill0_bomb02_0006
+  rotate: false
+  xy: 318, 2
+  size: 212, 159
+  orig: 250, 161
+  offset: 25, 0
+  index: -1
+skill2_glow_00003
+  rotate: true
+  xy: 322, 308
+  size: 97, 102
+  orig: 135, 215
+  offset: 19, 11
+  index: -1
+skill2_glow_00002
+  rotate: true
+  xy: 426, 308
+  size: 73, 110
+  orig: 135, 215
+  offset: 31, 11
+  index: -1
+skill2_glow_00008
+  rotate: true
+  xy: 980, 102
+  size: 49, 23
+  orig: 135, 215
+  offset: 44, 19
+  index: -1
+skill2_bomb_00010
+  rotate: false
+  xy: 772, 376
+  size: 230, 64
+  orig: 250, 125
+  offset: 8, 28
+  index: -1
+skill2_bomb_00012
+  rotate: false
+  xy: 538, 378
+  size: 225, 63
+  orig: 250, 125
+  offset: 7, 29
+  index: -1
+skill0_bomb02_0003
+  rotate: false
+  xy: 754, 157
+  size: 188, 136
+  orig: 250, 161
+  offset: 34, 5
+  index: -1
+skill2_glow_00004
+  rotate: false
+  xy: 638, 157
+  size: 103, 104
+  orig: 135, 215
+  offset: 16, 12
+  index: -1
+skill2_bomb_00006
+  rotate: false
+  xy: 538, 308
+  size: 232, 68
+  orig: 250, 125
+  offset: 10, 29
+  index: -1
+skill2_bomb_00004
+  rotate: false
+  xy: 772, 308
+  size: 230, 66
+  orig: 250, 125
+  offset: 10, 30
+  index: -1
+skill2_bomb_00000
+  rotate: false
+  xy: 2, 461
+  size: 197, 30
+  orig: 250, 125
+  offset: 26, 30
+  index: -1
+
+skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_glow_00001
+  rotate: true
+  xy: 2, 131
+  size: 50, 189
+  orig: 135, 215
+  offset: 43, 19
+  index: -1
+skill2_bomb_00008
+  rotate: false
+  xy: 2, 2
+  size: 235, 65
+  orig: 250, 125
+  offset: 7, 29
+  index: -1
+skill2_bomb_00014
+  rotate: false
+  xy: 239, 2
+  size: 210, 61
+  orig: 250, 125
+  offset: 13, 30
+  index: -1
+skill2_bomb_00016
+  rotate: false
+  xy: 225, 69
+  size: 209, 58
+  orig: 250, 125
+  offset: 14, 30
+  index: -1
+skill2_bomb_00002
+  rotate: false
+  xy: 2, 69
+  size: 221, 60
+  orig: 250, 125
+  offset: 14, 30
+  index: -1

@@ -1,0 +1,13 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/guangjian
+  rotate: false
+  xy: 2, 2
+  size: 299, 78
+  orig: 321, 88
+  offset: 14, 7
+  index: -1

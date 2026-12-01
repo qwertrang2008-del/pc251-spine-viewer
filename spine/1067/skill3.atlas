@@ -1,0 +1,222 @@
+
+skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill3/skill3_att0003
+  rotate: false
+  xy: 286, 2
+  size: 138, 95
+  orig: 178, 178
+  offset: 4, 44
+  index: -1
+images/effect/skill3/skill3_att0002
+  rotate: false
+  xy: 144, 2
+  size: 140, 95
+  orig: 178, 178
+  offset: 3, 45
+  index: -1
+images/effect/skill3/skill3_att0001
+  rotate: true
+  xy: 430, 119
+  size: 66, 76
+  orig: 178, 178
+  offset: 75, 56
+  index: -1
+images/effect/skill3/skill3_chi0018
+  rotate: false
+  xy: 65, 208
+  size: 107, 44
+  orig: 126, 82
+  offset: 4, 19
+  index: -1
+images/effect/skill3/skill3_att0007
+  rotate: false
+  xy: 359, 119
+  size: 69, 68
+  orig: 178, 178
+  offset: 66, 65
+  index: -1
+images/effect/skill3/skill3_att0006
+  rotate: true
+  xy: 426, 2
+  size: 88, 81
+  orig: 178, 178
+  offset: 48, 52
+  index: -1
+images/effect/skill3/skill3_att0005
+  rotate: false
+  xy: 227, 119
+  size: 130, 83
+  orig: 178, 178
+  offset: 6, 50
+  index: -1
+images/effect/skill3/skill3_att0004
+  rotate: false
+  xy: 91, 119
+  size: 134, 83
+  orig: 178, 178
+  offset: 3, 50
+  index: -1
+images/effect/skill2/skill2/shuag0002
+  rotate: false
+  xy: 376, 208
+  size: 92, 41
+  orig: 112, 41
+  offset: 8, 0
+  index: -1
+images/effect/skill3/skill3_att0008
+  rotate: false
+  xy: 2, 208
+  size: 61, 44
+  orig: 178, 178
+  offset: 73, 81
+  index: -1
+images/effect/skill3/skill3_chi0017
+  rotate: false
+  xy: 174, 208
+  size: 106, 43
+  orig: 126, 82
+  offset: 4, 20
+  index: -1
+images/effect/skill3/bao
+  rotate: false
+  xy: 2, 2
+  size: 140, 115
+  orig: 140, 115
+  offset: 0, 0
+  index: -1
+images/effect/skill3/skill3_chi0028
+  rotate: false
+  xy: 426, 92
+  size: 32, 16
+  orig: 126, 82
+  offset: 75, 19
+  index: -1
+images/effect/skill3/dian
+  rotate: false
+  xy: 2, 119
+  size: 87, 87
+  orig: 87, 87
+  offset: 0, 0
+  index: -1
+images/effect/skill2/skill2/shuag0001
+  rotate: false
+  xy: 282, 208
+  size: 92, 41
+  orig: 112, 41
+  offset: 2, 0
+  index: -1
+
+skill3_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2/skill2/shuag0004
+  rotate: false
+  xy: 190, 116
+  size: 68, 37
+  orig: 112, 41
+  offset: 40, 2
+  index: -1
+images/effect/skill2/skill2/shuag0005
+  rotate: false
+  xy: 260, 116
+  size: 73, 37
+  orig: 112, 41
+  offset: 38, 2
+  index: -1
+images/effect/skill3/skill3_chi0019
+  rotate: false
+  xy: 119, 2
+  size: 111, 54
+  orig: 126, 82
+  offset: 5, 9
+  index: -1
+images/effect/skill3/skill3_chi0023
+  rotate: false
+  xy: 348, 61
+  size: 107, 49
+  orig: 126, 82
+  offset: 8, 12
+  index: -1
+images/effect/skill3/skill3_chi0025
+  rotate: false
+  xy: 335, 116
+  size: 77, 35
+  orig: 126, 82
+  offset: 31, 14
+  index: -1
+images/effect/skill2/skill2/shuag0003
+  rotate: false
+  xy: 2, 116
+  size: 88, 39
+  orig: 112, 41
+  offset: 19, 1
+  index: -1
+images/effect/skill3/skill3_chi0022
+  rotate: false
+  xy: 119, 61
+  size: 110, 52
+  orig: 126, 82
+  offset: 6, 12
+  index: -1
+images/effect/skill3/skill3_chi0020
+  rotate: false
+  xy: 349, 2
+  size: 112, 53
+  orig: 126, 82
+  offset: 4, 9
+  index: -1
+images/effect/skill3/skill3_chi0021
+  rotate: false
+  xy: 2, 61
+  size: 115, 53
+  orig: 126, 82
+  offset: 10, 14
+  index: -1
+images/effect/skill2/skill2/quan_00001
+  rotate: true
+  xy: 232, 2
+  size: 53, 115
+  orig: 64, 122
+  offset: 1, 5
+  index: -1
+images/effect/skill2/skill2/quan_00000
+  rotate: true
+  xy: 2, 2
+  size: 57, 115
+  orig: 64, 122
+  offset: 1, 5
+  index: -1
+images/effect/skill3/skill3_chi0024
+  rotate: false
+  xy: 92, 116
+  size: 96, 39
+  orig: 126, 82
+  offset: 18, 12
+  index: -1
+images/effect/skill2/skill2/quan_00002
+  rotate: true
+  xy: 231, 61
+  size: 49, 115
+  orig: 64, 122
+  offset: 1, 5
+  index: -1
+images/effect/skill3/skill3_chi0026
+  rotate: false
+  xy: 414, 116
+  size: 64, 30
+  orig: 126, 82
+  offset: 44, 15
+  index: -1
+images/effect/skill3/skill3_chi0027
+  rotate: false
+  xy: 463, 2
+  size: 49, 26
+  orig: 126, 82
+  offset: 59, 16
+  index: -1

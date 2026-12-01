@@ -1,0 +1,131 @@
+
+eft_skill0_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2/skill1_line0003
+  rotate: false
+  xy: 178, 233
+  size: 177, 20
+  orig: 202, 29
+  offset: 21, 7
+  index: -1
+images/effect/skill2/skill1_line0001
+  rotate: false
+  xy: 2, 233
+  size: 174, 21
+  orig: 202, 29
+  offset: 24, 6
+  index: -1
+images/effect/skill0/skill0_ma0001
+  rotate: false
+  xy: 2, 2
+  size: 155, 117
+  orig: 178, 126
+  offset: 13, 5
+  index: -1
+images/effect/skill0/skill0_ma0003
+  rotate: false
+  xy: 314, 2
+  size: 156, 113
+  orig: 178, 126
+  offset: 11, 8
+  index: -1
+images/effect/skill0/skill0_ma0002
+  rotate: false
+  xy: 159, 2
+  size: 153, 113
+  orig: 178, 126
+  offset: 14, 8
+  index: -1
+images/effect/skill0/skill0_ma0005
+  rotate: false
+  xy: 319, 121
+  size: 155, 108
+  orig: 178, 126
+  offset: 15, 7
+  index: -1
+images/effect/skill0/skill0_ma0004
+  rotate: false
+  xy: 160, 121
+  size: 157, 109
+  orig: 178, 126
+  offset: 11, 7
+  index: -1
+images/effect/skill0/skill0_ma0006
+  rotate: false
+  xy: 2, 121
+  size: 156, 110
+  orig: 178, 126
+  offset: 16, 7
+  index: -1
+
+eft_skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2/skill1_chi0001
+  rotate: false
+  xy: 2, 2
+  size: 119, 65
+  orig: 147, 74
+  offset: 16, 3
+  index: -1
+images/effect/skill2/skill1_chi0003
+  rotate: false
+  xy: 123, 2
+  size: 131, 31
+  orig: 147, 74
+  offset: 8, 22
+  index: -1
+images/effect/skill2/skill1_chi0005
+  rotate: false
+  xy: 256, 2
+  size: 143, 25
+  orig: 147, 74
+  offset: 2, 24
+  index: -1
+images/effect/skill2/skill1_line0002
+  rotate: false
+  xy: 2, 69
+  size: 175, 19
+  orig: 202, 29
+  offset: 22, 7
+  index: -1
+images/effect/skill2/skill1_line0006
+  rotate: false
+  xy: 2, 111
+  size: 162, 18
+  orig: 202, 29
+  offset: 33, 8
+  index: -1
+images/effect/skill2/skill1_line0007
+  rotate: false
+  xy: 166, 111
+  size: 175, 18
+  orig: 202, 29
+  offset: 22, 7
+  index: -1
+images/effect/skill2/skill1_line0004
+  rotate: false
+  xy: 179, 69
+  size: 173, 19
+  orig: 202, 29
+  offset: 24, 8
+  index: -1
+images/effect/skill2/skill1_line0005
+  rotate: false
+  xy: 2, 90
+  size: 172, 19
+  orig: 202, 29
+  offset: 25, 8
+  index: -1
+images/effect/skill2/skill1_line0008
+  rotate: false
+  xy: 176, 90
+  size: 178, 19
+  orig: 202, 29
+  offset: 19, 6
+  index: -1

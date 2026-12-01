@@ -1,0 +1,13 @@
+
+skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/fazhen_00014
+  rotate: true
+  xy: 2, 2
+  size: 328, 359
+  orig: 360, 374
+  offset: 21, 13
+  index: -1

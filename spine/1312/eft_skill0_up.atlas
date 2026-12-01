@@ -1,0 +1,299 @@
+
+eft_skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/export/jianshou0004
+  rotate: false
+  xy: 936, 337
+  size: 70, 74
+  orig: 151, 146
+  offset: 30, 0
+  index: -1
+images/export/jianshou0003
+  rotate: false
+  xy: 914, 2
+  size: 110, 106
+  orig: 151, 146
+  offset: 13, 0
+  index: -1
+images/export/jianshou0002
+  rotate: false
+  xy: 853, 172
+  size: 140, 138
+  orig: 151, 146
+  offset: 6, 0
+  index: -1
+images/export/jianshou0001
+  rotate: false
+  xy: 704, 172
+  size: 147, 146
+  orig: 151, 146
+  offset: 4, 0
+  index: -1
+images/export/yanjiang003_00039
+  rotate: true
+  xy: 528, 172
+  size: 149, 174
+  orig: 210, 210
+  offset: 43, 24
+  index: -1
+images/export/yanjiang003_00038
+  rotate: true
+  xy: 189, 172
+  size: 163, 185
+  orig: 210, 210
+  offset: 29, 20
+  index: -1
+images/export/guiliejure_00020
+  rotate: false
+  xy: 699, 431
+  size: 69, 37
+  orig: 100, 125
+  offset: 9, 0
+  index: -1
+images/export/yanjiang003_00033
+  rotate: true
+  xy: 173, 2
+  size: 168, 180
+  orig: 210, 210
+  offset: 24, 13
+  index: -1
+images/export/yanjiang003_00035
+  rotate: true
+  xy: 537, 2
+  size: 167, 188
+  orig: 210, 210
+  offset: 25, 14
+  index: -1
+images/export/yanjiang003_00034
+  rotate: true
+  xy: 355, 2
+  size: 168, 180
+  orig: 210, 210
+  offset: 24, 13
+  index: -1
+images/export/yanjiang003_00037
+  rotate: true
+  xy: 2, 172
+  size: 163, 185
+  orig: 210, 210
+  offset: 29, 17
+  index: -1
+images/export/yanjiang003_00036
+  rotate: true
+  xy: 727, 2
+  size: 166, 185
+  orig: 210, 210
+  offset: 26, 14
+  index: -1
+images/export/yanshi
+  rotate: false
+  xy: 699, 337
+  size: 125, 92
+  orig: 132, 95
+  offset: 6, 1
+  index: -1
+images/export/guangjian1
+  rotate: false
+  xy: 135, 337
+  size: 125, 123
+  orig: 143, 138
+  offset: 9, 6
+  index: -1
+images/export/jian
+  rotate: true
+  xy: 826, 337
+  size: 88, 108
+  orig: 102, 110
+  offset: 7, 2
+  index: -1
+images/export/guangyun3
+  rotate: false
+  xy: 376, 172
+  size: 150, 150
+  orig: 152, 152
+  offset: 1, 1
+  index: -1
+images/export/guiliejure_00028
+  rotate: false
+  xy: 936, 413
+  size: 68, 51
+  orig: 100, 125
+  offset: 0, 43
+  index: -1
+images/export/yanshi3
+  rotate: true
+  xy: 914, 110
+  size: 59, 62
+  orig: 61, 62
+  offset: 0, 0
+  index: -1
+images/export/yanjiang003_00040
+  rotate: false
+  xy: 2, 337
+  size: 131, 131
+  orig: 210, 210
+  offset: 44, 30
+  index: -1
+images/export/yanjiang003_00041
+  rotate: false
+  xy: 262, 337
+  size: 127, 119
+  orig: 210, 210
+  offset: 49, 36
+  index: -1
+images/export/guiliejure_00033
+  rotate: true
+  xy: 877, 427
+  size: 34, 46
+  orig: 100, 125
+  offset: 17, 79
+  index: -1
+images/export/guiliejure_00032
+  rotate: true
+  xy: 770, 431
+  size: 33, 50
+  orig: 100, 125
+  offset: 16, 70
+  index: -1
+images/export/yanwu
+  rotate: false
+  xy: 501, 337
+  size: 196, 95
+  orig: 201, 96
+  offset: 2, 1
+  index: -1
+images/export/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 169, 168
+  orig: 171, 171
+  offset: 0, 2
+  index: -1
+images/export/guiliejure_00031
+  rotate: true
+  xy: 826, 427
+  size: 38, 49
+  orig: 100, 125
+  offset: 15, 64
+  index: -1
+images/export/baozakuosan_00033
+  rotate: false
+  xy: 501, 434
+  size: 112, 33
+  orig: 125, 50
+  offset: 5, 6
+  index: -1
+images/export/guangdiyun
+  rotate: true
+  xy: 995, 201
+  size: 88, 18
+  orig: 111, 22
+  offset: 4, 0
+  index: -1
+images/shitou
+  rotate: false
+  xy: 995, 172
+  size: 19, 27
+  orig: 25, 35
+  offset: 3, 3
+  index: -1
+images/export/guangjian2
+  rotate: false
+  xy: 391, 337
+  size: 108, 102
+  orig: 120, 110
+  offset: 5, 4
+  index: -1
+
+eft_skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/export/guangyun4
+  rotate: true
+  xy: 2, 2
+  size: 77, 160
+  orig: 79, 162
+  offset: 0, 2
+  index: -1
+images/export/guiliejure_00023
+  rotate: false
+  xy: 294, 81
+  size: 87, 49
+  orig: 100, 125
+  offset: 1, 11
+  index: -1
+images/export/yanshi2
+  rotate: false
+  xy: 164, 2
+  size: 77, 63
+  orig: 78, 63
+  offset: 0, 0
+  index: -1
+images/export/yanwu2
+  rotate: false
+  xy: 243, 2
+  size: 102, 62
+  orig: 105, 64
+  offset: 0, 2
+  index: -1
+images/export/guiliejure_00030
+  rotate: false
+  xy: 470, 81
+  size: 42, 48
+  orig: 100, 125
+  offset: 16, 58
+  index: -1
+images/export/guiliejure_00022
+  rotate: false
+  xy: 383, 81
+  size: 85, 48
+  orig: 100, 125
+  offset: 0, 5
+  index: -1
+images/export/guiliejure_00021
+  rotate: false
+  xy: 2, 134
+  size: 82, 44
+  orig: 100, 125
+  offset: 2, 0
+  index: -1
+images/export/guiliejure_00026
+  rotate: false
+  xy: 101, 81
+  size: 96, 51
+  orig: 100, 125
+  offset: 0, 28
+  index: -1
+images/export/guiliejure_00027
+  rotate: false
+  xy: 347, 2
+  size: 91, 52
+  orig: 100, 125
+  offset: 0, 34
+  index: -1
+images/export/guiliejure_00024
+  rotate: false
+  xy: 199, 81
+  size: 93, 50
+  orig: 100, 125
+  offset: 2, 16
+  index: -1
+images/export/guiliejure_00025
+  rotate: false
+  xy: 2, 81
+  size: 97, 51
+  orig: 100, 125
+  offset: 0, 22
+  index: -1
+images/export/guiliejure_00029
+  rotate: false
+  xy: 440, 2
+  size: 64, 50
+  orig: 100, 125
+  offset: 0, 50
+  index: -1

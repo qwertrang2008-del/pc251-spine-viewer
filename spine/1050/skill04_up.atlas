@@ -1,0 +1,181 @@
+
+skill04_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill04/buff_00025
+  rotate: false
+  xy: 194, 2
+  size: 211, 130
+  orig: 240, 160
+  offset: 14, 18
+  index: -1
+skill0/kuosankai_00017
+  rotate: true
+  xy: 276, 189
+  size: 82, 232
+  orig: 120, 240
+  offset: 17, 2
+  index: -1
+skill04/shandian_00023
+  rotate: true
+  xy: 2, 189
+  size: 101, 146
+  orig: 120, 160
+  offset: 10, 8
+  index: -1
+skill04/shandian_00022
+  rotate: false
+  xy: 194, 134
+  size: 30, 30
+  orig: 120, 160
+  offset: 61, 81
+  index: -1
+skill04/shandian_00021
+  rotate: false
+  xy: 477, 121
+  size: 30, 30
+  orig: 120, 160
+  offset: 61, 81
+  index: -1
+skill04/shandian_00020
+  rotate: true
+  xy: 150, 189
+  size: 100, 124
+  orig: 120, 160
+  offset: 10, 29
+  index: -1
+skill04/shandian_00026
+  rotate: true
+  xy: 650, 2
+  size: 107, 133
+  orig: 120, 160
+  offset: 7, 18
+  index: -1
+skill04/shandian_00025
+  rotate: false
+  xy: 866, 109
+  size: 55, 63
+  orig: 120, 160
+  offset: 8, 88
+  index: -1
+skill04/shandian_00024
+  rotate: true
+  xy: 785, 2
+  size: 105, 136
+  orig: 120, 160
+  offset: 8, 13
+  index: -1
+skill0/xingxing
+  rotate: false
+  xy: 614, 189
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+skill04/jiqi_00008
+  rotate: false
+  xy: 718, 111
+  size: 62, 70
+  orig: 160, 160
+  offset: 68, 24
+  index: -1
+skill04/xingxing_00020
+  rotate: false
+  xy: 407, 2
+  size: 119, 117
+  orig: 120, 128
+  offset: 0, 5
+  index: -1
+skill0/shizijing_00017
+  rotate: false
+  xy: 528, 2
+  size: 120, 116
+  orig: 120, 120
+  offset: 0, 2
+  index: -1
+skill04/guangbo_00020
+  rotate: true
+  xy: 2, 2
+  size: 185, 190
+  orig: 200, 200
+  offset: 12, 1
+  index: -1
+skill04/jiqi_00004
+  rotate: false
+  xy: 510, 189
+  size: 102, 81
+  orig: 160, 160
+  offset: 16, 55
+  index: -1
+skill04/jiqi_00005
+  rotate: false
+  xy: 696, 189
+  size: 111, 79
+  orig: 160, 160
+  offset: 21, 41
+  index: -1
+skill04/jiqi_00006
+  rotate: false
+  xy: 923, 2
+  size: 93, 84
+  orig: 160, 160
+  offset: 38, 26
+  index: -1
+skill04/jiqi_00007
+  rotate: true
+  xy: 785, 109
+  size: 72, 79
+  orig: 160, 160
+  offset: 58, 24
+  index: -1
+skill04/jiqi_00000
+  rotate: false
+  xy: 591, 120
+  size: 51, 51
+  orig: 160, 160
+  offset: 15, 98
+  index: -1
+skill04/jiqi_00001
+  rotate: true
+  xy: 407, 121
+  size: 53, 68
+  orig: 160, 160
+  offset: 13, 80
+  index: -1
+skill04/jiqi_00002
+  rotate: false
+  xy: 650, 111
+  size: 66, 76
+  orig: 160, 160
+  offset: 14, 71
+  index: -1
+skill04/jiqi_00003
+  rotate: false
+  xy: 923, 88
+  size: 84, 81
+  orig: 160, 160
+  offset: 14, 64
+  index: -1
+skill02/xiaodian
+  rotate: false
+  xy: 226, 134
+  size: 69, 21
+  orig: 80, 24
+  offset: 5, 3
+  index: -1
+skill02/xingxing_00010
+  rotate: true
+  xy: 2, 292
+  size: 75, 240
+  orig: 136, 240
+  offset: 35, 0
+  index: -1
+skill04/jiqi_00009
+  rotate: false
+  xy: 528, 120
+  size: 61, 58
+  orig: 160, 160
+  offset: 68, 24
+  index: -1

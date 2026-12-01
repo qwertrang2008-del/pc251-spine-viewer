@@ -1,0 +1,41 @@
+
+skill2_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/daoji00042
+  rotate: false
+  xy: 106, 2
+  size: 120, 90
+  orig: 120, 90
+  offset: 0, 0
+  index: -1
+images/effects/daoji20002
+  rotate: false
+  xy: 228, 2
+  size: 164, 69
+  orig: 242, 113
+  offset: 2, 11
+  index: -1
+images/effects/daoji20001
+  rotate: false
+  xy: 2, 106
+  size: 168, 60
+  orig: 242, 113
+  offset: 15, 10
+  index: -1
+images/effects/guangyun2
+  rotate: false
+  xy: 2, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+images/effects/guangyun
+  rotate: false
+  xy: 172, 106
+  size: 251, 35
+  orig: 253, 36
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,34 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/fire1_00001
+  rotate: false
+  xy: 178, 2
+  size: 66, 45
+  orig: 105, 53
+  offset: 9, 3
+  index: -1
+images/skill1/fire1_00000
+  rotate: false
+  xy: 246, 2
+  size: 63, 41
+  orig: 105, 53
+  offset: 10, 5
+  index: -1
+images/skill1/fire1_00003
+  rotate: false
+  xy: 2, 2
+  size: 86, 49
+  orig: 105, 53
+  offset: 8, 3
+  index: -1
+images/skill1/fire1_00002
+  rotate: false
+  xy: 90, 2
+  size: 86, 48
+  orig: 105, 53
+  offset: 10, 3
+  index: -1

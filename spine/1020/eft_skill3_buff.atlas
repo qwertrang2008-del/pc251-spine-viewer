@@ -1,0 +1,159 @@
+
+eft_skill3_buff_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/eft_skill3_buff0007
+  rotate: false
+  xy: 190, 2
+  size: 194, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff10001
+  rotate: false
+  xy: 780, 189
+  size: 179, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff0006
+  rotate: false
+  xy: 2, 2
+  size: 186, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0004
+  rotate: false
+  xy: 402, 189
+  size: 189, 182
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0005
+  rotate: true
+  xy: 593, 189
+  size: 180, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0011
+  rotate: false
+  xy: 2, 189
+  size: 198, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0010
+  rotate: false
+  xy: 785, 2
+  size: 198, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0001
+  rotate: false
+  xy: 169, 376
+  size: 155, 86
+  orig: 375, 384
+  offset: 89, 72
+  index: -1
+images/effect/eft_skill3_buff0012
+  rotate: false
+  xy: 202, 189
+  size: 198, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0002
+  rotate: false
+  xy: 2, 376
+  size: 165, 118
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0008
+  rotate: false
+  xy: 386, 2
+  size: 197, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff0009
+  rotate: false
+  xy: 585, 2
+  size: 198, 185
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+
+eft_skill3_buff_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/eft_skill3_buff10006
+  rotate: false
+  xy: 726, 2
+  size: 180, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff10007
+  rotate: false
+  xy: 2, 175
+  size: 180, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff10004
+  rotate: false
+  xy: 363, 2
+  size: 179, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff10005
+  rotate: false
+  xy: 544, 2
+  size: 180, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff10002
+  rotate: false
+  xy: 2, 2
+  size: 178, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff10003
+  rotate: false
+  xy: 182, 2
+  size: 179, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff10008
+  rotate: false
+  xy: 184, 175
+  size: 180, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1
+images/effect/eft_skill3_buff0003
+  rotate: false
+  xy: 548, 175
+  size: 176, 150
+  orig: 375, 384
+  offset: 88, 71
+  index: -1
+images/effect/eft_skill3_buff10009
+  rotate: false
+  xy: 366, 175
+  size: 180, 171
+  orig: 187, 179
+  offset: 2, 6
+  index: -1

@@ -1,0 +1,181 @@
+
+eft_skill0_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/guangshu
+  rotate: true
+  xy: 1931, 112
+  size: 150, 20
+  orig: 150, 20
+  offset: 0, 0
+  index: -1
+skill0/guangsu_00012
+  rotate: false
+  xy: 2, 450
+  size: 428, 126
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00013
+  rotate: false
+  xy: 1536, 450
+  size: 296, 90
+  orig: 550, 170
+  offset: 86, 2
+  index: -1
+skill0/guangsu_00010
+  rotate: false
+  xy: 548, 578
+  size: 533, 120
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00011
+  rotate: false
+  xy: 1336, 130
+  size: 526, 126
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+suidian/d/sd0003
+  rotate: false
+  xy: 1336, 258
+  size: 189, 49
+  orig: 205, 82
+  offset: 8, 28
+  index: -1
+suidian/d/sd0002
+  rotate: true
+  xy: 1967, 89
+  size: 186, 73
+  orig: 205, 82
+  offset: 6, 5
+  index: -1
+suidian/d/sd0001
+  rotate: true
+  xy: 1865, 112
+  size: 180, 64
+  orig: 205, 82
+  offset: 5, 5
+  index: -1
+suidian/d/sd0006
+  rotate: true
+  xy: 1294, 132
+  size: 144, 35
+  orig: 205, 82
+  offset: 34, 23
+  index: -1
+skill0/chuan0001
+  rotate: false
+  xy: 844, 2
+  size: 360, 251
+  orig: 897, 557
+  offset: 193, 146
+  index: -1
+suidian/d/sd0004
+  rotate: true
+  xy: 1206, 132
+  size: 181, 45
+  orig: 205, 82
+  offset: 18, 31
+  index: -1
+suidian/d/sd0005
+  rotate: true
+  xy: 1253, 132
+  size: 178, 39
+  orig: 205, 82
+  offset: 22, 24
+  index: -1
+skill0/chuan0007003
+  rotate: true
+  xy: 422, 2
+  size: 317, 420
+  orig: 317, 420
+  offset: 0, 0
+  index: -1
+skill0/guangsu_00009
+  rotate: false
+  xy: 2, 578
+  size: 544, 125
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00008
+  rotate: false
+  xy: 1094, 322
+  size: 550, 126
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00005
+  rotate: false
+  xy: 432, 450
+  size: 550, 125
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00004
+  rotate: false
+  xy: 2, 322
+  size: 538, 126
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00007
+  rotate: false
+  xy: 984, 450
+  size: 550, 125
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00006
+  rotate: false
+  xy: 542, 322
+  size: 550, 126
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/chuan0002
+  rotate: false
+  xy: 2, 2
+  size: 418, 318
+  orig: 897, 557
+  offset: 135, 134
+  index: -1
+skill0/guangsu_00003
+  rotate: false
+  xy: 1336, 2
+  size: 527, 126
+  orig: 550, 170
+  offset: 0, 2
+  index: -1
+skill0/guangsu_00002
+  rotate: false
+  xy: 1646, 322
+  size: 257, 111
+  orig: 550, 170
+  offset: 0, 8
+  index: -1
+skill0/j0010_a
+  rotate: false
+  xy: 1865, 2
+  size: 100, 108
+  orig: 100, 108
+  offset: 0, 0
+  index: -1
+skill0/dian1
+  rotate: false
+  xy: 1967, 2
+  size: 80, 85
+  orig: 81, 88
+  offset: 1, 1
+  index: -1
+skill3/fazhen_278_00000
+  rotate: false
+  xy: 1206, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

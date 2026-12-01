@@ -1,0 +1,339 @@
+
+eft_skill3_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/eft_skill3_yan0003
+  rotate: false
+  xy: 157, 447
+  size: 48, 28
+  orig: 97, 78
+  offset: 17, 28
+  index: -1
+images/skill3/eft_skill3_fire0011
+  rotate: false
+  xy: 946, 408
+  size: 17, 20
+  orig: 55, 86
+  offset: 18, 41
+  index: -1
+images/skill3/eft_skill3_fire0010
+  rotate: false
+  xy: 824, 408
+  size: 31, 30
+  orig: 55, 86
+  offset: 9, 35
+  index: -1
+images/skill3/eft_skill3_yan0002
+  rotate: true
+  xy: 956, 233
+  size: 50, 27
+  orig: 97, 78
+  offset: 14, 28
+  index: -1
+images/skill3/shi6
+  rotate: true
+  xy: 1015, 2
+  size: 13, 4
+  orig: 14, 4
+  offset: 0, 0
+  index: -1
+images/skill3/suishi4
+  rotate: true
+  xy: 824, 285
+  size: 14, 21
+  orig: 14, 21
+  offset: 0, 0
+  index: -1
+images/skill3/shi4
+  rotate: false
+  xy: 824, 301
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+images/skill3/shi5
+  rotate: true
+  xy: 999, 301
+  size: 30, 21
+  orig: 30, 21
+  offset: 0, 0
+  index: -1
+images/skill3/eft_skill3_yan0001
+  rotate: false
+  xy: 2, 447
+  size: 53, 31
+  orig: 97, 78
+  offset: 14, 28
+  index: -1
+images/skill3/shi3
+  rotate: false
+  xy: 824, 349
+  size: 40, 57
+  orig: 40, 57
+  offset: 0, 0
+  index: -1
+images/skill3/eft_skill3_fire0001
+  rotate: true
+  xy: 207, 447
+  size: 26, 43
+  orig: 55, 86
+  offset: 14, 3
+  index: -1
+images/skill3/08
+  rotate: false
+  xy: 276, 2
+  size: 272, 148
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+images/skill3/09
+  rotate: false
+  xy: 2, 301
+  size: 272, 144
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+images/skill3/eft_skill3_yan0005
+  rotate: false
+  xy: 107, 447
+  size: 48, 30
+  orig: 97, 78
+  offset: 20, 28
+  index: -1
+images/skill3/eft_skill3_yan0004
+  rotate: true
+  xy: 915, 347
+  size: 47, 29
+  orig: 97, 78
+  offset: 20, 28
+  index: -1
+images/skill3/06
+  rotate: false
+  xy: 2, 2
+  size: 272, 148
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+images/skill3/07
+  rotate: false
+  xy: 550, 301
+  size: 272, 142
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+images/skill3/eft_skill3_fire0004
+  rotate: true
+  xy: 908, 86
+  size: 47, 76
+  orig: 55, 86
+  offset: 2, 5
+  index: -1
+images/skill3/eft_skill3_fire0005
+  rotate: true
+  xy: 824, 91
+  size: 47, 78
+  orig: 55, 86
+  offset: 2, 4
+  index: -1
+images/skill3/eft_skill3_fire0006
+  rotate: true
+  xy: 824, 236
+  size: 47, 77
+  orig: 55, 86
+  offset: 2, 6
+  index: -1
+images/skill3/eft_skill3_fire0007
+  rotate: false
+  xy: 907, 233
+  size: 47, 55
+  orig: 55, 86
+  offset: 2, 13
+  index: -1
+images/skill3/eft_skill3_yan0007
+  rotate: true
+  xy: 985, 199
+  size: 48, 33
+  orig: 97, 78
+  offset: 23, 28
+  index: -1
+images/skill3/eft_skill3_yan0006
+  rotate: false
+  xy: 57, 447
+  size: 48, 31
+  orig: 97, 78
+  offset: 22, 28
+  index: -1
+images/skill3/eft_skill3_fire0002
+  rotate: false
+  xy: 946, 346
+  size: 42, 60
+  orig: 55, 86
+  offset: 6, 3
+  index: -1
+images/skill3/eft_skill3_fire0003
+  rotate: true
+  xy: 873, 301
+  size: 44, 71
+  orig: 55, 86
+  offset: 2, 4
+  index: -1
+images/skill3/shi2
+  rotate: false
+  xy: 277, 447
+  size: 24, 12
+  orig: 24, 12
+  offset: 0, 0
+  index: -1
+images/skill3/eft_skill3_yan0009
+  rotate: true
+  xy: 985, 152
+  size: 45, 34
+  orig: 97, 78
+  offset: 26, 28
+  index: -1
+images/skill3/eft_skill3_yan0008
+  rotate: true
+  xy: 873, 396
+  size: 46, 33
+  orig: 97, 78
+  offset: 25, 28
+  index: -1
+images/skill3/eft_skill3_fire0008
+  rotate: true
+  xy: 946, 301
+  size: 43, 51
+  orig: 55, 86
+  offset: 4, 16
+  index: -1
+images/skill3/eft_skill3_fire0009
+  rotate: false
+  xy: 873, 347
+  size: 40, 47
+  orig: 55, 86
+  offset: 6, 19
+  index: -1
+images/skill3/baokai0001
+  rotate: false
+  xy: 907, 152
+  size: 76, 79
+  orig: 86, 91
+  offset: 0, 1
+  index: -1
+images/skill3/baokai0003
+  rotate: false
+  xy: 824, 152
+  size: 81, 82
+  orig: 86, 91
+  offset: 3, 7
+  index: -1
+images/skill3/baokai0002
+  rotate: false
+  xy: 824, 2
+  size: 82, 87
+  orig: 86, 91
+  offset: 2, 2
+  index: -1
+images/skill3/shi1
+  rotate: false
+  xy: 908, 2
+  size: 105, 82
+  orig: 107, 82
+  offset: 2, 0
+  index: -1
+images/skill3/14
+  rotate: false
+  xy: 276, 152
+  size: 272, 147
+  orig: 272, 180
+  offset: 0, 33
+  index: -1
+images/skill3/suishi2
+  rotate: false
+  xy: 252, 447
+  size: 23, 15
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+images/skill3/suishi3
+  rotate: false
+  xy: 303, 447
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+images/skill3/11
+  rotate: false
+  xy: 550, 2
+  size: 272, 148
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+images/skill3/10
+  rotate: false
+  xy: 276, 301
+  size: 272, 143
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+images/skill3/13
+  rotate: false
+  xy: 550, 152
+  size: 272, 146
+  orig: 272, 180
+  offset: 0, 34
+  index: -1
+images/skill3/12
+  rotate: false
+  xy: 2, 152
+  size: 272, 147
+  orig: 272, 180
+  offset: 0, 33
+  index: -1
+images/skill3/suishi1
+  rotate: true
+  xy: 999, 333
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+
+eft_skill3_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/04
+  rotate: false
+  xy: 2, 2
+  size: 272, 138
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+
+eft_skill3_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/05
+  rotate: false
+  xy: 2, 2
+  size: 272, 137
+  orig: 272, 180
+  offset: 0, 32
+  index: -1
+
+eft_skill3_new_3.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/03
+  rotate: false
+  xy: 2, 2
+  size: 272, 131
+  orig: 272, 180
+  offset: 0, 32
+  index: -1

@@ -1,0 +1,13 @@
+
+eft_skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/dimian0001
+  rotate: false
+  xy: 2, 2
+  size: 269, 103
+  orig: 343, 138
+  offset: 37, 18
+  index: -1

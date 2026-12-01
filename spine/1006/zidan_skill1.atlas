@@ -1,0 +1,27 @@
+
+zidan_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill1/zidan10002
+  rotate: false
+  xy: 61, 2
+  size: 56, 27
+  orig: 74, 61
+  offset: 2, 25
+  index: -1
+images/effect/skill1/zidan10003
+  rotate: false
+  xy: 119, 2
+  size: 54, 27
+  orig: 74, 61
+  offset: 4, 25
+  index: -1
+images/effect/skill1/zidan10001
+  rotate: false
+  xy: 2, 2
+  size: 57, 28
+  orig: 74, 61
+  offset: 1, 23
+  index: -1

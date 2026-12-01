@@ -1,0 +1,230 @@
+
+eft_skill3_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/shouji_skill2
+  rotate: false
+  xy: 1812, 212
+  size: 10, 11
+  orig: 12, 13
+  offset: 0, 2
+  index: -1
+images/skill2/0_00000
+  rotate: false
+  xy: 1202, 372
+  size: 86, 73
+  orig: 89, 89
+  offset: 0, 12
+  index: -1
+images/effect_skill0/eft_skill_dg0001
+  rotate: true
+  xy: 2, 2
+  size: 277, 282
+  orig: 317, 312
+  offset: 6, 25
+  index: -1
+images/effect_skill0/eft_skill_dg0003
+  rotate: true
+  xy: 585, 2
+  size: 256, 296
+  orig: 317, 312
+  offset: 48, 7
+  index: -1
+images/effect_skill0/eft_skill_dg0002
+  rotate: true
+  xy: 286, 2
+  size: 256, 297
+  orig: 317, 312
+  offset: 48, 6
+  index: -1
+images/effect_skill0/eft_skill_dg0005
+  rotate: true
+  xy: 1470, 2
+  size: 212, 281
+  orig: 317, 312
+  offset: 95, 4
+  index: -1
+images/effect_skill0/eft_skill_dg0004
+  rotate: true
+  xy: 2, 281
+  size: 205, 268
+  orig: 317, 312
+  offset: 102, 5
+  index: -1
+images/effect_skill0/eft_skill_dg0007
+  rotate: true
+  xy: 883, 2
+  size: 228, 290
+  orig: 317, 312
+  offset: 84, 19
+  index: -1
+images/effect_skill0/eft_skill_dg0006
+  rotate: true
+  xy: 1175, 2
+  size: 218, 293
+  orig: 317, 312
+  offset: 89, 4
+  index: -1
+images/effect_skill0/eft_skill_dg0008
+  rotate: false
+  xy: 992, 281
+  size: 208, 121
+  orig: 317, 312
+  offset: 98, 133
+  index: -1
+images/effect_skill0/eft_skill0_g1
+  rotate: false
+  xy: 1753, 212
+  size: 33, 46
+  orig: 33, 46
+  offset: 0, 0
+  index: -1
+images/effect_skill0/eft_skill0_hx0009
+  rotate: true
+  xy: 1710, 281
+  size: 86, 134
+  orig: 96, 146
+  offset: 6, 6
+  index: -1
+images/effect_skill0/eft_skill0_hx0008
+  rotate: true
+  xy: 1710, 369
+  size: 81, 133
+  orig: 96, 146
+  offset: 10, 5
+  index: -1
+images/effect_skill0/eft_skill0_g
+  rotate: false
+  xy: 1788, 212
+  size: 22, 21
+  orig: 22, 22
+  offset: 0, 1
+  index: -1
+images/skill3/skill3_dg10005
+  rotate: true
+  xy: 512, 281
+  size: 172, 239
+  orig: 294, 244
+  offset: 115, 4
+  index: -1
+images/skill3/skill3_dg10004
+  rotate: true
+  xy: 272, 281
+  size: 200, 238
+  orig: 294, 244
+  offset: 83, 3
+  index: -1
+images/effect_skill0/eft_skill0_hx0003
+  rotate: false
+  xy: 1608, 370
+  size: 74, 115
+  orig: 96, 146
+  offset: 16, 9
+  index: -1
+images/skill3/skill3_dg10006
+  rotate: true
+  xy: 753, 281
+  size: 148, 237
+  orig: 294, 244
+  offset: 142, 3
+  index: -1
+images/effect_skill0/eft_skill0_hx0005
+  rotate: true
+  xy: 992, 404
+  size: 72, 120
+  orig: 96, 146
+  offset: 12, 8
+  index: -1
+images/effect_skill0/eft_skill0_hx0004
+  rotate: true
+  xy: 122, 488
+  size: 69, 119
+  orig: 96, 146
+  offset: 14, 7
+  index: -1
+images/effect_skill0/eft_skill0_hx0007
+  rotate: true
+  xy: 1471, 370
+  size: 80, 131
+  orig: 96, 146
+  offset: 10, 5
+  index: -1
+images/skill3/skill3_dg10002
+  rotate: true
+  xy: 1753, 2
+  size: 208, 225
+  orig: 294, 244
+  offset: 64, 16
+  index: -1
+images/effect_skill0/eft_skill0_hx0001
+  rotate: false
+  xy: 1980, 2
+  size: 66, 108
+  orig: 96, 146
+  offset: 22, 9
+  index: -1
+images/effect_skill0/eft_skill0_hx0002
+  rotate: true
+  xy: 2, 488
+  size: 71, 118
+  orig: 96, 146
+  offset: 18, 4
+  index: -1
+images/effect_skill0/eft_skill0_hx0006
+  rotate: true
+  xy: 1339, 372
+  size: 78, 125
+  orig: 96, 146
+  offset: 10, 6
+  index: -1
+images/skill3/skill3_bao
+  rotate: false
+  xy: 1980, 112
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+images/effect_skill0/eft_skill0_hx0012
+  rotate: true
+  xy: 1339, 281
+  size: 89, 130
+  orig: 96, 146
+  offset: 1, 13
+  index: -1
+images/effect_skill0/eft_skill0_hx0013
+  rotate: true
+  xy: 1846, 281
+  size: 86, 130
+  orig: 96, 146
+  offset: 3, 14
+  index: -1
+images/effect_skill0/eft_skill0_hx0010
+  rotate: true
+  xy: 1471, 281
+  size: 87, 135
+  orig: 96, 146
+  offset: 3, 6
+  index: -1
+images/effect_skill0/eft_skill0_hx0011
+  rotate: true
+  xy: 1202, 281
+  size: 89, 135
+  orig: 96, 146
+  offset: 1, 7
+  index: -1
+images/effect_skill0/eft_skill0_hx0014
+  rotate: false
+  xy: 1846, 369
+  size: 85, 95
+  orig: 96, 146
+  offset: 3, 15
+  index: -1
+images/effect_skill0/eft_skill0_hx0015
+  rotate: true
+  xy: 1608, 281
+  size: 87, 100
+  orig: 96, 146
+  offset: 2, 15
+  index: -1

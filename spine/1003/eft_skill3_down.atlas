@@ -1,0 +1,62 @@
+
+eft_skill3_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/shen0007
+  rotate: false
+  xy: 427, 2
+  size: 206, 200
+  orig: 258, 258
+  offset: 22, 4
+  index: -1
+images/effect/skill0/shen0005
+  rotate: false
+  xy: 204, 2
+  size: 221, 200
+  orig: 258, 258
+  offset: 10, 4
+  index: -1
+images/effect/skill0/shen0011
+  rotate: false
+  xy: 2, 204
+  size: 212, 198
+  orig: 258, 258
+  offset: 21, 4
+  index: -1
+images/effect/skill0/shen0003
+  rotate: true
+  xy: 416, 204
+  size: 197, 200
+  orig: 258, 258
+  offset: 25, 4
+  index: -1
+images/effect/skill0/shen0001
+  rotate: false
+  xy: 2, 2
+  size: 200, 200
+  orig: 258, 258
+  offset: 24, 4
+  index: -1
+images/effect/skill3/faz1
+  rotate: false
+  xy: 839, 2
+  size: 168, 168
+  orig: 307, 307
+  offset: 69, 70
+  index: -1
+images/effect/skill3/faz
+  rotate: false
+  xy: 216, 204
+  size: 198, 198
+  orig: 207, 207
+  offset: 4, 5
+  index: -1
+images/effect/skill0/shen0009
+  rotate: false
+  xy: 635, 2
+  size: 202, 199
+  orig: 258, 258
+  offset: 22, 4
+  index: -1

@@ -1,0 +1,83 @@
+
+skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dilie_00032
+  rotate: false
+  xy: 313, 70
+  size: 163, 23
+  orig: 420, 32
+  offset: 33, 7
+  index: -1
+dilie_00033
+  rotate: false
+  xy: 285, 36
+  size: 192, 30
+  orig: 420, 32
+  offset: 33, 0
+  index: -1
+dilie_00030
+  rotate: false
+  xy: 343, 104
+  size: 105, 20
+  orig: 420, 32
+  offset: 33, 10
+  index: -1
+dilie_00031
+  rotate: false
+  xy: 2, 138
+  size: 134, 20
+  orig: 420, 32
+  offset: 33, 10
+  index: -1
+dilie_00036
+  rotate: false
+  xy: 2, 36
+  size: 281, 32
+  orig: 420, 32
+  offset: 33, 0
+  index: -1
+dilie_00037
+  rotate: false
+  xy: 2, 70
+  size: 309, 32
+  orig: 420, 32
+  offset: 33, 0
+  index: -1
+dilie_00034
+  rotate: false
+  xy: 2, 2
+  size: 222, 32
+  orig: 420, 32
+  offset: 33, 0
+  index: -1
+dilie_00035
+  rotate: false
+  xy: 226, 2
+  size: 251, 32
+  orig: 420, 32
+  offset: 33, 0
+  index: -1
+dilie_00038
+  rotate: false
+  xy: 2, 104
+  size: 339, 32
+  orig: 420, 32
+  offset: 33, 0
+  index: -1
+dilie_00029
+  rotate: false
+  xy: 138, 138
+  size: 76, 16
+  orig: 420, 32
+  offset: 33, 10
+  index: -1
+dilie_00028
+  rotate: false
+  xy: 450, 104
+  size: 44, 14
+  orig: 420, 32
+  offset: 33, 11
+  index: -1

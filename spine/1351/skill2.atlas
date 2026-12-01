@@ -1,0 +1,83 @@
+
+skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_daoguang02_00002
+  rotate: true
+  xy: 2, 165
+  size: 121, 153
+  orig: 200, 200
+  offset: 43, 30
+  index: -1
+skill2_daoguang02_00003
+  rotate: false
+  xy: 765, 2
+  size: 148, 133
+  orig: 200, 200
+  offset: 33, 41
+  index: -1
+skill2_daoguang02_00000
+  rotate: false
+  xy: 400, 2
+  size: 146, 150
+  orig: 200, 200
+  offset: 47, 20
+  index: -1
+skill2_daoguang02_00001
+  rotate: true
+  xy: 293, 165
+  size: 106, 152
+  orig: 200, 200
+  offset: 68, 27
+  index: -1
+skill3_glow02_00000
+  rotate: false
+  xy: 915, 2
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+skill2_daoguang02_00004
+  rotate: false
+  xy: 157, 165
+  size: 134, 113
+  orig: 200, 200
+  offset: 28, 58
+  index: -1
+skill2_daoguang_00020
+  rotate: false
+  xy: 447, 165
+  size: 220, 90
+  orig: 280, 180
+  offset: 19, 10
+  index: -1
+skill2_daoguang_00019
+  rotate: false
+  xy: 548, 2
+  size: 215, 134
+  orig: 280, 180
+  offset: 28, 12
+  index: -1
+skill2_daoguang_00017
+  rotate: false
+  xy: 2, 2
+  size: 191, 161
+  orig: 280, 180
+  offset: 67, 9
+  index: -1
+skill2_daoguang_00018
+  rotate: false
+  xy: 195, 2
+  size: 203, 155
+  orig: 280, 180
+  offset: 46, 11
+  index: -1
+skill2_daoguang_00021
+  rotate: false
+  xy: 669, 165
+  size: 212, 44
+  orig: 280, 180
+  offset: 12, 13
+  index: -1

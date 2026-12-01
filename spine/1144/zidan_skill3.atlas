@@ -1,0 +1,20 @@
+
+zidan_skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/zidan0001
+  rotate: false
+  xy: 179, 2
+  size: 173, 54
+  orig: 176, 113
+  offset: 2, 23
+  index: -1
+skill2/zidan0002
+  rotate: false
+  xy: 2, 2
+  size: 175, 56
+  orig: 176, 113
+  offset: 1, 20
+  index: -1

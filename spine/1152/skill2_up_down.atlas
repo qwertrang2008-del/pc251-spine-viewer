@@ -1,0 +1,47 @@
+
+skill2_up_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/skill2/sunjian_02-0200002
+  rotate: false
+  xy: 241, 129
+  size: 227, 95
+  orig: 285, 143
+  offset: 31, 26
+  index: -1
+effects/skill2/sunjian_02-0200004
+  rotate: false
+  xy: 2, 129
+  size: 237, 101
+  orig: 285, 143
+  offset: 26, 24
+  index: -1
+effects/skill2/sunjian_02-0200005
+  rotate: false
+  xy: 199, 2
+  size: 241, 102
+  orig: 285, 143
+  offset: 25, 23
+  index: -1
+effects/skill2/sunjian_02-100004
+  rotate: false
+  xy: 2, 2
+  size: 195, 125
+  orig: 219, 143
+  offset: 11, 8
+  index: -1
+
+skill2_up_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/skill2/sunjian_02-0200007
+  rotate: false
+  xy: 2, 2
+  size: 238, 93
+  orig: 285, 143
+  offset: 33, 21
+  index: -1

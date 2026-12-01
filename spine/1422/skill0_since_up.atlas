@@ -1,0 +1,41 @@
+
+skill0_since_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/huaban02
+  rotate: true
+  xy: 117, 2
+  size: 71, 102
+  orig: 71, 102
+  offset: 0, 0
+  index: -1
+skill0/huaban03
+  rotate: true
+  xy: 221, 2
+  size: 69, 83
+  orig: 69, 83
+  offset: 0, 0
+  index: -1
+skill0/shanguangbian_00023
+  rotate: false
+  xy: 343, 2
+  size: 140, 30
+  orig: 140, 39
+  offset: 0, 0
+  index: -1
+skill0/bai
+  rotate: false
+  xy: 306, 2
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+skill0/huaban1
+  rotate: true
+  xy: 2, 2
+  size: 85, 113
+  orig: 85, 116
+  offset: 0, 3
+  index: -1

@@ -1,0 +1,27 @@
+
+skill0_since_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/yumao
+  rotate: true
+  xy: 139, 2
+  size: 100, 158
+  orig: 148, 186
+  offset: 22, 16
+  index: -1
+skill0/yumao002
+  rotate: true
+  xy: 2, 2
+  size: 101, 135
+  orig: 148, 186
+  offset: 27, 24
+  index: -1
+skill0/baidi
+  rotate: false
+  xy: 299, 2
+  size: 70, 35
+  orig: 70, 35
+  offset: 0, 0
+  index: -1

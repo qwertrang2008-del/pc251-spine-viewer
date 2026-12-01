@@ -1,0 +1,55 @@
+
+eft_skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_wing_00002
+  rotate: true
+  xy: 320, 2
+  size: 69, 80
+  orig: 80, 80
+  offset: 5, 0
+  index: -1
+skill2_wing_00008
+  rotate: true
+  xy: 161, 2
+  size: 70, 79
+  orig: 80, 80
+  offset: 4, 0
+  index: -1
+skill2_wing_00032
+  rotate: true
+  xy: 2, 2
+  size: 71, 78
+  orig: 80, 80
+  offset: 3, 2
+  index: -1
+skill2_wing_00024
+  rotate: true
+  xy: 242, 2
+  size: 70, 76
+  orig: 80, 80
+  offset: 4, 2
+  index: -1
+skill2_wing_00016
+  rotate: true
+  xy: 2, 75
+  size: 68, 80
+  orig: 80, 80
+  offset: 6, 0
+  index: -1
+skill2_wing_00040
+  rotate: true
+  xy: 82, 2
+  size: 71, 77
+  orig: 80, 80
+  offset: 3, 1
+  index: -1
+skill2_wing_00000
+  rotate: true
+  xy: 402, 2
+  size: 68, 79
+  orig: 80, 80
+  offset: 6, 1
+  index: -1

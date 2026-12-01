@@ -1,0 +1,89 @@
+
+skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0/gua0008
+  rotate: true
+  xy: 612, 224
+  size: 216, 310
+  orig: 286, 382
+  offset: 28, 48
+  index: -1
+images/effects/skill0/gua0007
+  rotate: true
+  xy: 293, 224
+  size: 216, 317
+  orig: 286, 382
+  offset: 27, 40
+  index: -1
+images/effects/skill0/gua0004
+  rotate: true
+  xy: 2, 2
+  size: 220, 293
+  orig: 286, 382
+  offset: 24, 47
+  index: -1
+images/effects/skill0/gua0005
+  rotate: true
+  xy: 297, 2
+  size: 218, 297
+  orig: 286, 382
+  offset: 26, 46
+  index: -1
+images/effects/skill0/gua0006
+  rotate: true
+  xy: 596, 2
+  size: 218, 303
+  orig: 286, 382
+  offset: 26, 48
+  index: -1
+images/effects/skill0/gua0010
+  rotate: true
+  xy: 2, 224
+  size: 218, 289
+  orig: 286, 382
+  offset: 25, 48
+  index: -1
+images/effects/skill2/guang
+  rotate: false
+  xy: 901, 2
+  size: 29, 28
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+
+skill0_up_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0/gua0009
+  rotate: true
+  xy: 2, 2
+  size: 215, 286
+  orig: 286, 382
+  offset: 26, 48
+  index: -1
+images/effects/skill0/gua0001
+  rotate: true
+  xy: 2, 219
+  size: 211, 294
+  orig: 286, 382
+  offset: 29, 50
+  index: -1
+images/effects/skill0/gua0002
+  rotate: true
+  xy: 595, 2
+  size: 213, 293
+  orig: 286, 382
+  offset: 29, 46
+  index: -1
+images/effects/skill0/gua0003
+  rotate: true
+  xy: 290, 2
+  size: 214, 303
+  orig: 286, 382
+  offset: 28, 50
+  index: -1

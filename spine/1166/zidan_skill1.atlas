@@ -1,0 +1,48 @@
+
+zidan_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/skill1_zidan0006
+  rotate: false
+  xy: 273, 2
+  size: 41, 17
+  orig: 62, 40
+  offset: 13, 13
+  index: -1
+images/skill1/skill1_zidan0005
+  rotate: false
+  xy: 2, 2
+  size: 51, 21
+  orig: 62, 40
+  offset: 3, 10
+  index: -1
+images/skill1/skill1_zidan0004
+  rotate: false
+  xy: 55, 2
+  size: 52, 19
+  orig: 62, 40
+  offset: 2, 12
+  index: -1
+images/skill1/skill1_zidan0003
+  rotate: false
+  xy: 217, 2
+  size: 54, 18
+  orig: 62, 40
+  offset: 0, 12
+  index: -1
+images/skill1/skill1_zidan0002
+  rotate: false
+  xy: 163, 2
+  size: 52, 18
+  orig: 62, 40
+  offset: 2, 12
+  index: -1
+images/skill1/skill1_zidan0001
+  rotate: false
+  xy: 109, 2
+  size: 52, 18
+  orig: 62, 40
+  offset: 2, 12
+  index: -1

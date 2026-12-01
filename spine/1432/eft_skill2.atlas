@@ -1,0 +1,124 @@
+
+eft_skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/sha0001
+  rotate: false
+  xy: 232, 411
+  size: 137, 75
+  orig: 154, 81
+  offset: 6, 1
+  index: -1
+images/effects/sha0002
+  rotate: false
+  xy: 371, 411
+  size: 139, 75
+  orig: 154, 81
+  offset: 5, 1
+  index: -1
+images/effects/sha0003
+  rotate: true
+  xy: 954, 219
+  size: 83, 54
+  orig: 154, 81
+  offset: 48, 16
+  index: -1
+images/effects/daoguangliang
+  rotate: false
+  xy: 954, 304
+  size: 51, 51
+  orig: 58, 58
+  offset: 3, 4
+  index: -1
+images/effects/dipang
+  rotate: false
+  xy: 512, 411
+  size: 178, 40
+  orig: 178, 40
+  offset: 0, 0
+  index: -1
+images/effects/shangguang
+  rotate: false
+  xy: 154, 411
+  size: 76, 76
+  orig: 76, 76
+  offset: 0, 0
+  index: -1
+images/effects/skill0_glow_00000
+  rotate: false
+  xy: 2, 411
+  size: 150, 96
+  orig: 150, 96
+  offset: 0, 0
+  index: -1
+images/effects/skill0_glow3_00000
+  rotate: false
+  xy: 827, 2
+  size: 196, 182
+  orig: 200, 200
+  offset: 2, 8
+  index: -1
+images/effects/daodao0005
+  rotate: false
+  xy: 277, 219
+  size: 255, 183
+  orig: 281, 215
+  offset: 8, 23
+  index: -1
+images/effects/daodao0004
+  rotate: false
+  xy: 2, 219
+  size: 273, 190
+  orig: 281, 215
+  offset: 8, 22
+  index: -1
+images/effects/daodao0007
+  rotate: false
+  xy: 744, 219
+  size: 208, 170
+  orig: 281, 215
+  offset: 7, 36
+  index: -1
+images/effects/daodao0006
+  rotate: false
+  xy: 534, 219
+  size: 208, 171
+  orig: 281, 215
+  offset: 7, 35
+  index: -1
+images/effects/daodao0001
+  rotate: false
+  xy: 277, 2
+  size: 273, 202
+  orig: 281, 215
+  offset: 8, 13
+  index: -1
+images/effects/daodao0003
+  rotate: false
+  xy: 552, 2
+  size: 273, 197
+  orig: 281, 215
+  offset: 8, 18
+  index: -1
+images/effects/daodao0002
+  rotate: false
+  xy: 2, 2
+  size: 273, 215
+  orig: 281, 215
+  offset: 8, 0
+  index: -1
+
+eft_skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/shouji440001
+  rotate: false
+  xy: 2, 2
+  size: 241, 130
+  orig: 284, 205
+  offset: 17, 30
+  index: -1

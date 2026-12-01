@@ -1,0 +1,27 @@
+
+skill03_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/dilie_00038
+  rotate: false
+  xy: 2, 81
+  size: 221, 59
+  orig: 221, 59
+  offset: 0, 0
+  index: -1
+skill03/kuoshan_00033
+  rotate: false
+  xy: 2, 2
+  size: 167, 77
+  orig: 168, 78
+  offset: 1, 0
+  index: -1
+skill03/fazhen_00033
+  rotate: false
+  xy: 171, 2
+  size: 173, 76
+  orig: 173, 76
+  offset: 0, 0
+  index: -1

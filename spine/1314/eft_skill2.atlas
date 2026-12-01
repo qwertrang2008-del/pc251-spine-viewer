@@ -1,0 +1,104 @@
+
+eft_skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/export/xiaoshang0005
+  rotate: false
+  xy: 394, 73
+  size: 52, 36
+  orig: 66, 41
+  offset: 11, 4
+  index: -1
+images/export/daoguang0001
+  rotate: true
+  xy: 2, 2
+  size: 109, 115
+  orig: 114, 129
+  offset: 4, 6
+  index: -1
+images/export/daoguang0002
+  rotate: true
+  xy: 220, 2
+  size: 77, 118
+  orig: 114, 129
+  offset: 37, 3
+  index: -1
+images/export/daoguang0003
+  rotate: true
+  xy: 340, 2
+  size: 69, 115
+  orig: 114, 129
+  offset: 42, 3
+  index: -1
+images/export/daoguang0004
+  rotate: true
+  xy: 2, 113
+  size: 67, 98
+  orig: 114, 129
+  offset: 42, 2
+  index: -1
+images/export/daoguang0005
+  rotate: true
+  xy: 102, 113
+  size: 49, 92
+  orig: 114, 129
+  offset: 53, 5
+  index: -1
+images/export/daoguang0006
+  rotate: true
+  xy: 196, 113
+  size: 43, 91
+  orig: 114, 129
+  offset: 58, 8
+  index: -1
+images/export/xiaoshang0002
+  rotate: true
+  xy: 457, 44
+  size: 53, 40
+  orig: 66, 41
+  offset: 7, 1
+  index: -1
+images/export/wuhei
+  rotate: false
+  xy: 119, 2
+  size: 99, 91
+  orig: 124, 101
+  offset: 12, 6
+  index: -1
+images/export/xiaoshang0003
+  rotate: false
+  xy: 289, 113
+  size: 53, 39
+  orig: 66, 41
+  offset: 9, 2
+  index: -1
+images/export/xiaoshang0006
+  rotate: false
+  xy: 344, 113
+  size: 50, 33
+  orig: 66, 41
+  offset: 13, 6
+  index: -1
+images/export/xiaoshang0004
+  rotate: false
+  xy: 340, 73
+  size: 52, 37
+  orig: 66, 41
+  offset: 10, 3
+  index: -1
+images/export/xiaoshang0001
+  rotate: false
+  xy: 457, 2
+  size: 49, 40
+  orig: 66, 41
+  offset: 6, 1
+  index: -1
+images/export/daoguang0007
+  rotate: true
+  xy: 220, 81
+  size: 29, 62
+  orig: 114, 129
+  offset: 74, 19
+  index: -1

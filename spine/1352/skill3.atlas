@@ -1,0 +1,160 @@
+
+skill3_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3_smoke_00008
+  rotate: false
+  xy: 1455, 230
+  size: 229, 148
+  orig: 480, 270
+  offset: 176, 48
+  index: -1
+skill3_smoke_00007
+  rotate: false
+  xy: 761, 230
+  size: 319, 182
+  orig: 480, 270
+  offset: 86, 46
+  index: -1
+skill3_smoke_00006
+  rotate: false
+  xy: 440, 230
+  size: 319, 190
+  orig: 480, 270
+  offset: 84, 38
+  index: -1
+skill3_smoke_00005
+  rotate: false
+  xy: 1582, 2
+  size: 314, 204
+  orig: 480, 270
+  offset: 86, 30
+  index: -1
+skill3_smoke_00004
+  rotate: false
+  xy: 1272, 2
+  size: 308, 208
+  orig: 480, 270
+  offset: 87, 24
+  index: -1
+skill3_smoke_00003
+  rotate: false
+  xy: 2, 2
+  size: 301, 226
+  orig: 480, 270
+  offset: 91, 22
+  index: -1
+skill3_smoke_00002
+  rotate: false
+  xy: 766, 2
+  size: 260, 214
+  orig: 480, 270
+  offset: 103, 25
+  index: -1
+skill3_smoke_00001
+  rotate: false
+  xy: 209, 230
+  size: 229, 203
+  orig: 480, 270
+  offset: 134, 21
+  index: -1
+skill3_smoke_00000
+  rotate: false
+  xy: 1686, 230
+  size: 142, 132
+  orig: 480, 270
+  offset: 176, 26
+  index: -1
+skill3_ring_00000
+  rotate: false
+  xy: 2, 435
+  size: 212, 102
+  orig: 256, 150
+  offset: 21, 26
+  index: -1
+skill3_bomb02_00005
+  rotate: false
+  xy: 1898, 2
+  size: 134, 137
+  orig: 280, 280
+  offset: 49, 59
+  index: -1
+skill3_bomb02_00004
+  rotate: true
+  xy: 1028, 2
+  size: 211, 242
+  orig: 280, 280
+  offset: 27, 20
+  index: -1
+skill3_bomb02_00001
+  rotate: true
+  xy: 2, 230
+  size: 203, 205
+  orig: 280, 280
+  offset: 11, 33
+  index: -1
+skill3_bomb02_00000
+  rotate: true
+  xy: 1082, 230
+  size: 178, 185
+  orig: 280, 280
+  offset: 20, 44
+  index: -1
+skill3_bomb02_00003
+  rotate: true
+  xy: 305, 2
+  size: 221, 241
+  orig: 280, 280
+  offset: 14, 17
+  index: -1
+skill3_bomb02_00002
+  rotate: false
+  xy: 548, 2
+  size: 216, 220
+  orig: 280, 280
+  offset: 16, 25
+  index: -1
+tuci_00000
+  rotate: false
+  xy: 1898, 141
+  size: 79, 74
+  orig: 100, 100
+  offset: 15, 7
+  index: -1
+skill3_glow02_00000
+  rotate: false
+  xy: 328, 435
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+skill1_daoguang_00003
+  rotate: true
+  xy: 216, 435
+  size: 72, 110
+  orig: 203, 180
+  offset: 106, 13
+  index: -1
+skill1_daoguang_00002
+  rotate: true
+  xy: 1830, 346
+  size: 83, 144
+  orig: 203, 180
+  offset: 105, 0
+  index: -1
+skill1_daoguang_00001
+  rotate: true
+  xy: 1830, 230
+  size: 114, 160
+  orig: 203, 180
+  offset: 84, 4
+  index: -1
+skill1_daoguang_00000
+  rotate: false
+  xy: 1269, 230
+  size: 184, 163
+  orig: 203, 180
+  offset: 14, 13
+  index: -1

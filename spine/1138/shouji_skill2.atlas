@@ -1,0 +1,89 @@
+
+shouji_skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/shouji0010
+  rotate: false
+  xy: 973, 2
+  size: 24, 20
+  orig: 311, 264
+  offset: 238, 204
+  index: -1
+skill2/baodian1
+  rotate: false
+  xy: 2, 386
+  size: 101, 101
+  orig: 138, 136
+  offset: 22, 22
+  index: -1
+skill2/shouji0008
+  rotate: true
+  xy: 502, 197
+  size: 183, 208
+  orig: 311, 264
+  offset: 89, 9
+  index: -1
+skill2/shouji0009
+  rotate: true
+  xy: 2, 2
+  size: 193, 218
+  orig: 311, 264
+  offset: 90, 3
+  index: -1
+skill2/shouji0003
+  rotate: false
+  xy: 2, 197
+  size: 251, 187
+  orig: 311, 264
+  offset: 22, 40
+  index: -1
+skill2/shouji0002
+  rotate: false
+  xy: 712, 197
+  size: 236, 176
+  orig: 311, 264
+  offset: 19, 43
+  index: -1
+skill2/shouji0005
+  rotate: false
+  xy: 721, 2
+  size: 250, 188
+  orig: 311, 264
+  offset: 32, 39
+  index: -1
+skill2/shouji0004
+  rotate: false
+  xy: 469, 2
+  size: 250, 188
+  orig: 311, 264
+  offset: 32, 39
+  index: -1
+skill2/shouji0007
+  rotate: false
+  xy: 222, 2
+  size: 245, 192
+  orig: 311, 264
+  offset: 34, 29
+  index: -1
+skill2/shouji0006
+  rotate: false
+  xy: 255, 197
+  size: 245, 187
+  orig: 311, 264
+  offset: 34, 34
+  index: -1
+
+shouji_skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/shouji0001
+  rotate: false
+  xy: 2, 2
+  size: 195, 168
+  orig: 311, 264
+  offset: 21, 44
+  index: -1

@@ -1,0 +1,48 @@
+
+eft_skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_lighting01_00006
+  rotate: true
+  xy: 343, 2
+  size: 36, 113
+  orig: 55, 115
+  offset: 11, 0
+  index: -1
+skill0_lighting01_00007
+  rotate: true
+  xy: 2, 46
+  size: 34, 111
+  orig: 55, 115
+  offset: 12, 1
+  index: -1
+skill0_lighting01_00005
+  rotate: true
+  xy: 229, 2
+  size: 37, 112
+  orig: 55, 115
+  offset: 11, 0
+  index: -1
+skill0_lighting01_00004
+  rotate: true
+  xy: 2, 2
+  size: 42, 111
+  orig: 55, 115
+  offset: 6, 0
+  index: -1
+skill0_lighting01_00002
+  rotate: true
+  xy: 115, 2
+  size: 38, 112
+  orig: 55, 115
+  offset: 10, 0
+  index: -1
+skill0_lighting01_00001
+  rotate: true
+  xy: 115, 46
+  size: 14, 55
+  orig: 55, 115
+  offset: 20, 57
+  index: -1

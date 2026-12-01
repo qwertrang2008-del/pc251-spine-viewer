@@ -1,0 +1,41 @@
+
+skill2_eft_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/bao_00022
+  rotate: false
+  xy: 115, 2
+  size: 107, 105
+  orig: 140, 140
+  offset: 20, 16
+  index: -1
+effect/skill2/bao_00023
+  rotate: false
+  xy: 2, 114
+  size: 80, 65
+  orig: 140, 140
+  offset: 31, 35
+  index: -1
+effect/skill2/bao_00020
+  rotate: false
+  xy: 2, 2
+  size: 111, 110
+  orig: 140, 140
+  offset: 16, 15
+  index: -1
+effect/skill2/bao_00019
+  rotate: false
+  xy: 224, 2
+  size: 106, 104
+  orig: 140, 140
+  offset: 19, 17
+  index: -1
+effect/skill2/bao_00017
+  rotate: false
+  xy: 332, 2
+  size: 116, 90
+  orig: 140, 140
+  offset: 8, 21
+  index: -1

@@ -1,0 +1,27 @@
+
+skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/huojianguangdian_00024
+  rotate: false
+  xy: 2, 2
+  size: 43, 17
+  orig: 44, 20
+  offset: 1, 0
+  index: -1
+skill2/kuosan_00017
+  rotate: false
+  xy: 98, 2
+  size: 46, 12
+  orig: 50, 20
+  offset: 0, 4
+  index: -1
+skill2/guangquan_00017
+  rotate: false
+  xy: 47, 2
+  size: 49, 13
+  orig: 50, 20
+  offset: 0, 3
+  index: -1

@@ -1,0 +1,27 @@
+
+skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_DG_00
+  rotate: false
+  xy: 2, 2
+  size: 107, 101
+  orig: 113, 113
+  offset: 3, 6
+  index: -1
+dgs
+  rotate: false
+  xy: 111, 2
+  size: 97, 90
+  orig: 106, 105
+  offset: 3, 9
+  index: -1
+skill0_glow_00000
+  rotate: false
+  xy: 210, 2
+  size: 62, 90
+  orig: 62, 90
+  offset: 0, 0
+  index: -1

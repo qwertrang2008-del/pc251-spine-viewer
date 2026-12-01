@@ -1,0 +1,41 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/daoguangs10001
+  rotate: false
+  xy: 2, 2
+  size: 102, 92
+  orig: 116, 96
+  offset: 14, 4
+  index: -1
+images/effects/daoguangs10003
+  rotate: false
+  xy: 210, 2
+  size: 102, 92
+  orig: 116, 96
+  offset: 14, 4
+  index: -1
+images/effects/daoguangs10002
+  rotate: false
+  xy: 106, 2
+  size: 102, 92
+  orig: 116, 96
+  offset: 14, 4
+  index: -1
+images/effects/daoguangs10005
+  rotate: false
+  xy: 2, 96
+  size: 103, 91
+  orig: 116, 96
+  offset: 13, 4
+  index: -1
+images/effects/daoguangs10004
+  rotate: false
+  xy: 314, 2
+  size: 102, 91
+  orig: 116, 96
+  offset: 14, 4
+  index: -1

@@ -1,0 +1,445 @@
+
+skill02_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/chongji_00006
+  rotate: true
+  xy: 408, 178
+  size: 130, 206
+  orig: 210, 210
+  offset: 17, 4
+  index: -1
+skill02/chongji_00007
+  rotate: true
+  xy: 616, 178
+  size: 123, 204
+  orig: 210, 210
+  offset: 31, 6
+  index: -1
+skill02/chongji_00004
+  rotate: true
+  xy: 2, 178
+  size: 135, 195
+  orig: 210, 210
+  offset: 25, 15
+  index: -1
+skill02/chongji_00005
+  rotate: true
+  xy: 199, 178
+  size: 132, 207
+  orig: 210, 210
+  offset: 21, 3
+  index: -1
+skill02/chongji_00002
+  rotate: true
+  xy: 954, 315
+  size: 75, 70
+  orig: 210, 210
+  offset: 78, 140
+  index: -1
+skill02/chongji_00003
+  rotate: true
+  xy: 182, 315
+  size: 101, 125
+  orig: 210, 210
+  offset: 50, 85
+  index: -1
+skill02/kuoshan_00033
+  rotate: false
+  xy: 324, 427
+  size: 167, 77
+  orig: 168, 78
+  offset: 1, 0
+  index: -1
+skill02/chongji_00008
+  rotate: true
+  xy: 822, 178
+  size: 113, 192
+  orig: 210, 210
+  offset: 28, 18
+  index: -1
+skill02/yanchen_00004
+  rotate: true
+  xy: 951, 124
+  size: 50, 20
+  orig: 126, 105
+  offset: 4, 21
+  index: -1
+skill02/yanchen_00005
+  rotate: false
+  xy: 569, 152
+  size: 50, 20
+  orig: 126, 105
+  offset: 4, 21
+  index: -1
+skill02/baozha_00011
+  rotate: true
+  xy: 974, 427
+  size: 53, 50
+  orig: 189, 210
+  offset: 84, 31
+  index: -1
+skill02/daoguang_00009
+  rotate: true
+  xy: 985, 93
+  size: 71, 32
+  orig: 140, 105
+  offset: 24, 32
+  index: -1
+skill02/kuosan_00004
+  rotate: false
+  xy: 779, 427
+  size: 76, 75
+  orig: 147, 147
+  offset: 35, 36
+  index: -1
+skill02/dilie_00004
+  rotate: false
+  xy: 493, 427
+  size: 175, 76
+  orig: 175, 140
+  offset: 0, 27
+  index: -1
+skill02/suixue_00015
+  rotate: true
+  xy: 2, 427
+  size: 83, 170
+  orig: 175, 210
+  offset: 47, 22
+  index: -1
+skill02/suixue_00014
+  rotate: true
+  xy: 654, 315
+  size: 96, 153
+  orig: 175, 210
+  offset: 47, 28
+  index: -1
+skill02/suixue_00011
+  rotate: true
+  xy: 174, 427
+  size: 80, 148
+  orig: 175, 210
+  offset: 47, 22
+  index: -1
+skill02/suixue_00010
+  rotate: true
+  xy: 309, 315
+  size: 101, 159
+  orig: 175, 210
+  offset: 47, 22
+  index: -1
+skill02/duanjian_00006
+  rotate: true
+  xy: 179, 2
+  size: 172, 239
+  orig: 175, 250
+  offset: 0, 11
+  index: -1
+skill02/chongji_00011
+  rotate: true
+  xy: 621, 152
+  size: 16, 56
+  orig: 210, 210
+  offset: 97, 138
+  index: -1
+skill02/yanchen_00011
+  rotate: false
+  xy: 855, 124
+  size: 94, 51
+  orig: 126, 105
+  offset: 14, 21
+  index: -1
+skill02/daoguang_00003
+  rotate: true
+  xy: 985, 2
+  size: 89, 38
+  orig: 140, 105
+  offset: 41, 32
+  index: -1
+skill02/daoguang_00002
+  rotate: false
+  xy: 715, 142
+  size: 89, 32
+  orig: 140, 105
+  offset: 45, 38
+  index: -1
+skill02/dabaoza_00030
+  rotate: false
+  xy: 420, 2
+  size: 147, 154
+  orig: 185, 154
+  offset: 27, 0
+  index: -1
+skill02/guang_00004
+  rotate: false
+  xy: 2, 2
+  size: 175, 174
+  orig: 175, 175
+  offset: 0, 0
+  index: -1
+skill02/chongji_00009
+  rotate: true
+  xy: 470, 315
+  size: 96, 182
+  orig: 210, 210
+  offset: 45, 17
+  index: -1
+skill02/baozha_00007
+  rotate: false
+  xy: 857, 427
+  size: 115, 68
+  orig: 189, 210
+  offset: 38, 20
+  index: -1
+skill02/suixue_00009
+  rotate: true
+  xy: 809, 315
+  size: 92, 143
+  orig: 175, 210
+  offset: 47, 28
+  index: -1
+skill02/baozha_00004
+  rotate: false
+  xy: 855, 2
+  size: 128, 120
+  orig: 189, 210
+  offset: 38, 27
+  index: -1
+skill02/baozha_00005
+  rotate: false
+  xy: 569, 2
+  size: 144, 148
+  orig: 189, 210
+  offset: 38, 26
+  index: -1
+skill02/baozha_00006
+  rotate: false
+  xy: 715, 2
+  size: 138, 138
+  orig: 189, 210
+  offset: 38, 30
+  index: -1
+skill02/suixue_00007
+  rotate: true
+  xy: 670, 427
+  size: 76, 107
+  orig: 175, 210
+  offset: 47, 44
+  index: -1
+skill02/shitou
+  rotate: true
+  xy: 973, 124
+  size: 13, 10
+  orig: 25, 17
+  offset: 6, 4
+  index: -1
+skill02/suduxian_00003_00004
+  rotate: true
+  xy: 2, 315
+  size: 110, 178
+  orig: 142, 189
+  offset: 19, 11
+  index: -1
+
+skill02_eft_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/suixue_00008
+  rotate: true
+  xy: 331, 2
+  size: 86, 125
+  orig: 175, 210
+  offset: 47, 36
+  index: -1
+skill02/baozha_00009
+  rotate: false
+  xy: 252, 95
+  size: 115, 67
+  orig: 189, 210
+  offset: 38, 20
+  index: -1
+skill02/suixue_00016
+  rotate: true
+  xy: 151, 2
+  size: 90, 178
+  orig: 175, 210
+  offset: 48, 22
+  index: -1
+skill02/suixue_00006
+  rotate: true
+  xy: 369, 95
+  size: 65, 117
+  orig: 175, 210
+  offset: 47, 53
+  index: -1
+skill02/suixue_00013
+  rotate: true
+  xy: 2, 2
+  size: 91, 147
+  orig: 175, 210
+  offset: 47, 34
+  index: -1
+skill02/suixue_00012
+  rotate: true
+  xy: 2, 95
+  size: 86, 137
+  orig: 175, 210
+  offset: 47, 39
+  index: -1
+skill02/suixue_00005
+  rotate: true
+  xy: 355, 183
+  size: 56, 108
+  orig: 175, 210
+  offset: 47, 49
+  index: -1
+skill02/baozha_00008
+  rotate: false
+  xy: 141, 95
+  size: 109, 68
+  orig: 189, 210
+  offset: 38, 22
+  index: -1
+skill02/baozha_00010
+  rotate: true
+  xy: 458, 2
+  size: 76, 54
+  orig: 189, 210
+  offset: 63, 31
+  index: -1
+skill02/dadilie_00004
+  rotate: false
+  xy: 182, 183
+  size: 171, 62
+  orig: 175, 140
+  offset: 0, 33
+  index: -1
+skill02/chongji_00010
+  rotate: true
+  xy: 2, 183
+  size: 64, 178
+  orig: 210, 210
+  offset: 58, 18
+  index: -1
+
+skill02_eft_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/daoguang_00008
+  rotate: false
+  xy: 2, 154
+  size: 88, 38
+  orig: 140, 105
+  offset: 24, 32
+  index: -1
+skill02/yanchen_00013
+  rotate: false
+  xy: 351, 2
+  size: 93, 54
+  orig: 126, 105
+  offset: 18, 21
+  index: -1
+skill02/yanchen_00012
+  rotate: false
+  xy: 2, 2
+  size: 93, 56
+  orig: 126, 105
+  offset: 18, 19
+  index: -1
+skill02/yanchen_00010
+  rotate: false
+  xy: 2, 60
+  size: 98, 49
+  orig: 126, 105
+  offset: 10, 21
+  index: -1
+skill02/yanchen_00007
+  rotate: false
+  xy: 2, 111
+  size: 87, 41
+  orig: 126, 105
+  offset: 5, 21
+  index: -1
+skill02/yanchen_00016
+  rotate: false
+  xy: 273, 2
+  size: 76, 55
+  orig: 126, 105
+  offset: 32, 21
+  index: -1
+skill02/yanchen_00015
+  rotate: false
+  xy: 185, 2
+  size: 86, 56
+  orig: 126, 105
+  offset: 23, 20
+  index: -1
+skill02/yanchen_00014
+  rotate: false
+  xy: 97, 2
+  size: 86, 56
+  orig: 126, 105
+  offset: 23, 20
+  index: -1
+skill02/yanchen_00006
+  rotate: false
+  xy: 388, 60
+  size: 87, 41
+  orig: 126, 105
+  offset: 5, 21
+  index: -1
+skill02/suixue_00004
+  rotate: true
+  xy: 301, 60
+  size: 46, 85
+  orig: 175, 210
+  offset: 47, 59
+  index: -1
+skill02/daoguang_00007
+  rotate: false
+  xy: 365, 111
+  size: 88, 38
+  orig: 140, 105
+  offset: 24, 32
+  index: -1
+skill02/daoguang_00006
+  rotate: false
+  xy: 276, 111
+  size: 87, 38
+  orig: 140, 105
+  offset: 24, 32
+  index: -1
+skill02/daoguang_00005
+  rotate: false
+  xy: 182, 111
+  size: 92, 38
+  orig: 140, 105
+  offset: 24, 32
+  index: -1
+skill02/daoguang_00004
+  rotate: false
+  xy: 91, 111
+  size: 89, 38
+  orig: 140, 105
+  offset: 27, 32
+  index: -1
+skill02/yanchen_00008
+  rotate: false
+  xy: 102, 60
+  size: 98, 48
+  orig: 126, 105
+  offset: 7, 21
+  index: -1
+skill02/yanchen_00009
+  rotate: false
+  xy: 202, 60
+  size: 97, 48
+  orig: 126, 105
+  offset: 8, 21
+  index: -1

@@ -1,0 +1,55 @@
+
+eft_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/export/sdaoguang0006
+  rotate: false
+  xy: 296, 67
+  size: 145, 54
+  orig: 149, 66
+  offset: 1, 4
+  index: -1
+images/export/sdaoguang0007
+  rotate: false
+  xy: 439, 2
+  size: 65, 18
+  orig: 149, 66
+  offset: 1, 5
+  index: -1
+images/export/sdaoguang0004
+  rotate: false
+  xy: 2, 67
+  size: 145, 54
+  orig: 149, 66
+  offset: 1, 4
+  index: -1
+images/export/sdaoguang0005
+  rotate: false
+  xy: 149, 67
+  size: 145, 54
+  orig: 149, 66
+  offset: 1, 4
+  index: -1
+images/export/sdaoguang0002
+  rotate: false
+  xy: 146, 2
+  size: 144, 58
+  orig: 149, 66
+  offset: 2, 2
+  index: -1
+images/export/sdaoguang0003
+  rotate: false
+  xy: 292, 2
+  size: 145, 54
+  orig: 149, 66
+  offset: 1, 4
+  index: -1
+images/export/sdaoguang0001
+  rotate: false
+  xy: 2, 2
+  size: 142, 63
+  orig: 149, 66
+  offset: 4, 2
+  index: -1

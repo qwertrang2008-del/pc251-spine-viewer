@@ -1,0 +1,599 @@
+
+eft_skill0_up_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/xiaoshang0006
+  rotate: false
+  xy: 996, 927
+  size: 96, 65
+  orig: 176, 105
+  offset: 55, 4
+  index: -1
+images/effects/xiaoshang0008
+  rotate: false
+  xy: 1094, 927
+  size: 87, 65
+  orig: 176, 105
+  offset: 55, 6
+  index: -1
+images/effects/yanwu0001
+  rotate: false
+  xy: 423, 927
+  size: 312, 66
+  orig: 368, 93
+  offset: 16, 6
+  index: -1
+images/effects/zhan0005
+  rotate: true
+  xy: 737, 927
+  size: 66, 257
+  orig: 142, 294
+  offset: 63, 14
+  index: -1
+images/effects/dabaoza_00042
+  rotate: false
+  xy: 631, 342
+  size: 248, 180
+  orig: 400, 360
+  offset: 75, 170
+  index: -1
+images/effects/dabaoza_00041
+  rotate: false
+  xy: 371, 342
+  size: 258, 191
+  orig: 400, 360
+  offset: 73, 155
+  index: -1
+images/effects/dabaoza_00040
+  rotate: false
+  xy: 1377, 2
+  size: 323, 297
+  orig: 400, 360
+  offset: 39, 56
+  index: -1
+images/effects/feidao
+  rotate: true
+  xy: 1702, 2
+  size: 199, 312
+  orig: 205, 319
+  offset: 4, 0
+  index: -1
+images/effects/zha0001
+  rotate: false
+  xy: 1610, 342
+  size: 387, 141
+  orig: 390, 174
+  offset: 3, 27
+  index: -1
+images/effects/zha0003
+  rotate: false
+  xy: 1163, 342
+  size: 294, 150
+  orig: 390, 174
+  offset: 50, 14
+  index: -1
+images/effects/zha0002
+  rotate: false
+  xy: 881, 342
+  size: 280, 158
+  orig: 390, 174
+  offset: 53, 9
+  index: -1
+images/effects/zha0005
+  rotate: false
+  xy: 491, 582
+  size: 338, 130
+  orig: 390, 174
+  offset: 28, 26
+  index: -1
+images/effects/zha0004
+  rotate: false
+  xy: 2, 582
+  size: 313, 140
+  orig: 390, 174
+  offset: 42, 19
+  index: -1
+images/effects/zha0006
+  rotate: false
+  xy: 1564, 582
+  size: 356, 120
+  orig: 390, 174
+  offset: 20, 32
+  index: -1
+images/effects/xingxing_00042
+  rotate: true
+  xy: 1595, 724
+  size: 83, 137
+  orig: 100, 160
+  offset: 8, 10
+  index: -1
+images/effects/xingxing_00039
+  rotate: true
+  xy: 2, 843
+  size: 82, 128
+  orig: 100, 160
+  offset: 7, 18
+  index: -1
+images/effects/xingxing_00038
+  rotate: true
+  xy: 585, 843
+  size: 80, 126
+  orig: 100, 160
+  offset: 8, 20
+  index: -1
+images/effects/yanwu0004
+  rotate: false
+  xy: 1183, 927
+  size: 352, 65
+  orig: 368, 93
+  offset: 0, 5
+  index: -1
+images/effects/yanwu0005
+  rotate: false
+  xy: 1537, 927
+  size: 356, 65
+  orig: 368, 93
+  offset: 0, 5
+  index: -1
+images/effects/xingxing_00037
+  rotate: true
+  xy: 713, 843
+  size: 79, 124
+  orig: 100, 160
+  offset: 8, 23
+  index: -1
+images/effects/xingxing_00036
+  rotate: true
+  xy: 1086, 843
+  size: 78, 121
+  orig: 100, 160
+  offset: 8, 26
+  index: -1
+images/effects/xiaoshang0002
+  rotate: false
+  xy: 1599, 843
+  size: 136, 76
+  orig: 176, 105
+  offset: 30, 19
+  index: -1
+images/effects/xiaoshang0001
+  rotate: false
+  xy: 1459, 843
+  size: 138, 76
+  orig: 176, 105
+  offset: 28, 18
+  index: -1
+images/effects/xingxing_00047
+  rotate: true
+  xy: 2, 927
+  size: 72, 111
+  orig: 100, 160
+  offset: 10, 32
+  index: -1
+images/effects/shangguang
+  rotate: false
+  xy: 2, 342
+  size: 367, 238
+  orig: 393, 245
+  offset: 13, 6
+  index: -1
+images/effects/xingxing_00050
+  rotate: true
+  xy: 332, 927
+  size: 66, 89
+  orig: 100, 160
+  offset: 16, 51
+  index: -1
+images/effects/xiaoshang0007
+  rotate: false
+  xy: 230, 927
+  size: 100, 66
+  orig: 176, 105
+  offset: 50, 6
+  index: -1
+images/effects/xingxing_00044
+  rotate: true
+  xy: 248, 843
+  size: 81, 109
+  orig: 100, 160
+  offset: 8, 37
+  index: -1
+images/effects/yan0001
+  rotate: false
+  xy: 1895, 927
+  size: 153, 60
+  orig: 250, 91
+  offset: 44, 15
+  index: -1
+images/effects/yan0008
+  rotate: false
+  xy: 1986, 843
+  size: 58, 59
+  orig: 250, 91
+  offset: 188, 32
+  index: -1
+images/effects/yanxiao0007
+  rotate: true
+  xy: 1377, 301
+  size: 38, 53
+  orig: 82, 78
+  offset: 20, 20
+  index: -1
+images/effects/yanxiao0005
+  rotate: true
+  xy: 777, 524
+  size: 52, 64
+  orig: 82, 78
+  offset: 10, 11
+  index: -1
+images/effects/yanxiao0004
+  rotate: true
+  xy: 703, 524
+  size: 54, 72
+  orig: 82, 78
+  offset: 10, 0
+  index: -1
+images/effects/yanxiao0003
+  rotate: true
+  xy: 631, 524
+  size: 55, 70
+  orig: 82, 78
+  offset: 10, 0
+  index: -1
+images/effects/yanxiao0001
+  rotate: false
+  xy: 1999, 342
+  size: 41, 40
+  orig: 82, 78
+  offset: 21, 14
+  index: -1
+images/effects/zhan0004
+  rotate: false
+  xy: 2016, 2
+  size: 18, 166
+  orig: 142, 294
+  offset: 85, 47
+  index: -1
+images/effects/xingxing_00040
+  rotate: true
+  xy: 1461, 724
+  size: 83, 132
+  orig: 100, 160
+  offset: 7, 15
+  index: -1
+images/effects/dabaoza_00038
+  rotate: false
+  xy: 2, 2
+  size: 338, 338
+  orig: 400, 360
+  offset: 33, 22
+  index: -1
+images/effects/dabaoza_00039
+  rotate: false
+  xy: 689, 2
+  size: 336, 329
+  orig: 400, 360
+  offset: 35, 31
+  index: -1
+images/effects/zhan0001
+  rotate: true
+  xy: 1368, 582
+  size: 121, 194
+  orig: 142, 294
+  offset: 10, 44
+  index: -1
+images/effects/zhan0002
+  rotate: true
+  xy: 1610, 485
+  size: 95, 236
+  orig: 142, 294
+  offset: 43, 46
+  index: -1
+images/effects/xingxing_00041
+  rotate: true
+  xy: 1209, 724
+  size: 84, 134
+  orig: 100, 160
+  offset: 7, 13
+  index: -1
+images/effects/xingxing_00045
+  rotate: true
+  xy: 359, 843
+  size: 81, 110
+  orig: 100, 160
+  offset: 9, 36
+  index: -1
+images/effects/shang
+  rotate: false
+  xy: 1209, 843
+  size: 248, 76
+  orig: 280, 80
+  offset: 16, 4
+  index: -1
+images/effects/dabaoza_00036
+  rotate: true
+  xy: 1027, 2
+  size: 325, 348
+  orig: 400, 360
+  offset: 37, 12
+  index: -1
+images/effects/dabaoza_00037
+  rotate: true
+  xy: 342, 2
+  size: 335, 345
+  orig: 400, 360
+  offset: 32, 15
+  index: -1
+images/effects/dabaoza_00034
+  rotate: true
+  xy: 881, 502
+  size: 78, 152
+  orig: 400, 360
+  offset: 154, 208
+  index: -1
+images/effects/dabaoza_00035
+  rotate: true
+  xy: 1734, 724
+  size: 82, 206
+  orig: 400, 360
+  offset: 154, 154
+  index: -1
+images/effects/yan0002
+  rotate: false
+  xy: 989, 724
+  size: 218, 85
+  orig: 250, 91
+  offset: 14, 2
+  index: -1
+images/effects/yan0003
+  rotate: false
+  xy: 348, 724
+  size: 236, 90
+  orig: 250, 91
+  offset: 4, 1
+  index: -1
+images/effects/xiaoshang0003
+  rotate: false
+  xy: 1035, 502
+  size: 122, 78
+  orig: 176, 105
+  offset: 38, 15
+  index: -1
+images/effects/yan0006
+  rotate: false
+  xy: 839, 843
+  size: 245, 79
+  orig: 250, 91
+  offset: 5, 12
+  index: -1
+images/effects/yan0007
+  rotate: false
+  xy: 1737, 843
+  size: 247, 73
+  orig: 250, 91
+  offset: 3, 18
+  index: -1
+images/effects/yan0004
+  rotate: false
+  xy: 586, 724
+  size: 239, 90
+  orig: 250, 91
+  offset: 4, 1
+  index: -1
+images/effects/yan0005
+  rotate: false
+  xy: 1163, 494
+  size: 245, 86
+  orig: 250, 91
+  offset: 5, 3
+  index: -1
+images/effects/xiaoshang0004
+  rotate: false
+  xy: 1345, 724
+  size: 114, 83
+  orig: 176, 105
+  offset: 43, 12
+  index: -1
+images/effects/guangman2
+  rotate: false
+  xy: 1922, 582
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1
+images/effects/guangman3
+  rotate: false
+  xy: 1459, 342
+  size: 149, 149
+  orig: 152, 152
+  offset: 0, 3
+  index: -1
+images/effects/xiaoshang0005
+  rotate: false
+  xy: 1459, 493
+  size: 100, 85
+  orig: 176, 105
+  offset: 56, 8
+  index: -1
+images/effects/xingxing_00048
+  rotate: true
+  xy: 115, 927
+  size: 72, 113
+  orig: 100, 160
+  offset: 10, 29
+  index: -1
+images/effects/xingxing_00049
+  rotate: true
+  xy: 1942, 724
+  size: 70, 88
+  orig: 100, 160
+  offset: 12, 53
+  index: -1
+images/effects/chongjibo0008
+  rotate: false
+  xy: 827, 724
+  size: 160, 89
+  orig: 210, 171
+  offset: 2, 65
+  index: -1
+images/effects/xingxing_00046
+  rotate: true
+  xy: 471, 843
+  size: 81, 112
+  orig: 100, 160
+  offset: 9, 34
+  index: -1
+images/effects/chongjibo0003
+  rotate: false
+  xy: 1702, 203
+  size: 173, 137
+  orig: 210, 171
+  offset: 26, 0
+  index: -1
+images/effects/chongjibo0002
+  rotate: false
+  xy: 1218, 582
+  size: 148, 124
+  orig: 210, 171
+  offset: 20, 6
+  index: -1
+images/effects/chongjibo0001
+  rotate: false
+  xy: 317, 582
+  size: 172, 131
+  orig: 210, 171
+  offset: 6, 0
+  index: -1
+images/effects/xingxing_00043
+  rotate: true
+  xy: 132, 843
+  size: 81, 114
+  orig: 100, 160
+  offset: 8, 32
+  index: -1
+images/effects/chongjibo0007
+  rotate: false
+  xy: 2, 724
+  size: 156, 117
+  orig: 210, 171
+  offset: 5, 54
+  index: -1
+images/effects/chongjibo0006
+  rotate: false
+  xy: 831, 582
+  size: 198, 128
+  orig: 210, 171
+  offset: 11, 43
+  index: -1
+images/effects/chongjibo0005
+  rotate: false
+  xy: 1031, 582
+  size: 185, 126
+  orig: 210, 171
+  offset: 24, 33
+  index: -1
+images/effects/chongjibo0004
+  rotate: false
+  xy: 160, 724
+  size: 186, 114
+  orig: 210, 171
+  offset: 23, 32
+  index: -1
+
+eft_skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/yanwu0008
+  rotate: false
+  xy: 249, 135
+  size: 257, 58
+  orig: 368, 93
+  offset: 104, 5
+  index: -1
+images/effects/yanwu0009
+  rotate: false
+  xy: 183, 201
+  size: 261, 49
+  orig: 368, 93
+  offset: 107, 5
+  index: -1
+images/effects/yanxiao0006
+  rotate: true
+  xy: 2, 201
+  size: 52, 62
+  orig: 82, 78
+  offset: 10, 15
+  index: -1
+images/effects/yanwu0006
+  rotate: false
+  xy: 2, 135
+  size: 245, 64
+  orig: 368, 93
+  offset: 110, 7
+  index: -1
+images/effects/yanxiao0002
+  rotate: true
+  xy: 120, 201
+  size: 50, 61
+  orig: 82, 78
+  offset: 12, 5
+  index: -1
+images/effects/yanwu0002
+  rotate: false
+  xy: 185, 2
+  size: 325, 64
+  orig: 368, 93
+  offset: 2, 6
+  index: -1
+images/effects/yanwu0003
+  rotate: false
+  xy: 2, 69
+  size: 345, 64
+  orig: 368, 93
+  offset: 2, 5
+  index: -1
+images/effects/chongjibo0009
+  rotate: false
+  xy: 349, 69
+  size: 119, 52
+  orig: 210, 171
+  offset: 0, 102
+  index: -1
+images/effects/yanwu0010
+  rotate: false
+  xy: 66, 201
+  size: 52, 50
+  orig: 368, 93
+  offset: 309, 5
+  index: -1
+images/effects/zhan0003
+  rotate: true
+  xy: 2, 2
+  size: 65, 181
+  orig: 142, 294
+  offset: 59, 47
+  index: -1
+
+eft_skill0_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/yanwu0007
+  rotate: false
+  xy: 2, 66
+  size: 247, 57
+  orig: 368, 93
+  offset: 110, 5
+  index: -1
+images/effects/jian
+  rotate: false
+  xy: 2, 2
+  size: 363, 62
+  orig: 410, 74
+  offset: 26, 8
+  index: -1

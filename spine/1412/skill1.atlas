@@ -1,0 +1,27 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/skill10005
+  rotate: false
+  xy: 253, 2
+  size: 78, 32
+  orig: 134, 141
+  offset: 26, 2
+  index: -1
+images/skill1/skill10002
+  rotate: true
+  xy: 2, 2
+  size: 105, 129
+  orig: 134, 141
+  offset: 24, 7
+  index: -1
+images/skill1/skill10003
+  rotate: true
+  xy: 133, 2
+  size: 104, 118
+  orig: 134, 141
+  offset: 25, 2
+  index: -1

@@ -1,0 +1,159 @@
+
+skill02_eft_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xueye0012
+  rotate: true
+  xy: 438, 83
+  size: 44, 66
+  orig: 120, 94
+  offset: 76, 25
+  index: -1
+xueye0003
+  rotate: false
+  xy: 304, 129
+  size: 94, 83
+  orig: 120, 94
+  offset: 11, 9
+  index: -1
+xueye0005
+  rotate: false
+  xy: 335, 2
+  size: 101, 92
+  orig: 120, 94
+  offset: 16, 2
+  index: -1
+xueye0004
+  rotate: false
+  xy: 203, 129
+  size: 99, 88
+  orig: 120, 94
+  offset: 13, 5
+  index: -1
+xueye0007
+  rotate: false
+  xy: 2, 129
+  size: 100, 90
+  orig: 120, 94
+  offset: 19, 4
+  index: -1
+xueye0006
+  rotate: false
+  xy: 233, 2
+  size: 100, 94
+  orig: 120, 94
+  offset: 17, 0
+  index: -1
+xueye0009
+  rotate: false
+  xy: 400, 129
+  size: 94, 82
+  orig: 120, 94
+  offset: 25, 9
+  index: -1
+xueye0008
+  rotate: false
+  xy: 104, 129
+  size: 97, 89
+  orig: 120, 94
+  offset: 22, 5
+  index: -1
+skill0_bomb_00003
+  rotate: false
+  xy: 130, 2
+  size: 101, 97
+  orig: 300, 182
+  offset: 58, 53
+  index: -1
+diaoxue_00007
+  rotate: false
+  xy: 438, 2
+  size: 68, 79
+  orig: 130, 130
+  offset: 43, 32
+  index: -1
+2775-1kb
+  rotate: true
+  xy: 2, 2
+  size: 125, 126
+  orig: 128, 128
+  offset: 3, 2
+  index: -1
+
+skill02_eft_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xueye0001
+  rotate: false
+  xy: 2, 85
+  size: 75, 53
+  orig: 120, 94
+  offset: 0, 29
+  index: -1
+xueye0013
+  rotate: true
+  xy: 79, 85
+  size: 42, 66
+  orig: 120, 94
+  offset: 78, 25
+  index: -1
+xueye0010
+  rotate: false
+  xy: 2, 2
+  size: 93, 81
+  orig: 120, 94
+  offset: 27, 10
+  index: -1
+xueye0002
+  rotate: false
+  xy: 97, 2
+  size: 95, 70
+  orig: 120, 94
+  offset: 2, 20
+  index: -1
+xueye0011
+  rotate: true
+  xy: 441, 2
+  size: 48, 67
+  orig: 120, 94
+  offset: 72, 24
+  index: -1
+diaoxue_00009
+  rotate: true
+  xy: 194, 2
+  size: 65, 82
+  orig: 130, 130
+  offset: 50, 23
+  index: -1
+diaoxue_00005
+  rotate: false
+  xy: 278, 2
+  size: 76, 60
+  orig: 130, 130
+  offset: 28, 52
+  index: -1
+diaoxue_00013
+  rotate: true
+  xy: 147, 85
+  size: 36, 57
+  orig: 130, 130
+  offset: 69, 16
+  index: -1
+diaoxue_00003
+  rotate: false
+  xy: 206, 85
+  size: 63, 35
+  orig: 130, 130
+  offset: 22, 77
+  index: -1
+diaoxue_00011
+  rotate: true
+  xy: 356, 2
+  size: 59, 83
+  orig: 130, 130
+  offset: 57, 17
+  index: -1

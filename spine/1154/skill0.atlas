@@ -1,0 +1,118 @@
+
+skill0_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0/skill0_0001
+  rotate: true
+  xy: 2, 2
+  size: 208, 253
+  orig: 230, 394
+  offset: 10, 2
+  index: -1
+images/skill0/bai
+  rotate: false
+  xy: 1931, 2
+  size: 79, 91
+  orig: 145, 150
+  offset: 61, 20
+  index: -1
+images/skill0/skill0_0002
+  rotate: true
+  xy: 727, 212
+  size: 193, 360
+  orig: 212, 362
+  offset: 9, 2
+  index: -1
+images/skill0/skill0_0003
+  rotate: true
+  xy: 1089, 212
+  size: 192, 360
+  orig: 212, 362
+  offset: 10, 2
+  index: -1
+images/skill0/skill0_0004
+  rotate: true
+  xy: 1344, 2
+  size: 196, 360
+  orig: 212, 362
+  offset: 7, 2
+  index: -1
+images/skill0/skill0_0005
+  rotate: true
+  xy: 257, 2
+  size: 198, 360
+  orig: 212, 362
+  offset: 6, 2
+  index: -1
+images/skill0/skill0_0006
+  rotate: true
+  xy: 619, 2
+  size: 198, 360
+  orig: 212, 362
+  offset: 6, 2
+  index: -1
+images/skill0/skill0_0007
+  rotate: true
+  xy: 981, 2
+  size: 198, 361
+  orig: 212, 362
+  offset: 6, 1
+  index: -1
+images/skill0/skill0_0008
+  rotate: true
+  xy: 2, 212
+  size: 196, 361
+  orig: 212, 362
+  offset: 7, 1
+  index: -1
+images/skill0/skill0_0009
+  rotate: true
+  xy: 365, 212
+  size: 195, 360
+  orig: 212, 362
+  offset: 7, 2
+  index: -1
+images/skill0/skill0_0015
+  rotate: true
+  xy: 1706, 193
+  size: 16, 196
+  orig: 212, 362
+  offset: 97, 24
+  index: -1
+images/skill0/skill0_0014
+  rotate: true
+  xy: 1813, 357
+  size: 20, 197
+  orig: 212, 362
+  offset: 96, 22
+  index: -1
+images/skill0/skill0_0013
+  rotate: true
+  xy: 1813, 212
+  size: 143, 213
+  orig: 212, 362
+  offset: 28, 22
+  index: -1
+images/skill0/skill0_0012
+  rotate: true
+  xy: 1706, 2
+  size: 189, 223
+  orig: 212, 362
+  offset: 13, 19
+  index: -1
+images/skill0/skill0_0011
+  rotate: true
+  xy: 2, 410
+  size: 191, 355
+  orig: 212, 362
+  offset: 11, 7
+  index: -1
+images/skill0/skill0_0010
+  rotate: true
+  xy: 1451, 212
+  size: 191, 360
+  orig: 212, 362
+  offset: 10, 2
+  index: -1

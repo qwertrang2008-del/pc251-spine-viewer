@@ -1,0 +1,48 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jian
+  rotate: false
+  xy: 327, 56
+  size: 71, 18
+  orig: 71, 18
+  offset: 0, 0
+  index: -1
+effect/sd0001
+  rotate: false
+  xy: 172, 80
+  size: 167, 51
+  orig: 168, 56
+  offset: 0, 0
+  index: -1
+effect/sd0003
+  rotate: false
+  xy: 341, 80
+  size: 163, 45
+  orig: 168, 56
+  offset: 4, 5
+  index: -1
+effect/sd0002
+  rotate: false
+  xy: 327, 2
+  size: 168, 52
+  orig: 168, 56
+  offset: 0, 0
+  index: -1
+effect/line
+  rotate: false
+  xy: 2, 2
+  size: 323, 76
+  orig: 341, 76
+  offset: 18, 0
+  index: -1
+effect/sd0004
+  rotate: false
+  xy: 2, 80
+  size: 168, 52
+  orig: 168, 56
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,111 @@
+
+skill3_buff_baokai_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/huoyanshangsheng0008
+  rotate: false
+  xy: 2, 343
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/huoyanshangsheng0010
+  rotate: false
+  xy: 306, 343
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/bao0002
+  rotate: false
+  xy: 580, 2
+  size: 175, 174
+  orig: 212, 207
+  offset: 13, 11
+  index: -1
+images/huoyanshangsheng0009
+  rotate: false
+  xy: 154, 343
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/bao0003
+  rotate: true
+  xy: 200, 2
+  size: 183, 188
+  orig: 212, 207
+  offset: 15, 12
+  index: -1
+images/bao0001
+  rotate: false
+  xy: 458, 343
+  size: 129, 128
+  orig: 212, 207
+  offset: 38, 43
+  index: -1
+images/bao0005
+  rotate: true
+  xy: 390, 2
+  size: 177, 188
+  orig: 212, 207
+  offset: 19, 11
+  index: -1
+images/bao0004
+  rotate: true
+  xy: 2, 2
+  size: 187, 196
+  orig: 212, 207
+  offset: 15, 6
+  index: -1
+images/huoyanshangsheng0001
+  rotate: false
+  xy: 757, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/huoyanshangsheng0002
+  rotate: false
+  xy: 2, 191
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/huoyanshangsheng0003
+  rotate: false
+  xy: 154, 191
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/huoyanshangsheng0004
+  rotate: false
+  xy: 306, 191
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/huoyanshangsheng0005
+  rotate: false
+  xy: 458, 191
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/huoyanshangsheng0006
+  rotate: false
+  xy: 610, 191
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+images/huoyanshangsheng0007
+  rotate: false
+  xy: 762, 191
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1

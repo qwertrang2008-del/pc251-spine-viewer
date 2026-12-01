@@ -1,0 +1,321 @@
+
+skill0_eft_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/shou_ju_00014
+  rotate: false
+  xy: 2, 2
+  size: 400, 388
+  orig: 405, 405
+  offset: 0, 4
+  index: -1
+effect/skill0/zuochi_00041
+  rotate: false
+  xy: 562, 392
+  size: 223, 219
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/juqi_00009
+  rotate: false
+  xy: 200, 623
+  size: 235, 116
+  orig: 270, 198
+  offset: 18, 62
+  index: -1
+effect/skill0/juqi_00002
+  rotate: false
+  xy: 1805, 234
+  size: 71, 88
+  orig: 270, 198
+  offset: 17, 96
+  index: -1
+effect/skill0/xuli_00009
+  rotate: false
+  xy: 1715, 623
+  size: 220, 90
+  orig: 270, 231
+  offset: 30, 104
+  index: -1
+effect/skill0/juqi_00000
+  rotate: false
+  xy: 886, 337
+  size: 46, 43
+  orig: 270, 198
+  offset: 24, 139
+  index: -1
+effect/skill0/juqi_00007
+  rotate: false
+  xy: 867, 623
+  size: 234, 113
+  orig: 270, 198
+  offset: 17, 70
+  index: -1
+effect/skill0/juqi_00004
+  rotate: false
+  xy: 667, 623
+  size: 198, 115
+  orig: 270, 198
+  offset: 17, 69
+  index: -1
+effect/skill0/guang_00030
+  rotate: false
+  xy: 787, 392
+  size: 203, 207
+  orig: 207, 207
+  offset: 4, 0
+  index: -1
+effect/skill0/juqi_00018
+  rotate: false
+  xy: 759, 337
+  size: 125, 52
+  orig: 270, 198
+  offset: 71, 33
+  index: -1
+effect/skill0/wuqi_00030
+  rotate: false
+  xy: 1267, 292
+  size: 85, 84
+  orig: 135, 135
+  offset: 23, 25
+  index: -1
+effect/skill0/white_00026
+  rotate: false
+  xy: 1805, 324
+  size: 45, 45
+  orig: 45, 45
+  offset: 0, 0
+  index: -1
+effect/skill0/xuan_00029
+  rotate: false
+  xy: 1338, 755
+  size: 475, 32
+  orig: 495, 90
+  offset: 13, 29
+  index: -1
+effect/skill3/fz_00013
+  rotate: true
+  xy: 1864, 392
+  size: 125, 159
+  orig: 135, 162
+  offset: 5, 3
+  index: -1
+effect/skill0/zuochi_00039
+  rotate: true
+  xy: 992, 392
+  size: 192, 209
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/xuli_00014
+  rotate: false
+  xy: 1084, 292
+  size: 181, 97
+  orig: 270, 231
+  offset: 55, 67
+  index: -1
+effect/skill0/zuochi_00035
+  rotate: true
+  xy: 1603, 234
+  size: 150, 200
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/xuli_00016
+  rotate: false
+  xy: 1864, 519
+  size: 114, 89
+  orig: 270, 231
+  offset: 54, 67
+  index: -1
+effect/skill0/xuli_00010
+  rotate: false
+  xy: 1103, 623
+  size: 201, 106
+  orig: 270, 231
+  offset: 49, 83
+  index: -1
+effect/skill0/xuli_00011
+  rotate: false
+  xy: 1368, 276
+  size: 193, 112
+  orig: 270, 231
+  offset: 56, 67
+  index: -1
+effect/skill0/xuli_00012
+  rotate: false
+  xy: 1521, 623
+  size: 192, 103
+  orig: 270, 231
+  offset: 56, 67
+  index: -1
+effect/skill0/zuochi_00026
+  rotate: false
+  xy: 1084, 2
+  size: 282, 288
+  orig: 324, 315
+  offset: 1, 12
+  index: -1
+effect/skill0/zuochi_00043
+  rotate: false
+  xy: 308, 392
+  size: 252, 226
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/juqi_00015
+  rotate: false
+  xy: 1463, 534
+  size: 180, 60
+  orig: 270, 198
+  offset: 71, 31
+  index: -1
+effect/skill0/juqi_00014
+  rotate: false
+  xy: 1655, 530
+  size: 181, 64
+  orig: 270, 198
+  offset: 72, 31
+  index: -1
+effect/skill0/juqi_00016
+  rotate: false
+  xy: 485, 755
+  size: 177, 58
+  orig: 270, 198
+  offset: 71, 32
+  index: -1
+effect/skill0/juqi_00011
+  rotate: false
+  xy: 437, 623
+  size: 228, 116
+  orig: 270, 198
+  offset: 26, 33
+  index: -1
+effect/skill0/juqi_00012
+  rotate: false
+  xy: 1306, 623
+  size: 213, 105
+  orig: 270, 198
+  offset: 41, 31
+  index: -1
+effect/skill0/xuli_00007
+  rotate: false
+  xy: 2, 755
+  size: 227, 74
+  orig: 270, 231
+  offset: 23, 126
+  index: -1
+effect/skill3/shu_g_00014
+  rotate: true
+  xy: 231, 755
+  size: 73, 252
+  orig: 90, 252
+  offset: 9, 0
+  index: -1
+effect/skill0/xuli_00005
+  rotate: false
+  xy: 664, 755
+  size: 228, 57
+  orig: 270, 231
+  offset: 22, 142
+  index: -1
+effect/skill0/xuli_00003
+  rotate: false
+  xy: 1109, 755
+  size: 227, 55
+  orig: 270, 231
+  offset: 21, 143
+  index: -1
+effect/skill0/kuo_00025
+  rotate: false
+  xy: 759, 2
+  size: 323, 333
+  orig: 342, 360
+  offset: 19, 18
+  index: -1
+effect/skill0/zuochi_00045
+  rotate: false
+  xy: 1603, 2
+  size: 276, 230
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/chibang_00024
+  rotate: false
+  xy: 1655, 392
+  size: 207, 136
+  orig: 207, 207
+  offset: 0, 40
+  index: -1
+effect/skill0/zuochi_00027
+  rotate: false
+  xy: 1368, 2
+  size: 233, 272
+  orig: 324, 315
+  offset: 1, 12
+  index: -1
+effect/skill0/chibang_00023
+  rotate: false
+  xy: 1463, 392
+  size: 190, 140
+  orig: 207, 207
+  offset: 9, 28
+  index: -1
+effect/skill0/zuochi_00025
+  rotate: false
+  xy: 1881, 211
+  size: 148, 173
+  orig: 324, 315
+  offset: 1, 33
+  index: -1
+effect/skill3/lasi_00013
+  rotate: false
+  xy: 1203, 392
+  size: 258, 176
+  orig: 315, 180
+  offset: 26, 4
+  index: -1
+effect/skill0/buff_00026
+  rotate: false
+  xy: 404, 2
+  size: 353, 355
+  orig: 495, 450
+  offset: 72, 60
+  index: -1
+effect/skill0/zuochi_00029
+  rotate: true
+  xy: 2, 623
+  size: 130, 196
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/zuochi_00028
+  rotate: false
+  xy: 1881, 2
+  size: 154, 207
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/zuochi_00049
+  rotate: false
+  xy: 2, 392
+  size: 304, 229
+  orig: 324, 315
+  offset: 1, 13
+  index: -1
+effect/skill0/xuli_00002
+  rotate: false
+  xy: 894, 755
+  size: 213, 55
+  orig: 270, 231
+  offset: 21, 142
+  index: -1
+effect/skill0/xuli_00000
+  rotate: false
+  xy: 934, 337
+  size: 92, 42
+  orig: 270, 231
+  offset: 21, 152
+  index: -1

@@ -1,0 +1,20 @@
+
+skill02_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/liuren_00029
+  rotate: true
+  xy: 133, 2
+  size: 127, 131
+  orig: 135, 135
+  offset: 5, 1
+  index: -1
+skill02/fazhen_00021
+  rotate: false
+  xy: 2, 2
+  size: 129, 129
+  orig: 135, 135
+  offset: 3, 3
+  index: -1

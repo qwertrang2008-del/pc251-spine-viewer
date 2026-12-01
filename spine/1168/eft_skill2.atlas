@@ -1,0 +1,125 @@
+
+eft_skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+w 2_00001
+  rotate: false
+  xy: 263, 2
+  size: 99, 87
+  orig: 119, 94
+  offset: 8, 1
+  index: -1
+w 2_00000
+  rotate: false
+  xy: 159, 2
+  size: 102, 88
+  orig: 119, 94
+  offset: 0, 0
+  index: -1
+w 2_00003
+  rotate: false
+  xy: 69, 135
+  size: 84, 63
+  orig: 119, 94
+  offset: 27, 16
+  index: -1
+w 2_00002
+  rotate: false
+  xy: 364, 2
+  size: 92, 75
+  orig: 119, 94
+  offset: 18, 11
+  index: -1
+baodian
+  rotate: false
+  xy: 2, 2
+  size: 155, 131
+  orig: 159, 159
+  offset: 0, 20
+  index: -1
+yuan1
+  rotate: true
+  xy: 458, 2
+  size: 63, 53
+  orig: 65, 66
+  offset: 0, 12
+  index: -1
+j
+  rotate: false
+  xy: 438, 87
+  size: 5, 32
+  orig: 6, 33
+  offset: 0, 1
+  index: -1
+dian
+  rotate: false
+  xy: 446, 79
+  size: 4, 5
+  orig: 6, 6
+  offset: 1, 1
+  index: -1
+quan
+  rotate: false
+  xy: 2, 135
+  size: 65, 65
+  orig: 68, 68
+  offset: 1, 2
+  index: -1
+liug
+  rotate: true
+  xy: 446, 86
+  size: 16, 2
+  orig: 19, 4
+  offset: 1, 2
+  index: -1
+jg
+  rotate: true
+  xy: 263, 91
+  size: 30, 59
+  orig: 41, 78
+  offset: 5, 8
+  index: -1
+shouji0001
+  rotate: true
+  xy: 324, 91
+  size: 27, 36
+  orig: 40, 52
+  offset: 2, 5
+  index: -1
+shouji0002
+  rotate: false
+  xy: 159, 92
+  size: 29, 39
+  orig: 40, 52
+  offset: 2, 6
+  index: -1
+shouji0003
+  rotate: false
+  xy: 458, 67
+  size: 32, 43
+  orig: 40, 52
+  offset: 2, 6
+  index: -1
+xueh
+  rotate: false
+  xy: 438, 79
+  size: 6, 6
+  orig: 8, 8
+  offset: 0, 2
+  index: -1
+yuan
+  rotate: true
+  xy: 190, 92
+  size: 18, 51
+  orig: 19, 52
+  offset: 1, 0
+  index: -1
+w 2_00004
+  rotate: false
+  xy: 364, 79
+  size: 72, 50
+  orig: 119, 94
+  offset: 38, 22
+  index: -1

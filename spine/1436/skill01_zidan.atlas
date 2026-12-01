@@ -1,0 +1,41 @@
+
+skill01_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill01/shandian/dian_00002
+  rotate: true
+  xy: 160, 2
+  size: 76, 77
+  orig: 83, 83
+  offset: 4, 3
+  index: -1
+skill01/shandian/dian_00003
+  rotate: true
+  xy: 239, 2
+  size: 76, 77
+  orig: 83, 83
+  offset: 4, 3
+  index: -1
+skill01/shandian/dian_00000
+  rotate: true
+  xy: 2, 2
+  size: 76, 77
+  orig: 83, 83
+  offset: 4, 3
+  index: -1
+skill01/shandian/dian_00001
+  rotate: true
+  xy: 81, 2
+  size: 76, 77
+  orig: 83, 83
+  offset: 4, 3
+  index: -1
+skill0/lizia
+  rotate: false
+  xy: 318, 2
+  size: 58, 58
+  orig: 70, 70
+  offset: 6, 6
+  index: -1

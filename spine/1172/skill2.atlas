@@ -1,0 +1,152 @@
+
+skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+juqi0001
+  rotate: false
+  xy: 314, 212
+  size: 238, 34
+  orig: 307, 231
+  offset: 58, 186
+  index: -1
+juqi0003
+  rotate: false
+  xy: 549, 266
+  size: 279, 201
+  orig: 307, 231
+  offset: 16, 14
+  index: -1
+juqi0002
+  rotate: false
+  xy: 2, 266
+  size: 265, 206
+  orig: 307, 231
+  offset: 31, 14
+  index: -1
+baodian
+  rotate: false
+  xy: 2, 2
+  size: 310, 262
+  orig: 318, 318
+  offset: 0, 40
+  index: -1
+juqi0007
+  rotate: false
+  xy: 269, 266
+  size: 278, 203
+  orig: 307, 231
+  offset: 3, 6
+  index: -1
+juqi0006
+  rotate: false
+  xy: 607, 2
+  size: 290, 207
+  orig: 307, 231
+  offset: 5, 8
+  index: -1
+juqi0017
+  rotate: false
+  xy: 726, 211
+  size: 128, 39
+  orig: 307, 231
+  offset: 130, 45
+  index: -1
+juqi0014
+  rotate: true
+  xy: 899, 2
+  size: 165, 116
+  orig: 307, 231
+  offset: 99, 17
+  index: -1
+jg
+  rotate: true
+  xy: 830, 403
+  size: 67, 121
+  orig: 82, 155
+  offset: 4, 16
+  index: -1
+huan0003
+  rotate: true
+  xy: 607, 211
+  size: 49, 117
+  orig: 72, 130
+  offset: 3, 10
+  index: -1
+shuag
+  rotate: false
+  xy: 830, 266
+  size: 168, 135
+  orig: 205, 138
+  offset: 2, 3
+  index: -1
+juqi0004
+  rotate: false
+  xy: 314, 2
+  size: 291, 208
+  orig: 307, 231
+  offset: 5, 9
+  index: -1
+
+skill2_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+juqi0016
+  rotate: false
+  xy: 223, 200
+  size: 137, 60
+  orig: 307, 231
+  offset: 124, 38
+  index: -1
+juqi0009
+  rotate: false
+  xy: 2, 2
+  size: 251, 196
+  orig: 307, 231
+  offset: 8, 7
+  index: -1
+juqi0008
+  rotate: false
+  xy: 255, 2
+  size: 268, 195
+  orig: 307, 231
+  offset: 6, 6
+  index: -1
+juqi0012
+  rotate: false
+  xy: 780, 2
+  size: 235, 146
+  orig: 307, 231
+  offset: 29, 11
+  index: -1
+juqi0013
+  rotate: false
+  xy: 2, 200
+  size: 219, 126
+  orig: 307, 231
+  offset: 46, 13
+  index: -1
+juqi0011
+  rotate: false
+  xy: 525, 2
+  size: 253, 164
+  orig: 307, 231
+  offset: 11, 12
+  index: -1
+huan0001
+  rotate: true
+  xy: 362, 200
+  size: 58, 117
+  orig: 72, 130
+  offset: 3, 10
+  index: -1
+huan0002
+  rotate: true
+  xy: 481, 200
+  size: 55, 117
+  orig: 72, 130
+  offset: 3, 10
+  index: -1

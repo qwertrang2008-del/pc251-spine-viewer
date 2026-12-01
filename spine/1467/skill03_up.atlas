@@ -1,0 +1,144 @@
+
+skill03_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/bao_00046
+  rotate: true
+  xy: 432, 2
+  size: 425, 445
+  orig: 450, 450
+  offset: 11, 0
+  index: -1
+skill03/feng01_00024
+  rotate: false
+  xy: 879, 132
+  size: 103, 142
+  orig: 108, 144
+  offset: 5, 2
+  index: -1
+skill03/tu_00026
+  rotate: true
+  xy: 998, 115
+  size: 61, 11
+  orig: 225, 54
+  offset: 127, 7
+  index: -1
+skill03/tu_00021
+  rotate: false
+  xy: 221, 432
+  size: 195, 43
+  orig: 225, 54
+  offset: 11, 6
+  index: -1
+skill03/tu_00023
+  rotate: false
+  xy: 418, 432
+  size: 186, 34
+  orig: 225, 54
+  offset: 22, 6
+  index: -1
+skill03/quan_00000
+  rotate: false
+  xy: 2, 2
+  size: 428, 428
+  orig: 450, 450
+  offset: 13, 9
+  index: -1
+skill03/tu_00025
+  rotate: true
+  xy: 998, 2
+  size: 111, 18
+  orig: 225, 54
+  offset: 91, 6
+  index: -1
+skill03/tu_00024
+  rotate: false
+  xy: 606, 432
+  size: 174, 34
+  orig: 225, 54
+  offset: 30, 6
+  index: -1
+skill03/tu_00022
+  rotate: false
+  xy: 782, 432
+  size: 193, 32
+  orig: 225, 54
+  offset: 15, 6
+  index: -1
+skill03/lasiguangxian_00021
+  rotate: false
+  xy: 2, 432
+  size: 157, 65
+  orig: 162, 68
+  offset: 4, 2
+  index: -1
+skill03/chongji_00021
+  rotate: false
+  xy: 879, 2
+  size: 117, 128
+  orig: 135, 135
+  offset: 7, 4
+  index: -1
+skill02/37960000
+  rotate: false
+  xy: 161, 432
+  size: 58, 57
+  orig: 58, 58
+  offset: 0, 1
+  index: -1
+
+skill03_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/feng01_00029
+  rotate: true
+  xy: 147, 106
+  size: 88, 141
+  orig: 108, 144
+  offset: 20, 3
+  index: -1
+skill03/feng01_00027
+  rotate: true
+  xy: 147, 2
+  size: 94, 142
+  orig: 108, 144
+  offset: 14, 2
+  index: -1
+skill03/feng01_00026
+  rotate: true
+  xy: 2, 2
+  size: 102, 143
+  orig: 108, 144
+  offset: 6, 1
+  index: -1
+skill03/feng01_00023
+  rotate: true
+  xy: 2, 106
+  size: 89, 143
+  orig: 108, 144
+  offset: 5, 1
+  index: -1
+skill03/feng01_00021
+  rotate: true
+  xy: 291, 2
+  size: 91, 123
+  orig: 108, 144
+  offset: 4, 9
+  index: -1
+
+skill03_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/laohu_00021
+  rotate: false
+  xy: 2, 2
+  size: 264, 88
+  orig: 270, 135
+  offset: 0, 18
+  index: -1

@@ -1,0 +1,130 @@
+
+eft_skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_smoke1_00003
+  rotate: false
+  xy: 274, 163
+  size: 231, 63
+  orig: 400, 100
+  offset: 86, 23
+  index: -1
+skill0_xian_00008
+  rotate: false
+  xy: 2, 87
+  size: 157, 74
+  orig: 170, 93
+  offset: 13, 10
+  index: -1
+skill0_xian_00020
+  rotate: false
+  xy: 161, 87
+  size: 141, 69
+  orig: 170, 93
+  offset: 21, 13
+  index: -1
+skill0_xian_00012
+  rotate: false
+  xy: 318, 2
+  size: 159, 81
+  orig: 170, 93
+  offset: 11, 11
+  index: -1
+skill0_xian_00006
+  rotate: false
+  xy: 2, 2
+  size: 153, 83
+  orig: 170, 93
+  offset: 16, 10
+  index: -1
+skill0_smoke1_00002
+  rotate: false
+  xy: 2, 163
+  size: 270, 65
+  orig: 400, 100
+  offset: 47, 23
+  index: -1
+skill0_xian_00016
+  rotate: false
+  xy: 157, 2
+  size: 159, 82
+  orig: 170, 93
+  offset: 11, 11
+  index: -1
+skill0_smoke1_00000
+  rotate: false
+  xy: 304, 87
+  size: 180, 55
+  orig: 400, 100
+  offset: 68, 24
+  index: -1
+
+eft_skill0_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_xian_00022
+  rotate: false
+  xy: 282, 67
+  size: 107, 31
+  orig: 170, 93
+  offset: 20, 37
+  index: -1
+skill0_smoke1_00008
+  rotate: false
+  xy: 257, 2
+  size: 219, 51
+  orig: 400, 100
+  offset: 152, 23
+  index: -1
+skill0_smoke1_00006
+  rotate: false
+  xy: 2, 189
+  size: 307, 57
+  orig: 400, 100
+  offset: 55, 23
+  index: -1
+skill0_smoke1_00007
+  rotate: false
+  xy: 2, 129
+  size: 320, 58
+  orig: 400, 100
+  offset: 50, 23
+  index: -1
+skill0_smoke1_00004
+  rotate: false
+  xy: 2, 2
+  size: 253, 63
+  orig: 400, 100
+  offset: 85, 22
+  index: -1
+skill0_smoke1_00005
+  rotate: false
+  xy: 2, 67
+  size: 278, 60
+  orig: 400, 100
+  offset: 67, 23
+  index: -1
+
+eft_skill0_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_smoke1_00009
+  rotate: false
+  xy: 235, 2
+  size: 234, 43
+  orig: 400, 100
+  offset: 148, 23
+  index: -1
+skill0_smoke1_00001
+  rotate: false
+  xy: 2, 2
+  size: 231, 44
+  orig: 400, 100
+  offset: 55, 25
+  index: -1

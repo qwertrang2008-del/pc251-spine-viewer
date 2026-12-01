@@ -1,0 +1,130 @@
+
+skill0_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02_up/guang02_00039
+  rotate: false
+  xy: 932, 201
+  size: 58, 114
+  orig: 60, 125
+  offset: 0, 7
+  index: -1
+skill0/shayu_00042
+  rotate: false
+  xy: 2, 2
+  size: 211, 197
+  orig: 250, 200
+  offset: 20, 1
+  index: -1
+guang
+  rotate: true
+  xy: 932, 317
+  size: 64, 35
+  orig: 64, 36
+  offset: 0, 1
+  index: -1
+skill0/shayu_00043
+  rotate: false
+  xy: 215, 2
+  size: 219, 196
+  orig: 250, 200
+  offset: 17, 2
+  index: -1
+skill0/shayu_00041
+  rotate: false
+  xy: 2, 201
+  size: 216, 195
+  orig: 250, 200
+  offset: 20, 1
+  index: -1
+skill0/shayu_00040
+  rotate: false
+  xy: 652, 2
+  size: 240, 195
+  orig: 250, 200
+  offset: 6, 1
+  index: -1
+skill02_up/guang01_00039
+  rotate: false
+  xy: 992, 201
+  size: 32, 24
+  orig: 35, 25
+  offset: 1, 0
+  index: -1
+skill0/shayu_00045
+  rotate: false
+  xy: 710, 201
+  size: 220, 191
+  orig: 250, 200
+  offset: 17, 7
+  index: -1
+skill0/shayu_00044
+  rotate: false
+  xy: 436, 2
+  size: 214, 196
+  orig: 250, 200
+  offset: 24, 3
+  index: -1
+skill0/shayu_00035
+  rotate: true
+  xy: 894, 2
+  size: 181, 123
+  orig: 250, 200
+  offset: 31, 0
+  index: -1
+skill0/shayu_00038
+  rotate: false
+  xy: 220, 201
+  size: 242, 193
+  orig: 250, 200
+  offset: 4, 2
+  index: -1
+skill0/shayu_00039
+  rotate: false
+  xy: 464, 201
+  size: 244, 193
+  orig: 250, 200
+  offset: 1, 2
+  index: -1
+
+skill0_eft_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/shayu_00047
+  rotate: false
+  xy: 235, 2
+  size: 231, 174
+  orig: 250, 200
+  offset: 6, 12
+  index: -1
+skill0/shayu_00046
+  rotate: false
+  xy: 2, 2
+  size: 231, 187
+  orig: 250, 200
+  offset: 6, 8
+  index: -1
+
+skill0_eft_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/shayu_00036
+  rotate: false
+  xy: 2, 2
+  size: 207, 167
+  orig: 250, 200
+  offset: 18, 0
+  index: -1
+skill0/shayu_00037
+  rotate: false
+  xy: 211, 2
+  size: 224, 164
+  orig: 250, 200
+  offset: 10, 2
+  index: -1

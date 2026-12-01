@@ -1,0 +1,27 @@
+
+eft_skill1_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/suduxian0023
+  rotate: true
+  xy: 182, 74
+  size: 45, 181
+  orig: 45, 181
+  offset: 0, 0
+  index: -1
+skill0/jian_00019
+  rotate: false
+  xy: 182, 2
+  size: 183, 70
+  orig: 183, 70
+  offset: 0, 0
+  index: -1
+skill0/pen003
+  rotate: true
+  xy: 2, 2
+  size: 161, 178
+  orig: 161, 178
+  offset: 0, 0
+  index: -1

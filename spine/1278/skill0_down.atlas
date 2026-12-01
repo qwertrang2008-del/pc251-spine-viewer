@@ -1,0 +1,47 @@
+
+skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/dafazhen_00027
+  rotate: true
+  xy: 2, 2
+  size: 484, 488
+  orig: 485, 488
+  offset: 1, 0
+  index: -1
+skill0/f01_00021
+  rotate: false
+  xy: 492, 2
+  size: 290, 293
+  orig: 290, 294
+  offset: 0, 1
+  index: -1
+skill0/k_00021
+  rotate: false
+  xy: 784, 2
+  size: 237, 237
+  orig: 237, 237
+  offset: 0, 0
+  index: -1
+skill0/xx_00019
+  rotate: false
+  xy: 784, 241
+  size: 172, 167
+  orig: 172, 167
+  offset: 0, 0
+  index: -1
+
+skill0_down_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/juqi_00021
+  rotate: true
+  xy: 2, 2
+  size: 278, 280
+  orig: 278, 280
+  offset: 0, 0
+  index: -1

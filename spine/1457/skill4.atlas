@@ -1,0 +1,194 @@
+
+skill4_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_ball2_00008
+  rotate: false
+  xy: 2, 456
+  size: 63, 54
+  orig: 85, 85
+  offset: 11, 10
+  index: -1
+skill1_ball2_00010
+  rotate: false
+  xy: 67, 456
+  size: 49, 54
+  orig: 85, 85
+  offset: 19, 10
+  index: -1
+skill0_glow5_00000
+  rotate: false
+  xy: 989, 2
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+skill4_juqi4_00000
+  rotate: false
+  xy: 815, 2
+  size: 172, 141
+  orig: 175, 175
+  offset: 1, 33
+  index: -1
+skill4_juqi4_00001
+  rotate: false
+  xy: 663, 2
+  size: 150, 168
+  orig: 175, 175
+  offset: 16, 1
+  index: -1
+skill4_juqi4_00002
+  rotate: false
+  xy: 504, 2
+  size: 157, 172
+  orig: 175, 175
+  offset: 13, 1
+  index: -1
+skill4_juqi4_00003
+  rotate: false
+  xy: 815, 145
+  size: 149, 127
+  orig: 175, 175
+  offset: 10, 24
+  index: -1
+skill1_ball2_00012
+  rotate: false
+  xy: 663, 362
+  size: 78, 79
+  orig: 85, 85
+  offset: 0, 6
+  index: -1
+skill1_ball2_00018
+  rotate: false
+  xy: 613, 176
+  size: 46, 58
+  orig: 85, 85
+  offset: 21, 16
+  index: -1
+skill0_glow_00000
+  rotate: true
+  xy: 504, 293
+  size: 150, 96
+  orig: 150, 96
+  offset: 0, 0
+  index: -1
+effect/skill0_lighting2_00009
+  rotate: false
+  xy: 504, 176
+  size: 107, 115
+  orig: 165, 165
+  offset: 30, 27
+  index: -1
+effect/xuanwo_00007
+  rotate: false
+  xy: 2, 2
+  size: 500, 452
+  orig: 500, 480
+  offset: 0, 13
+  index: -1
+skill4_bomb_00020
+  rotate: false
+  xy: 989, 39
+  size: 32, 20
+  orig: 100, 67
+  offset: 46, 27
+  index: -1
+skill1_2_00001
+  rotate: true
+  xy: 663, 172
+  size: 188, 111
+  orig: 230, 130
+  offset: 23, 15
+  index: -1
+skill4_bomb_00005
+  rotate: false
+  xy: 613, 236
+  size: 45, 38
+  orig: 100, 67
+  offset: 0, 17
+  index: -1
+
+skill4_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill4_bomb_00017
+  rotate: false
+  xy: 191, 98
+  size: 81, 67
+  orig: 100, 67
+  offset: 19, 0
+  index: -1
+skill4_bomb_00008
+  rotate: false
+  xy: 346, 98
+  size: 71, 60
+  orig: 100, 67
+  offset: 0, 4
+  index: -1
+skill4_bomb_00014
+  rotate: false
+  xy: 99, 98
+  size: 90, 67
+  orig: 100, 67
+  offset: 10, 0
+  index: -1
+skill4_bomb_00011
+  rotate: false
+  xy: 2, 98
+  size: 95, 67
+  orig: 100, 67
+  offset: 1, 0
+  index: -1
+skill1_ball2_00013
+  rotate: false
+  xy: 279, 2
+  size: 75, 76
+  orig: 85, 85
+  offset: 0, 6
+  index: -1
+skill1_ball2_00011
+  rotate: false
+  xy: 356, 2
+  size: 78, 73
+  orig: 85, 85
+  offset: 0, 11
+  index: -1
+skill1_ball2_00016
+  rotate: true
+  xy: 274, 98
+  size: 66, 70
+  orig: 85, 85
+  offset: 12, 10
+  index: -1
+skill1_ball2_00014
+  rotate: false
+  xy: 419, 98
+  size: 55, 59
+  orig: 85, 85
+  offset: 16, 12
+  index: -1
+skill1_ball2_00015
+  rotate: false
+  xy: 436, 2
+  size: 68, 71
+  orig: 85, 85
+  offset: 10, 8
+  index: -1
+skill1_2_00000
+  rotate: false
+  xy: 142, 2
+  size: 135, 88
+  orig: 230, 130
+  offset: 10, 0
+  index: -1
+skill1_2_00002
+  rotate: false
+  xy: 2, 2
+  size: 138, 94
+  orig: 230, 130
+  offset: 71, 22
+  index: -1

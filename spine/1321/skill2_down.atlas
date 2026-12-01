@@ -1,0 +1,47 @@
+
+skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/daoji20008
+  rotate: false
+  xy: 224, 109
+  size: 217, 92
+  orig: 242, 113
+  offset: 19, 10
+  index: -1
+images/effects/daoji20006
+  rotate: false
+  xy: 224, 2
+  size: 220, 104
+  orig: 242, 113
+  offset: 18, 5
+  index: -1
+images/effects/daoji20007
+  rotate: false
+  xy: 2, 109
+  size: 220, 96
+  orig: 242, 113
+  offset: 18, 6
+  index: -1
+images/effects/daoji20004
+  rotate: false
+  xy: 2, 2
+  size: 220, 105
+  orig: 242, 113
+  offset: 18, 5
+  index: -1
+
+skill2_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/daoji20003
+  rotate: false
+  xy: 2, 2
+  size: 212, 86
+  orig: 242, 113
+  offset: 17, 26
+  index: -1

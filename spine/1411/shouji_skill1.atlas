@@ -1,0 +1,69 @@
+
+shouji_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shouji_skill1/shouji_skill10001
+  rotate: false
+  xy: 426, 2
+  size: 72, 57
+  orig: 114, 94
+  offset: 35, 18
+  index: -1
+images/shouji_skill1/shouji_skill10002
+  rotate: false
+  xy: 93, 93
+  size: 72, 57
+  orig: 114, 94
+  offset: 35, 18
+  index: -1
+images/shouji_skill1/shouji_skill10003
+  rotate: false
+  xy: 2, 93
+  size: 89, 65
+  orig: 114, 94
+  offset: 19, 12
+  index: -1
+images/shouji_skill1/shouji_skill10004
+  rotate: false
+  xy: 327, 2
+  size: 97, 77
+  orig: 114, 94
+  offset: 11, 9
+  index: -1
+images/shouji_skill1/shouji_skill10005
+  rotate: false
+  xy: 223, 2
+  size: 102, 81
+  orig: 114, 94
+  offset: 8, 7
+  index: -1
+images/shouji_skill1/shouji_skill10006
+  rotate: false
+  xy: 2, 2
+  size: 108, 89
+  orig: 114, 94
+  offset: 3, 2
+  index: -1
+images/shouji_skill1/shouji_skill10007
+  rotate: false
+  xy: 112, 2
+  size: 109, 89
+  orig: 114, 94
+  offset: 1, 5
+  index: -1
+images/skill2/shouji_skill2
+  rotate: false
+  xy: 500, 2
+  size: 10, 11
+  orig: 12, 13
+  offset: 0, 2
+  index: -1
+images/shouji_skill1/guang
+  rotate: false
+  xy: 167, 93
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1

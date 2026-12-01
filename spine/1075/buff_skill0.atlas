@@ -1,0 +1,13 @@
+
+buff_skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/buff_00000
+  rotate: false
+  xy: 2, 2
+  size: 54, 54
+  orig: 83, 83
+  offset: 13, 16
+  index: -1

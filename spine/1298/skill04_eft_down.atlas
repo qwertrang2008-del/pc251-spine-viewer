@@ -1,0 +1,20 @@
+
+skill04_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/dilie
+  rotate: false
+  xy: 2, 2
+  size: 358, 31
+  orig: 360, 31
+  offset: 2, 0
+  index: -1
+skill02/dilie_00019
+  rotate: false
+  xy: 2, 35
+  size: 360, 31
+  orig: 360, 31
+  offset: 0, 0
+  index: -1

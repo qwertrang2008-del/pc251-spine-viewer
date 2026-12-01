@@ -1,0 +1,41 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/wuqi
+  rotate: false
+  xy: 2, 2
+  size: 81, 45
+  orig: 104, 71
+  offset: 16, 13
+  index: -1
+images/skill2/bao0002
+  rotate: false
+  xy: 85, 2
+  size: 95, 43
+  orig: 122, 54
+  offset: 11, 11
+  index: -1
+images/skill2/bao0003
+  rotate: false
+  xy: 182, 2
+  size: 104, 28
+  orig: 122, 54
+  offset: 6, 19
+  index: -1
+images/skill2/bao0004
+  rotate: false
+  xy: 288, 2
+  size: 111, 15
+  orig: 122, 54
+  offset: 3, 25
+  index: -1
+images/skill2/bao0005
+  rotate: false
+  xy: 401, 2
+  size: 110, 15
+  orig: 122, 54
+  offset: 3, 25
+  index: -1

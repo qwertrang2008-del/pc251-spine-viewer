@@ -1,0 +1,47 @@
+
+skill01_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang_00003
+  rotate: false
+  xy: 183, 2
+  size: 210, 140
+  orig: 280, 169
+  offset: 55, 22
+  index: -1
+daoguang_00002
+  rotate: false
+  xy: 2, 2
+  size: 179, 148
+  orig: 280, 169
+  offset: 85, 14
+  index: -1
+daoguang_00000
+  rotate: false
+  xy: 2, 152
+  size: 145, 86
+  orig: 280, 169
+  offset: 36, 11
+  index: -1
+
+skill01_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang_00001
+  rotate: false
+  xy: 214, 2
+  size: 216, 119
+  orig: 280, 169
+  offset: 42, 15
+  index: -1
+daoguang_00005
+  rotate: false
+  xy: 2, 2
+  size: 210, 127
+  orig: 280, 169
+  offset: 55, 35
+  index: -1

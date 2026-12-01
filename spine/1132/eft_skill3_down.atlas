@@ -1,0 +1,111 @@
+
+eft_skill3_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+smoke_00009
+  rotate: false
+  xy: 415, 2
+  size: 294, 106
+  orig: 332, 111
+  offset: 21, 5
+  index: -1
+smoke_00008
+  rotate: false
+  xy: 2, 111
+  size: 299, 104
+  orig: 332, 111
+  offset: 19, 7
+  index: -1
+down_quan
+  rotate: false
+  xy: 879, 157
+  size: 94, 41
+  orig: 94, 42
+  offset: 0, 1
+  index: -1
+smoke_00001
+  rotate: false
+  xy: 439, 217
+  size: 233, 81
+  orig: 332, 111
+  offset: 65, 4
+  index: -1
+smoke_00000
+  rotate: false
+  xy: 879, 111
+  size: 113, 44
+  orig: 332, 111
+  offset: 118, 26
+  index: -1
+smoke_00003
+  rotate: false
+  xy: 674, 217
+  size: 260, 81
+  orig: 332, 111
+  offset: 50, 5
+  index: -1
+smoke_00002
+  rotate: false
+  xy: 2, 306
+  size: 257, 78
+  orig: 332, 111
+  offset: 55, 10
+  index: -1
+smoke_00005
+  rotate: false
+  xy: 599, 111
+  size: 278, 99
+  orig: 332, 111
+  offset: 36, 10
+  index: -1
+smoke_00004
+  rotate: false
+  xy: 2, 217
+  size: 263, 87
+  orig: 332, 111
+  offset: 50, 13
+  index: -1
+smoke_00007
+  rotate: false
+  xy: 2, 2
+  size: 298, 107
+  orig: 332, 111
+  offset: 20, 4
+  index: -1
+smoke_00006
+  rotate: false
+  xy: 711, 2
+  size: 289, 105
+  orig: 332, 111
+  offset: 25, 5
+  index: -1
+smoke_00010
+  rotate: false
+  xy: 303, 111
+  size: 294, 103
+  orig: 332, 111
+  offset: 20, 7
+  index: -1
+smoke_00011
+  rotate: false
+  xy: 267, 217
+  size: 170, 86
+  orig: 332, 111
+  offset: 115, 7
+  index: -1
+bkh0004
+  rotate: true
+  xy: 302, 2
+  size: 106, 111
+  orig: 118, 116
+  offset: 8, 1
+  index: -1
+skill0_liewen_000001
+  rotate: false
+  xy: 261, 306
+  size: 149, 64
+  orig: 180, 106
+  offset: 10, 20
+  index: -1

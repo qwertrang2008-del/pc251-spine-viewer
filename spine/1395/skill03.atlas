@@ -1,0 +1,139 @@
+
+skill03_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/skill03_00018
+  rotate: true
+  xy: 1429, 202
+  size: 150, 268
+  orig: 240, 320
+  offset: 29, 39
+  index: -1
+skill03/skill03_00023
+  rotate: true
+  xy: 505, 2
+  size: 190, 290
+  orig: 240, 320
+  offset: 28, 17
+  index: -1
+skill03/skill03_00022
+  rotate: true
+  xy: 1295, 2
+  size: 181, 285
+  orig: 240, 320
+  offset: 29, 22
+  index: -1
+skill03/skill03_00021
+  rotate: true
+  xy: 1765, 2
+  size: 174, 281
+  orig: 240, 320
+  offset: 28, 26
+  index: -1
+skill03/skill03_00020
+  rotate: true
+  xy: 487, 202
+  size: 167, 278
+  orig: 240, 320
+  offset: 28, 29
+  index: -1
+skill03/skill03_00027
+  rotate: true
+  xy: 797, 2
+  size: 189, 209
+  orig: 240, 320
+  offset: 29, 17
+  index: -1
+skill03/skill03_00026
+  rotate: true
+  xy: 1008, 2
+  size: 182, 285
+  orig: 240, 320
+  offset: 28, 22
+  index: -1
+skill03/skill03_00025
+  rotate: true
+  xy: 2, 202
+  size: 173, 281
+  orig: 240, 320
+  offset: 29, 26
+  index: -1
+skill03/skill03_00024
+  rotate: true
+  xy: 2, 2
+  size: 198, 291
+  orig: 240, 320
+  offset: 28, 16
+  index: -1
+skill03/skill03_00029
+  rotate: true
+  xy: 767, 202
+  size: 166, 196
+  orig: 240, 320
+  offset: 29, 30
+  index: -1
+skill03/skill03_00028
+  rotate: true
+  xy: 295, 2
+  size: 197, 208
+  orig: 240, 320
+  offset: 29, 16
+  index: -1
+skill03/skill03_00016
+  rotate: true
+  xy: 268, 377
+  size: 140, 252
+  orig: 240, 320
+  offset: 28, 47
+  index: -1
+skill03/skill03_00017
+  rotate: true
+  xy: 2, 377
+  size: 145, 264
+  orig: 240, 320
+  offset: 28, 43
+  index: -1
+skill03/skill03_00014
+  rotate: true
+  xy: 522, 377
+  size: 126, 183
+  orig: 240, 320
+  offset: 29, 29
+  index: -1
+skill03/skill03_00015
+  rotate: true
+  xy: 1699, 202
+  size: 146, 188
+  orig: 240, 320
+  offset: 29, 38
+  index: -1
+skill03/skill03_00030
+  rotate: true
+  xy: 285, 202
+  size: 173, 200
+  orig: 240, 320
+  offset: 29, 26
+  index: -1
+skill03/skill03_00031
+  rotate: false
+  xy: 1582, 2
+  size: 181, 177
+  orig: 240, 320
+  offset: 29, 22
+  index: -1
+skill03/skill03_00032
+  rotate: false
+  xy: 965, 202
+  size: 188, 166
+  orig: 240, 320
+  offset: 30, 17
+  index: -1
+skill03/skill03_00019
+  rotate: true
+  xy: 1155, 202
+  size: 159, 272
+  orig: 240, 320
+  offset: 28, 35
+  index: -1

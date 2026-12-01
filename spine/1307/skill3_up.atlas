@@ -1,0 +1,27 @@
+
+skill3_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huishou/huishou_00032
+  rotate: true
+  xy: 2, 2
+  size: 108, 136
+  orig: 128, 144
+  offset: 14, 0
+  index: -1
+huishou/huishou_00033
+  rotate: true
+  xy: 252, 2
+  size: 67, 117
+  orig: 128, 144
+  offset: 53, 2
+  index: -1
+huishou/huishou_00031
+  rotate: false
+  xy: 140, 2
+  size: 110, 87
+  orig: 128, 144
+  offset: 0, 57
+  index: -1

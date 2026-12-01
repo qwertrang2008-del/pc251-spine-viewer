@@ -1,0 +1,111 @@
+
+skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ani_weiyan-skill0_14
+  rotate: false
+  xy: 778, 2
+  size: 88, 83
+  orig: 146, 94
+  offset: 26, 3
+  index: -1
+skill0_baoqi_00002
+  rotate: false
+  xy: 555, 90
+  size: 78, 102
+  orig: 112, 132
+  offset: 15, 6
+  index: -1
+ani_weiyan-skill0_16
+  rotate: false
+  xy: 666, 90
+  size: 102, 78
+  orig: 150, 88
+  offset: 25, 3
+  index: -1
+0_00000
+  rotate: false
+  xy: 196, 2
+  size: 126, 122
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ani_weiyan-skill0_15
+  rotate: false
+  xy: 868, 2
+  size: 92, 81
+  orig: 145, 87
+  offset: 31, 3
+  index: -1
+skill0_baoqi_00010
+  rotate: true
+  xy: 555, 2
+  size: 86, 109
+  orig: 112, 132
+  offset: 13, 4
+  index: -1
+skill0_baoqi_00012
+  rotate: true
+  xy: 324, 99
+  size: 63, 98
+  orig: 112, 132
+  offset: 25, 11
+  index: -1
+ks_00000
+  rotate: false
+  xy: 2, 2
+  size: 192, 192
+  orig: 205, 205
+  offset: 8, 1
+  index: -1
+skill0_baoqi_00006
+  rotate: true
+  xy: 2, 196
+  size: 72, 102
+  orig: 112, 132
+  offset: 20, 12
+  index: -1
+skill0_baoqi_00004
+  rotate: true
+  xy: 424, 2
+  size: 86, 129
+  orig: 112, 132
+  offset: 13, 3
+  index: -1
+skill0_baoqi_00000
+  rotate: false
+  xy: 778, 87
+  size: 79, 105
+  orig: 112, 132
+  offset: 16, 10
+  index: -1
+skill0_baoqi_00008
+  rotate: false
+  xy: 868, 85
+  size: 80, 109
+  orig: 112, 132
+  offset: 15, 6
+  index: -1
+cabalmain0826_00000
+  rotate: false
+  xy: 324, 2
+  size: 98, 95
+  orig: 102, 102
+  offset: 1, 5
+  index: -1
+skill0_baoqi_00016
+  rotate: true
+  xy: 666, 2
+  size: 86, 110
+  orig: 112, 132
+  offset: 13, 4
+  index: -1
+skill0_baoqi_00014
+  rotate: true
+  xy: 424, 90
+  size: 78, 126
+  orig: 112, 132
+  offset: 15, 6
+  index: -1

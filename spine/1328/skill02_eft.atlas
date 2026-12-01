@@ -1,0 +1,62 @@
+
+skill02_eft_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/guangdian_00010
+  rotate: false
+  xy: 406, 2
+  size: 89, 88
+  orig: 110, 110
+  offset: 10, 10
+  index: -1
+skill02/eft_00010
+  rotate: false
+  xy: 2, 108
+  size: 144, 89
+  orig: 175, 110
+  offset: 7, 9
+  index: -1
+skill02/eft_00011
+  rotate: false
+  xy: 148, 108
+  size: 144, 89
+  orig: 175, 110
+  offset: 7, 9
+  index: -1
+skill02/eft_00012
+  rotate: false
+  xy: 150, 2
+  size: 153, 101
+  orig: 175, 110
+  offset: 2, 2
+  index: -1
+skill02/eft_00013
+  rotate: false
+  xy: 2, 2
+  size: 146, 104
+  orig: 175, 110
+  offset: 8, 0
+  index: -1
+skill02/eft_00014
+  rotate: false
+  xy: 305, 2
+  size: 99, 100
+  orig: 175, 110
+  offset: 55, 2
+  index: -1
+skill02/eft_00015
+  rotate: false
+  xy: 294, 108
+  size: 85, 83
+  orig: 175, 110
+  offset: 61, 12
+  index: -1
+skill02/eft_00016
+  rotate: false
+  xy: 381, 108
+  size: 48, 74
+  orig: 175, 110
+  offset: 61, 20
+  index: -1

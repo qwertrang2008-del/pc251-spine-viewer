@@ -1,0 +1,166 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_fire0001
+  rotate: true
+  xy: 348, 147
+  size: 76, 117
+  orig: 83, 117
+  offset: 1, 0
+  index: -1
+skill2_smoke_00002
+  rotate: false
+  xy: 466, 2
+  size: 40, 43
+  orig: 79, 87
+  offset: 23, 25
+  index: -1
+skill2_fire0003
+  rotate: true
+  xy: 229, 147
+  size: 83, 117
+  orig: 83, 117
+  offset: 0, 0
+  index: -1
+skill2_fire0002
+  rotate: true
+  xy: 111, 147
+  size: 83, 116
+  orig: 83, 117
+  offset: 0, 1
+  index: -1
+skill2_daoguang_00002
+  rotate: false
+  xy: 152, 2
+  size: 159, 143
+  orig: 188, 188
+  offset: 14, 23
+  index: -1
+skill2_daoguang_00003
+  rotate: true
+  xy: 313, 2
+  size: 118, 151
+  orig: 188, 188
+  offset: 54, 10
+  index: -1
+skill2_smoke_00004
+  rotate: false
+  xy: 467, 147
+  size: 38, 43
+  orig: 79, 87
+  offset: 23, 26
+  index: -1
+skill2_smoke_00010
+  rotate: false
+  xy: 437, 122
+  size: 19, 19
+  orig: 79, 87
+  offset: 18, 53
+  index: -1
+skill0_DG_00
+  rotate: false
+  xy: 2, 147
+  size: 107, 101
+  orig: 113, 113
+  offset: 3, 6
+  index: -1
+0_00001
+  rotate: false
+  xy: 2, 2
+  size: 148, 143
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+skill2_wepon_liuguang_00008
+  rotate: false
+  xy: 313, 122
+  size: 122, 22
+  orig: 128, 56
+  offset: 4, 16
+  index: -1
+skill2_smoke_00006
+  rotate: false
+  xy: 466, 47
+  size: 40, 42
+  orig: 79, 87
+  offset: 20, 30
+  index: -1
+skill2_smoke_00008
+  rotate: false
+  xy: 467, 192
+  size: 36, 33
+  orig: 79, 87
+  offset: 20, 39
+  index: -1
+
+skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_smoke_00000
+  rotate: false
+  xy: 255, 2
+  size: 42, 28
+  orig: 79, 87
+  offset: 21, 20
+  index: -1
+skill2_fire0005
+  rotate: false
+  xy: 115, 2
+  size: 48, 59
+  orig: 83, 117
+  offset: 7, 4
+  index: -1
+skill2_fire0004
+  rotate: true
+  xy: 2, 2
+  size: 63, 111
+  orig: 83, 117
+  offset: 0, 3
+  index: -1
+skill2_wepon_liuguang_00003
+  rotate: false
+  xy: 299, 2
+  size: 98, 28
+  orig: 128, 56
+  offset: 15, 13
+  index: -1
+skill2_wepon_liuguang_00004
+  rotate: false
+  xy: 165, 2
+  size: 88, 31
+  orig: 128, 56
+  offset: 22, 12
+  index: -1
+skill2_wepon_liuguang_00005
+  rotate: false
+  xy: 399, 2
+  size: 105, 28
+  orig: 128, 56
+  offset: 14, 13
+  index: -1
+skill2_wepon_liuguang_00006
+  rotate: false
+  xy: 2, 67
+  size: 113, 28
+  orig: 128, 56
+  offset: 10, 13
+  index: -1
+skill2_wepon_liuguang_00007
+  rotate: false
+  xy: 117, 67
+  size: 119, 25
+  orig: 128, 56
+  offset: 6, 15
+  index: -1
+skill2_wepon_liuguang_00009
+  rotate: false
+  xy: 238, 67
+  size: 123, 17
+  orig: 128, 56
+  offset: 3, 19
+  index: -1

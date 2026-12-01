@@ -1,0 +1,96 @@
+
+shouji_skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/gq0005
+  rotate: true
+  xy: 2, 140
+  size: 95, 194
+  orig: 123, 219
+  offset: 13, 14
+  index: -1
+skill3/hit0004
+  rotate: false
+  xy: 198, 140
+  size: 97, 91
+  orig: 451, 314
+  offset: 324, 36
+  index: -1
+skill3/hit0002
+  rotate: false
+  xy: 165, 2
+  size: 106, 113
+  orig: 451, 314
+  offset: 311, 26
+  index: -1
+skill3/hit0003
+  rotate: false
+  xy: 273, 2
+  size: 98, 109
+  orig: 451, 314
+  offset: 321, 27
+  index: -1
+skill3/hit0001
+  rotate: false
+  xy: 373, 2
+  size: 109, 97
+  orig: 451, 314
+  offset: 307, 33
+  index: -1
+skill3/gq0004
+  rotate: true
+  xy: 297, 140
+  size: 90, 187
+  orig: 123, 219
+  offset: 14, 18
+  index: -1
+skill3/baod
+  rotate: false
+  xy: 2, 2
+  size: 161, 136
+  orig: 210, 174
+  offset: 23, 21
+  index: -1
+
+shouji_skill3_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/hit0006
+  rotate: false
+  xy: 196, 2
+  size: 91, 84
+  orig: 451, 314
+  offset: 330, 35
+  index: -1
+skill3/hit0005
+  rotate: false
+  xy: 289, 2
+  size: 94, 83
+  orig: 451, 314
+  offset: 325, 36
+  index: -1
+skill3/gq0001
+  rotate: true
+  xy: 171, 93
+  size: 63, 134
+  orig: 123, 219
+  offset: 22, 47
+  index: -1
+skill3/gq0002
+  rotate: true
+  xy: 2, 93
+  size: 77, 167
+  orig: 123, 219
+  offset: 18, 32
+  index: -1
+skill3/gq0003
+  rotate: true
+  xy: 2, 2
+  size: 89, 192
+  orig: 123, 219
+  offset: 15, 20
+  index: -1

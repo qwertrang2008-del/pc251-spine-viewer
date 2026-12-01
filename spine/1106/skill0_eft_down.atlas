@@ -1,0 +1,13 @@
+
+skill0_eft_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/fz_00018
+  rotate: true
+  xy: 2, 2
+  size: 352, 355
+  orig: 387, 387
+  offset: 14, 12
+  index: -1

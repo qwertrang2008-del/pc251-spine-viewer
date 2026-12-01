@@ -1,0 +1,41 @@
+
+eft_skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2/quan0004
+  rotate: false
+  xy: 128, 61
+  size: 124, 53
+  orig: 150, 73
+  offset: 12, 11
+  index: -1
+images/effect/skill2/quan0003
+  rotate: false
+  xy: 2, 61
+  size: 124, 54
+  orig: 150, 73
+  offset: 12, 11
+  index: -1
+images/effect/skill2/quan0002
+  rotate: false
+  xy: 146, 2
+  size: 124, 56
+  orig: 150, 73
+  offset: 12, 10
+  index: -1
+images/effect/skill2/quan0001
+  rotate: false
+  xy: 272, 2
+  size: 120, 55
+  orig: 150, 73
+  offset: 14, 10
+  index: -1
+images/effect/skill2/huan
+  rotate: false
+  xy: 2, 2
+  size: 142, 57
+  orig: 144, 59
+  offset: 0, 2
+  index: -1

@@ -1,0 +1,33 @@
+
+skill2_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effet3/skill3/xuan_00009
+  rotate: false
+  xy: 224, 2
+  size: 217, 217
+  orig: 217, 217
+  offset: 0, 0
+  index: -1
+effet3/skill3/di_00006
+  rotate: false
+  xy: 2, 2
+  size: 220, 220
+  orig: 231, 231
+  offset: 2, 11
+  index: -1
+
+skill2_eft_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effet3/skill3/wo_00006
+  rotate: false
+  xy: 2, 2
+  size: 173, 169
+  orig: 196, 196
+  offset: 13, 5
+  index: -1

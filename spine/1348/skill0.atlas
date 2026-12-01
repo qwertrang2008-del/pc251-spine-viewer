@@ -1,0 +1,152 @@
+
+skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_fire0011
+  rotate: false
+  xy: 363, 413
+  size: 74, 67
+  orig: 151, 248
+  offset: 58, 114
+  index: -1
+skill3_glow02_00000
+  rotate: false
+  xy: 291, 413
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+skill0_fire0010
+  rotate: false
+  xy: 208, 413
+  size: 81, 82
+  orig: 151, 248
+  offset: 55, 101
+  index: -1
+shitou2
+  rotate: false
+  xy: 194, 225
+  size: 190, 186
+  orig: 195, 186
+  offset: 4, 0
+  index: -1
+skill0_bomb_00004
+  rotate: true
+  xy: 2, 2
+  size: 221, 300
+  orig: 250, 330
+  offset: 13, 27
+  index: -1
+shitou1
+  rotate: false
+  xy: 2, 225
+  size: 190, 186
+  orig: 195, 186
+  offset: 4, 0
+  index: -1
+skill0_bomb_00001
+  rotate: false
+  xy: 386, 225
+  size: 147, 157
+  orig: 250, 330
+  offset: 43, 15
+  index: -1
+skill0_bomb_00002
+  rotate: true
+  xy: 618, 2
+  size: 203, 268
+  orig: 250, 330
+  offset: 20, 12
+  index: -1
+skill0_bomb_00003
+  rotate: true
+  xy: 304, 2
+  size: 213, 312
+  orig: 250, 330
+  offset: 21, 7
+  index: -1
+skill0_fire0003
+  rotate: true
+  xy: 535, 225
+  size: 127, 204
+  orig: 151, 248
+  offset: 7, 11
+  index: -1
+skill0_bomb_00000
+  rotate: true
+  xy: 2, 413
+  size: 83, 85
+  orig: 250, 330
+  offset: 78, 23
+  index: -1
+skill0_fire0001
+  rotate: true
+  xy: 89, 413
+  size: 82, 117
+  orig: 151, 248
+  offset: 10, 8
+  index: -1
+skill0_fire0007
+  rotate: false
+  xy: 888, 2
+  size: 117, 155
+  orig: 151, 248
+  offset: 26, 36
+  index: -1
+skill0_ring4
+  rotate: false
+  xy: 741, 350
+  size: 157, 40
+  orig: 157, 40
+  offset: 0, 0
+  index: -1
+skill0_fire0004
+  rotate: true
+  xy: 741, 225
+  size: 123, 223
+  orig: 151, 248
+  offset: 16, 12
+  index: -1
+
+skill0_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_fire0009
+  rotate: true
+  xy: 317, 125
+  size: 107, 140
+  orig: 151, 248
+  offset: 31, 43
+  index: -1
+skill0_fire0008
+  rotate: true
+  xy: 2, 125
+  size: 116, 140
+  orig: 151, 248
+  offset: 27, 44
+  index: -1
+skill0_fire0002
+  rotate: true
+  xy: 144, 125
+  size: 107, 171
+  orig: 151, 248
+  offset: 6, 7
+  index: -1
+skill0_fire0006
+  rotate: true
+  xy: 231, 2
+  size: 118, 228
+  orig: 151, 248
+  offset: 25, 14
+  index: -1
+skill0_fire0005
+  rotate: true
+  xy: 2, 2
+  size: 121, 227
+  orig: 151, 248
+  offset: 22, 11
+  index: -1

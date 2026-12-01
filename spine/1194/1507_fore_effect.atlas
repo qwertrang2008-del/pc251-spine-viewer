@@ -1,0 +1,188 @@
+
+1507_fore_effect.png
+size: 426,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong/pugong0020
+  rotate: false
+  xy: 215, 24
+  size: 18, 44
+  orig: 108, 80
+  offset: 54, 14
+  index: -1
+pugong/pugong0023
+  rotate: true
+  xy: 335, 19
+  size: 18, 48
+  orig: 108, 80
+  offset: 54, 12
+  index: -1
+pugong/pugong0027
+  rotate: true
+  xy: 137, 12
+  size: 44, 76
+  orig: 108, 80
+  offset: 42, 4
+  index: -1
+pugong/pugong0030
+  rotate: false
+  xy: 2, 8
+  size: 83, 75
+  orig: 108, 80
+  offset: 19, 4
+  index: -1
+pugong/pugong0033
+  rotate: false
+  xy: 89, 197
+  size: 96, 73
+  orig: 108, 80
+  offset: 11, 6
+  index: -1
+pugong/pugong0036
+  rotate: true
+  xy: 2, 85
+  size: 95, 76
+  orig: 108, 80
+  offset: 11, 0
+  index: -1
+pugong/pugong0039
+  rotate: false
+  xy: 187, 198
+  size: 93, 72
+  orig: 108, 80
+  offset: 12, 0
+  index: -1
+pugong/pugong0042
+  rotate: false
+  xy: 282, 200
+  size: 89, 70
+  orig: 108, 80
+  offset: 14, 1
+  index: -1
+pugong/pugong0045
+  rotate: false
+  xy: 199, 136
+  size: 83, 60
+  orig: 108, 80
+  offset: 15, 2
+  index: -1
+pugong/pugong0048
+  rotate: true
+  xy: 358, 113
+  size: 77, 56
+  orig: 108, 80
+  offset: 17, 2
+  index: -1
+pugong/pugong0051
+  rotate: true
+  xy: 87, 2
+  size: 54, 48
+  orig: 108, 80
+  offset: 38, 7
+  index: -1
+pugong/pugong0054
+  rotate: false
+  xy: 373, 226
+  size: 51, 44
+  orig: 108, 80
+  offset: 37, 8
+  index: -1
+pugong/pugong0057
+  rotate: false
+  xy: 373, 192
+  size: 51, 32
+  orig: 108, 80
+  offset: 37, 14
+  index: -1
+pugong/pugong0060
+  rotate: true
+  xy: 397, 61
+  size: 50, 27
+  orig: 108, 80
+  offset: 38, 13
+  index: -1
+pugong/pugong0063
+  rotate: false
+  xy: 335, 39
+  size: 47, 33
+  orig: 108, 80
+  offset: 40, 13
+  index: -1
+pugong/pugong0066
+  rotate: false
+  xy: 89, 150
+  size: 108, 45
+  orig: 108, 80
+  offset: 0, 14
+  index: -1
+pugong/pugong0069
+  rotate: false
+  xy: 80, 104
+  size: 108, 44
+  orig: 108, 80
+  offset: 0, 16
+  index: -1
+pugong/pugong0072
+  rotate: false
+  xy: 87, 58
+  size: 107, 44
+  orig: 108, 80
+  offset: 1, 18
+  index: -1
+pugong/pugong0075
+  rotate: true
+  xy: 253, 26
+  size: 108, 27
+  orig: 108, 80
+  offset: 0, 35
+  index: -1
+pugong/pugong0078
+  rotate: true
+  xy: 282, 17
+  size: 107, 26
+  orig: 108, 80
+  offset: 1, 36
+  index: -1
+pugong/pugong0081
+  rotate: true
+  xy: 310, 18
+  size: 106, 23
+  orig: 108, 80
+  offset: 2, 38
+  index: -1
+pugong/tttw348
+  rotate: false
+  xy: 385, 28
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+pugong/yuanjian37
+  rotate: false
+  xy: 335, 74
+  size: 60, 37
+  orig: 84, 40
+  offset: 12, 1
+  index: -1
+pugong/yuanjian77
+  rotate: false
+  xy: 196, 70
+  size: 55, 64
+  orig: 61, 70
+  offset: 2, 3
+  index: -1
+pugong/yuanjian78
+  rotate: false
+  xy: 284, 126
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+pugong/yuanjian79
+  rotate: false
+  xy: 2, 182
+  size: 85, 88
+  orig: 85, 88
+  offset: 0, 0
+  index: -1

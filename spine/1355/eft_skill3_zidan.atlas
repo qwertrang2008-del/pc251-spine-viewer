@@ -1,0 +1,41 @@
+
+eft_skill3_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lizidian0
+  rotate: false
+  xy: 425, 2
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+xunyu_zidan0004
+  rotate: false
+  xy: 2, 2
+  size: 131, 53
+  orig: 135, 60
+  offset: 3, 2
+  index: -1
+xunyu_zidan0001
+  rotate: false
+  xy: 344, 2
+  size: 79, 44
+  orig: 135, 60
+  offset: 51, 8
+  index: -1
+xunyu_zidan0003
+  rotate: false
+  xy: 135, 2
+  size: 110, 50
+  orig: 135, 60
+  offset: 22, 4
+  index: -1
+xunyu_zidan0002
+  rotate: false
+  xy: 247, 2
+  size: 95, 47
+  orig: 135, 60
+  offset: 36, 6
+  index: -1

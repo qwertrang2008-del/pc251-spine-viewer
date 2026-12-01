@@ -1,0 +1,111 @@
+
+skill3_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill3/liug0002
+  rotate: false
+  xy: 2, 2
+  size: 234, 188
+  orig: 249, 205
+  offset: 11, 1
+  index: -1
+images/effect/skill3/liug0003
+  rotate: false
+  xy: 238, 2
+  size: 245, 188
+  orig: 249, 205
+  offset: 1, 1
+  index: -1
+images/effect/skill3/liug0001
+  rotate: false
+  xy: 340, 192
+  size: 165, 150
+  orig: 249, 205
+  offset: 52, 28
+  index: -1
+images/effect/skill3/sjsd0004
+  rotate: false
+  xy: 782, 192
+  size: 155, 119
+  orig: 171, 135
+  offset: 5, 10
+  index: -1
+images/effect/skill3/sjsd0002
+  rotate: false
+  xy: 494, 363
+  size: 140, 86
+  orig: 171, 135
+  offset: 13, 21
+  index: -1
+images/effect/skill1/baodian0001
+  rotate: true
+  xy: 2, 363
+  size: 116, 176
+  orig: 127, 216
+  offset: 3, 30
+  index: -1
+images/effect/skill3/sjsd0001
+  rotate: false
+  xy: 335, 363
+  size: 157, 111
+  orig: 171, 135
+  offset: 6, 7
+  index: -1
+images/effect/skill3/sjsd0003
+  rotate: false
+  xy: 180, 363
+  size: 153, 112
+  orig: 171, 135
+  offset: 4, 13
+  index: -1
+images/effect/skill3/bd
+  rotate: false
+  xy: 834, 2
+  size: 177, 169
+  orig: 191, 191
+  offset: 3, 19
+  index: -1
+images/effect/skill3/sj30001
+  rotate: false
+  xy: 485, 2
+  size: 173, 174
+  orig: 270, 267
+  offset: 51, 38
+  index: -1
+images/effect/skill3/sj30002
+  rotate: false
+  xy: 660, 2
+  size: 172, 172
+  orig: 270, 267
+  offset: 51, 39
+  index: -1
+images/effect/skill3/sj30003
+  rotate: true
+  xy: 2, 192
+  size: 169, 171
+  orig: 270, 267
+  offset: 53, 39
+  index: -1
+images/effect/skill3/sj30004
+  rotate: false
+  xy: 175, 192
+  size: 163, 165
+  orig: 270, 267
+  offset: 56, 41
+  index: -1
+images/effect/skill3/sj30005
+  rotate: false
+  xy: 507, 192
+  size: 148, 150
+  orig: 270, 267
+  offset: 63, 50
+  index: -1
+images/effect/skill3/sj30006
+  rotate: false
+  xy: 657, 192
+  size: 123, 124
+  orig: 270, 267
+  offset: 76, 64
+  index: -1

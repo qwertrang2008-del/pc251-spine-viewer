@@ -1,0 +1,48 @@
+
+eft_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/bao_00005
+  rotate: true
+  xy: 193, 2
+  size: 87, 96
+  orig: 99, 108
+  offset: 7, 6
+  index: -1
+images/skill1/bao_00004
+  rotate: true
+  xy: 2, 2
+  size: 93, 100
+  orig: 99, 108
+  offset: 4, 4
+  index: -1
+images/skill1/bao_00000
+  rotate: false
+  xy: 445, 2
+  size: 31, 33
+  orig: 99, 108
+  offset: 38, 37
+  index: -1
+images/skill1/bao_00001
+  rotate: false
+  xy: 375, 2
+  size: 68, 68
+  orig: 99, 108
+  offset: 18, 21
+  index: -1
+images/skill1/bao_00002
+  rotate: false
+  xy: 291, 2
+  size: 82, 85
+  orig: 99, 108
+  offset: 13, 13
+  index: -1
+images/skill1/bao_00003
+  rotate: false
+  xy: 104, 2
+  size: 87, 91
+  orig: 99, 108
+  offset: 10, 10
+  index: -1

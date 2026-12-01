@@ -1,0 +1,90 @@
+
+skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/skiil002jianqi
+  rotate: true
+  xy: 781, 2
+  size: 113, 197
+  orig: 126, 198
+  offset: 2, 0
+  index: -1
+skill02/boom_00000
+  rotate: true
+  xy: 138, 152
+  size: 108, 116
+  orig: 160, 137
+  offset: 25, 0
+  index: -1
+skill02/peng03
+  rotate: false
+  xy: 650, 152
+  size: 105, 61
+  orig: 130, 88
+  offset: 9, 14
+  index: -1
+skill02/pen
+  rotate: false
+  xy: 757, 152
+  size: 120, 57
+  orig: 130, 88
+  offset: 10, 11
+  index: -1
+skill02/boom_00001
+  rotate: true
+  xy: 537, 152
+  size: 106, 111
+  orig: 160, 137
+  offset: 27, 5
+  index: -1
+skill02/boom_00004
+  rotate: true
+  xy: 256, 152
+  size: 108, 137
+  orig: 160, 137
+  offset: 11, 0
+  index: -1
+skill02/boom_00002
+  rotate: false
+  xy: 661, 2
+  size: 118, 120
+  orig: 160, 137
+  offset: 15, 9
+  index: -1
+skill02/d0022
+  rotate: true
+  xy: 451, 2
+  size: 122, 208
+  orig: 179, 243
+  offset: 52, 6
+  index: -1
+skill02/d0021
+  rotate: true
+  xy: 230, 2
+  size: 130, 219
+  orig: 179, 243
+  offset: 44, 7
+  index: -1
+skill02/d0020
+  rotate: true
+  xy: 2, 2
+  size: 148, 226
+  orig: 179, 243
+  offset: 25, 7
+  index: -1
+skill02/d0023
+  rotate: true
+  xy: 395, 152
+  size: 107, 140
+  orig: 179, 243
+  offset: 67, 6
+  index: -1
+skill02/boom_00003
+  rotate: true
+  xy: 2, 152
+  size: 111, 134
+  orig: 160, 137
+  offset: 13, 3
+  index: -1

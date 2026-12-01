@@ -1,0 +1,27 @@
+
+skill02_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/2849-00910010
+  rotate: false
+  xy: 2, 2
+  size: 210, 209
+  orig: 210, 209
+  offset: 0, 0
+  index: -1
+skill03/kuosankai_00025
+  rotate: false
+  xy: 214, 2
+  size: 210, 70
+  orig: 210, 70
+  offset: 0, 0
+  index: -1
+skill02/bingdi
+  rotate: false
+  xy: 214, 74
+  size: 140, 46
+  orig: 140, 46
+  offset: 0, 0
+  index: -1

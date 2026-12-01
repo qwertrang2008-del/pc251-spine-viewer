@@ -1,0 +1,34 @@
+
+eft_skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dilie
+  rotate: false
+  xy: 250, 2
+  size: 538, 110
+  orig: 541, 110
+  offset: 3, 0
+  index: -1
+ci
+  rotate: false
+  xy: 882, 2
+  size: 58, 59
+  orig: 79, 95
+  offset: 13, 22
+  index: -1
+dmg
+  rotate: false
+  xy: 2, 2
+  size: 246, 210
+  orig: 246, 210
+  offset: 0, 0
+  index: -1
+chi
+  rotate: false
+  xy: 790, 2
+  size: 90, 100
+  orig: 106, 122
+  offset: 12, 14
+  index: -1

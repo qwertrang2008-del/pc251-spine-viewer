@@ -1,0 +1,20 @@
+
+skill0_since_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/chengse
+  rotate: false
+  xy: 94, 2
+  size: 90, 84
+  orig: 90, 84
+  offset: 0, 0
+  index: -1
+effect/skill0/bai
+  rotate: false
+  xy: 2, 2
+  size: 90, 84
+  orig: 90, 84
+  offset: 0, 0
+  index: -1

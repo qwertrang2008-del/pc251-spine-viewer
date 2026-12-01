@@ -1,0 +1,104 @@
+
+eft_skill2_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/baopo0009
+  rotate: false
+  xy: 604, 150
+  size: 116, 83
+  orig: 229, 202
+  offset: 60, 75
+  index: -1
+images/effects/baopo0008
+  rotate: false
+  xy: 294, 150
+  size: 116, 104
+  orig: 229, 202
+  offset: 60, 56
+  index: -1
+images/effects/baopo0001
+  rotate: false
+  xy: 510, 150
+  size: 92, 88
+  orig: 229, 202
+  offset: 65, 51
+  index: -1
+images/effects/baopo0003
+  rotate: false
+  xy: 346, 2
+  size: 183, 144
+  orig: 229, 202
+  offset: 19, 26
+  index: -1
+images/effects/baopo0002
+  rotate: false
+  xy: 412, 150
+  size: 96, 89
+  orig: 229, 202
+  offset: 63, 51
+  index: -1
+images/effects/baopo0005
+  rotate: false
+  xy: 2, 150
+  size: 181, 142
+  orig: 229, 202
+  offset: 23, 40
+  index: -1
+images/effects/baopo0004
+  rotate: false
+  xy: 531, 2
+  size: 182, 143
+  orig: 229, 202
+  offset: 22, 35
+  index: -1
+images/effects/baopo0007
+  rotate: false
+  xy: 892, 2
+  size: 119, 114
+  orig: 229, 202
+  offset: 55, 44
+  index: -1
+images/effects/baopo0006
+  rotate: false
+  xy: 164, 2
+  size: 180, 145
+  orig: 229, 202
+  offset: 25, 45
+  index: -1
+images/effects/guang
+  rotate: false
+  xy: 715, 2
+  size: 175, 143
+  orig: 193, 155
+  offset: 8, 7
+  index: -1
+images/effects/heiyan
+  rotate: false
+  xy: 809, 150
+  size: 86, 70
+  orig: 95, 76
+  offset: 3, 4
+  index: -1
+images/effects/ji0002
+  rotate: true
+  xy: 2, 2
+  size: 146, 160
+  orig: 155, 181
+  offset: 9, 13
+  index: -1
+images/effects/ji0003
+  rotate: false
+  xy: 185, 150
+  size: 107, 130
+  orig: 155, 181
+  offset: 26, 29
+  index: -1
+images/effects/ji0001
+  rotate: true
+  xy: 722, 150
+  size: 74, 85
+  orig: 155, 181
+  offset: 53, 55
+  index: -1

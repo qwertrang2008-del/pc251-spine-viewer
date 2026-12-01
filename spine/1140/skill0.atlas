@@ -1,0 +1,103 @@
+
+skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/j0006
+  rotate: true
+  xy: 692, 233
+  size: 198, 228
+  orig: 254, 265
+  offset: 13, 8
+  index: -1
+skill0/j0010
+  rotate: false
+  xy: 711, 2
+  size: 248, 227
+  orig: 254, 265
+  offset: 0, 0
+  index: -1
+skill0/j0011
+  rotate: true
+  xy: 2, 233
+  size: 217, 226
+  orig: 254, 265
+  offset: 0, 0
+  index: -1
+skill0/j0007
+  rotate: true
+  xy: 238, 2
+  size: 229, 232
+  orig: 254, 265
+  offset: 0, 0
+  index: -1
+skill0/j0004
+  rotate: true
+  xy: 230, 233
+  size: 213, 232
+  orig: 254, 265
+  offset: 3, 0
+  index: -1
+skill0/j0002
+  rotate: true
+  xy: 2, 2
+  size: 229, 234
+  orig: 254, 265
+  offset: 0, 0
+  index: -1
+skill0/j0003
+  rotate: true
+  xy: 472, 2
+  size: 227, 237
+  orig: 254, 265
+  offset: 1, 0
+  index: -1
+skill0/xuan
+  rotate: true
+  xy: 464, 233
+  size: 200, 226
+  orig: 254, 254
+  offset: 26, 16
+  index: -1
+
+skill0_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/j0012
+  rotate: true
+  xy: 2, 192
+  size: 164, 226
+  orig: 254, 265
+  offset: 45, 0
+  index: -1
+skill0/j0008
+  rotate: true
+  xy: 664, 2
+  size: 164, 228
+  orig: 254, 265
+  offset: 47, 0
+  index: -1
+skill0/j0009
+  rotate: true
+  xy: 435, 2
+  size: 165, 227
+  orig: 254, 265
+  offset: 45, 0
+  index: -1
+skill0/j0005
+  rotate: true
+  xy: 2, 2
+  size: 188, 233
+  orig: 254, 265
+  offset: 27, 8
+  index: -1
+skill0/j0001
+  rotate: true
+  xy: 237, 2
+  size: 165, 196
+  orig: 254, 265
+  offset: 56, 42
+  index: -1

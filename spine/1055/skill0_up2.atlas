@@ -1,0 +1,97 @@
+
+skill0_up2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiaotiaojuqi_00015
+  rotate: true
+  xy: 991, 2
+  size: 41, 26
+  orig: 104, 224
+  offset: 6, 198
+  index: -1
+xiaotiaojuqi_00018
+  rotate: true
+  xy: 425, 180
+  size: 59, 142
+  orig: 104, 224
+  offset: 42, 49
+  index: -1
+chilun_00027
+  rotate: false
+  xy: 483, 2
+  size: 130, 132
+  orig: 144, 144
+  offset: 9, 6
+  index: -1
+chilun_00033
+  rotate: false
+  xy: 350, 2
+  size: 131, 133
+  orig: 144, 144
+  offset: 9, 5
+  index: -1
+chilun_00031
+  rotate: true
+  xy: 750, 2
+  size: 130, 133
+  orig: 144, 144
+  offset: 9, 5
+  index: -1
+xingxing_00015
+  rotate: false
+  xy: 885, 2
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1
+chilun_00029
+  rotate: true
+  xy: 615, 2
+  size: 130, 133
+  orig: 144, 144
+  offset: 9, 5
+  index: -1
+xuanwo_00018
+  rotate: false
+  xy: 2, 2
+  size: 176, 176
+  orig: 176, 176
+  offset: 0, 0
+  index: -1
+xiaotiaojuqi_00017
+  rotate: true
+  xy: 2, 180
+  size: 83, 119
+  orig: 104, 224
+  offset: 12, 103
+  index: -1
+xiaotiaojuqi_00016
+  rotate: false
+  xy: 211, 180
+  size: 74, 71
+  orig: 104, 224
+  offset: 3, 153
+  index: -1
+xiaotiaojuqi_00020
+  rotate: true
+  xy: 123, 180
+  size: 79, 86
+  orig: 104, 224
+  offset: 17, 0
+  index: -1
+xiaotiaojuqi_00019
+  rotate: true
+  xy: 287, 180
+  size: 66, 136
+  orig: 104, 224
+  offset: 35, 4
+  index: -1
+xuanzhuan_00016
+  rotate: false
+  xy: 180, 2
+  size: 168, 172
+  orig: 176, 176
+  offset: 1, 4
+  index: -1

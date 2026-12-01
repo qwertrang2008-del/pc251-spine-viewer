@@ -1,0 +1,125 @@
+
+skill0_since_down_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/skill0/sunjian-0_0220058
+  rotate: false
+  xy: 1082, 2
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220059
+  rotate: false
+  xy: 1352, 2
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_02-10006
+  rotate: true
+  xy: 1892, 2
+  size: 190, 107
+  orig: 190, 107
+  offset: 0, 0
+  index: -1
+effects/skill0/sunjian-0_0220070
+  rotate: false
+  xy: 1352, 218
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220052
+  rotate: false
+  xy: 2, 2
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220053
+  rotate: false
+  xy: 272, 2
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220072
+  rotate: false
+  xy: 2, 434
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220055
+  rotate: false
+  xy: 542, 2
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220056
+  rotate: false
+  xy: 812, 2
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220061
+  rotate: false
+  xy: 1622, 2
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220062
+  rotate: false
+  xy: 2, 218
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220065
+  rotate: false
+  xy: 542, 218
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220064
+  rotate: false
+  xy: 272, 218
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220067
+  rotate: false
+  xy: 812, 218
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220068
+  rotate: false
+  xy: 1082, 218
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/sunjian-0_0220071
+  rotate: false
+  xy: 1622, 218
+  size: 268, 214
+  orig: 380, 214
+  offset: 112, 0
+  index: -1
+effects/skill0/0-001_08
+  rotate: true
+  xy: 1892, 218
+  size: 169, 95
+  orig: 169, 95
+  offset: 0, 0
+  index: -1

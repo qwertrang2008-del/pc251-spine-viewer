@@ -1,0 +1,34 @@
+
+since_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dicen002
+  rotate: false
+  xy: 2, 2
+  size: 256, 95
+  orig: 259, 96
+  offset: 0, 1
+  index: -1
+suduxian02
+  rotate: false
+  xy: 244, 99
+  size: 233, 6
+  orig: 240, 16
+  offset: 4, 4
+  index: -1
+skill04/guang_00006
+  rotate: false
+  xy: 260, 2
+  size: 160, 24
+  orig: 160, 34
+  offset: 0, 4
+  index: -1
+suduxian
+  rotate: false
+  xy: 2, 99
+  size: 240, 16
+  orig: 240, 16
+  offset: 0, 0
+  index: -1

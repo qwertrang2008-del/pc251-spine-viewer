@@ -1,0 +1,76 @@
+
+skill02_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/baodianqiangkou_00010
+  rotate: true
+  xy: 740, 2
+  size: 101, 171
+  orig: 136, 200
+  offset: 13, 9
+  index: -1
+skill02/baodianqiangkou_00011
+  rotate: true
+  xy: 552, 2
+  size: 106, 186
+  orig: 136, 200
+  offset: 8, 4
+  index: -1
+skill02/baodianqiangkou_00012
+  rotate: true
+  xy: 367, 2
+  size: 112, 183
+  orig: 136, 200
+  offset: 7, 11
+  index: -1
+skill02/baodianqiangkou_00013
+  rotate: false
+  xy: 252, 2
+  size: 113, 180
+  orig: 136, 200
+  offset: 6, 18
+  index: -1
+skill02/baodianqiangkou_00014
+  rotate: false
+  xy: 913, 2
+  size: 76, 80
+  orig: 136, 200
+  offset: 43, 66
+  index: -1
+skill02/kuoshan_00012
+  rotate: true
+  xy: 2, 220
+  size: 75, 225
+  orig: 136, 240
+  offset: 38, 15
+  index: -1
+skill02/xiaodian
+  rotate: true
+  xy: 991, 2
+  size: 69, 21
+  orig: 80, 24
+  offset: 5, 3
+  index: -1
+skill05/eft_00007
+  rotate: false
+  xy: 2, 2
+  size: 248, 216
+  orig: 280, 280
+  offset: 0, 8
+  index: -1
+skill02/xingxing_00010
+  rotate: true
+  xy: 229, 220
+  size: 75, 240
+  orig: 136, 240
+  offset: 35, 0
+  index: -1
+skill02/baodianqiangkou_00008
+  rotate: true
+  xy: 740, 105
+  size: 100, 151
+  orig: 136, 200
+  offset: 21, 19
+  index: -1

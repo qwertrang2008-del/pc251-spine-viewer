@@ -1,0 +1,173 @@
+
+skill3_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/skill2/buff_chibang_00000
+  rotate: true
+  xy: 116, 431
+  size: 61, 85
+  orig: 109, 95
+  offset: 2, 4
+  index: -1
+effects/skill2/juqi0009
+  rotate: false
+  xy: 848, 362
+  size: 73, 65
+  orig: 182, 251
+  offset: 46, 178
+  index: -1
+effects/skill2/baokai0002
+  rotate: false
+  xy: 2, 2
+  size: 223, 222
+  orig: 300, 300
+  offset: 43, 34
+  index: -1
+effects/skill2/juqi0008
+  rotate: true
+  xy: 902, 141
+  size: 83, 105
+  orig: 182, 251
+  offset: 52, 142
+  index: -1
+effects/skill2/cb_00000
+  rotate: true
+  xy: 639, 226
+  size: 178, 207
+  orig: 280, 280
+  offset: 0, 30
+  index: -1
+effects/skill2/baokai0003
+  rotate: false
+  xy: 227, 2
+  size: 223, 222
+  orig: 300, 300
+  offset: 43, 34
+  index: -1
+effects/skill2/baokai0001
+  rotate: false
+  xy: 237, 226
+  size: 187, 187
+  orig: 300, 300
+  offset: 61, 51
+  index: -1
+effects/skill2/xing
+  rotate: false
+  xy: 1012, 226
+  size: 9, 9
+  orig: 12, 12
+  offset: 2, 1
+  index: -1
+effects/skill2/baokai0007
+  rotate: true
+  xy: 2, 226
+  size: 203, 233
+  orig: 300, 300
+  offset: 55, 30
+  index: -1
+effects/skill2/baokai0006
+  rotate: true
+  xy: 426, 226
+  size: 185, 211
+  orig: 300, 300
+  offset: 63, 41
+  index: -1
+effects/skill2/baokai0005
+  rotate: false
+  xy: 677, 2
+  size: 223, 222
+  orig: 300, 300
+  offset: 43, 34
+  index: -1
+effects/skill2/baokai0004
+  rotate: false
+  xy: 452, 2
+  size: 223, 222
+  orig: 300, 300
+  offset: 43, 34
+  index: -1
+effects/skill2/juqi0007
+  rotate: false
+  xy: 902, 2
+  size: 120, 137
+  orig: 182, 251
+  offset: 26, 106
+  index: -1
+effects/skill2/juqi0006
+  rotate: false
+  xy: 848, 226
+  size: 138, 134
+  orig: 182, 251
+  offset: 28, 87
+  index: -1
+effects/skill2/guang1
+  rotate: false
+  xy: 988, 226
+  size: 22, 26
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+effects/skill2/juqi0002
+  rotate: false
+  xy: 2, 431
+  size: 112, 70
+  orig: 182, 251
+  offset: 36, 21
+  index: -1
+effects/skill2/juqi0001
+  rotate: false
+  xy: 203, 431
+  size: 102, 46
+  orig: 182, 251
+  offset: 39, 26
+  index: -1
+
+skill3_up_new_1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/skill2/juqi0004
+  rotate: false
+  xy: 745, 2
+  size: 145, 127
+  orig: 182, 251
+  offset: 17, 14
+  index: -1
+effects/skill2/baokai0010
+  rotate: true
+  xy: 383, 2
+  size: 163, 196
+  orig: 300, 300
+  offset: 69, 51
+  index: -1
+effects/skill2/baokai0009
+  rotate: true
+  xy: 2, 2
+  size: 170, 195
+  orig: 300, 300
+  offset: 67, 54
+  index: -1
+effects/skill2/baokai0008
+  rotate: true
+  xy: 199, 2
+  size: 167, 182
+  orig: 300, 300
+  offset: 65, 64
+  index: -1
+effects/skill2/juqi0003
+  rotate: false
+  xy: 2, 174
+  size: 136, 107
+  orig: 182, 251
+  offset: 22, 17
+  index: -1
+effects/skill2/juqi0005
+  rotate: false
+  xy: 581, 2
+  size: 162, 131
+  orig: 182, 251
+  offset: 8, 55
+  index: -1

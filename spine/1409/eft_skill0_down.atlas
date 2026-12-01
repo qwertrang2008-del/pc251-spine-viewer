@@ -1,0 +1,76 @@
+
+eft_skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/eft_skill0_down/eft_skill0_quan0007
+  rotate: false
+  xy: 694, 113
+  size: 228, 98
+  orig: 234, 103
+  offset: 2, 4
+  index: -1
+images/eft_skill0_down/eft_skill0_quan0006
+  rotate: false
+  xy: 464, 113
+  size: 228, 98
+  orig: 234, 103
+  offset: 2, 4
+  index: -1
+images/eft_skill0_down/eft_skill0_quan0005
+  rotate: false
+  xy: 234, 113
+  size: 228, 98
+  orig: 234, 103
+  offset: 2, 4
+  index: -1
+images/eft_skill0_down/eft_skill0_quan0004
+  rotate: false
+  xy: 2, 113
+  size: 230, 99
+  orig: 234, 103
+  offset: 1, 3
+  index: -1
+images/eft_skill0_down/eft_skill0_quan0003
+  rotate: false
+  xy: 660, 2
+  size: 230, 99
+  orig: 234, 103
+  offset: 1, 3
+  index: -1
+images/eft_skill0_down/eft_skill0_quan0002
+  rotate: false
+  xy: 428, 2
+  size: 230, 99
+  orig: 234, 103
+  offset: 1, 3
+  index: -1
+images/eft_skill0_down/eft_skill0_quan0001
+  rotate: false
+  xy: 196, 2
+  size: 230, 99
+  orig: 234, 103
+  offset: 1, 3
+  index: -1
+images/eft_skill0_down/eft_skill0_dilie1
+  rotate: false
+  xy: 2, 2
+  size: 192, 109
+  orig: 204, 121
+  offset: 4, 6
+  index: -1
+images/eft_skill0_down/eft_skill0_huan
+  rotate: false
+  xy: 892, 2
+  size: 120, 52
+  orig: 124, 56
+  offset: 1, 3
+  index: -1
+images/eft_skill0_down/eft_skill0_dilie
+  rotate: false
+  xy: 2, 214
+  size: 185, 94
+  orig: 185, 100
+  offset: 0, 0
+  index: -1

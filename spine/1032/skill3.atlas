@@ -1,0 +1,62 @@
+
+skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/chih_00003
+  rotate: true
+  xy: 256, 2
+  size: 105, 117
+  orig: 184, 134
+  offset: 35, 3
+  index: -1
+images/effect/skill2/suduxian_00021
+  rotate: true
+  xy: 434, 53
+  size: 75, 29
+  orig: 75, 35
+  offset: 0, 2
+  index: -1
+images/effect/skill2/guang
+  rotate: false
+  xy: 375, 2
+  size: 57, 70
+  orig: 57, 70
+  offset: 0, 0
+  index: -1
+images/effect/skill2/quan0001
+  rotate: false
+  xy: 2, 140
+  size: 120, 55
+  orig: 150, 73
+  offset: 14, 10
+  index: -1
+images/effect/skill0/ka
+  rotate: false
+  xy: 434, 2
+  size: 72, 49
+  orig: 84, 84
+  offset: 6, 18
+  index: -1
+images/effect/skill3/faz2
+  rotate: false
+  xy: 142, 2
+  size: 112, 112
+  orig: 124, 124
+  offset: 5, 7
+  index: -1
+images/effect/skill3/faz3
+  rotate: false
+  xy: 124, 140
+  size: 99, 44
+  orig: 107, 53
+  offset: 4, 4
+  index: -1
+images/effect/skill3/faz1
+  rotate: false
+  xy: 2, 2
+  size: 138, 136
+  orig: 146, 145
+  offset: 3, 9
+  index: -1

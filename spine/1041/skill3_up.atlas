@@ -1,0 +1,69 @@
+
+skill3_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03_boom/xiantiao_00014
+  rotate: true
+  xy: 2, 2
+  size: 111, 130
+  orig: 120, 180
+  offset: 1, 23
+  index: -1
+skill03_boom/huoyanqishou_00016
+  rotate: true
+  xy: 173, 2
+  size: 37, 59
+  orig: 42, 90
+  offset: 5, 17
+  index: -1
+skill03_boom/huoyanqishou_00017
+  rotate: true
+  xy: 234, 2
+  size: 37, 62
+  orig: 42, 90
+  offset: 5, 18
+  index: -1
+skill03_boom/huoyanqishou_00015
+  rotate: false
+  xy: 134, 2
+  size: 37, 57
+  orig: 42, 90
+  offset: 5, 16
+  index: -1
+skill03_boom/huoyanqishou_00014
+  rotate: true
+  xy: 355, 2
+  size: 35, 48
+  orig: 42, 90
+  offset: 7, 14
+  index: -1
+skill03_boom/huoyanqishou_00013
+  rotate: true
+  xy: 405, 2
+  size: 32, 47
+  orig: 42, 90
+  offset: 8, 12
+  index: -1
+skill03_boom/huoyanqishou_00012
+  rotate: true
+  xy: 454, 2
+  size: 27, 37
+  orig: 42, 90
+  offset: 10, 11
+  index: -1
+skill03_boom/huoyanqishou_00019
+  rotate: false
+  xy: 493, 2
+  size: 1, 1
+  orig: 42, 90
+  offset: 0, 89
+  index: -1
+skill03_boom/huoyanqishou_00018
+  rotate: true
+  xy: 298, 2
+  size: 37, 55
+  orig: 42, 90
+  offset: 5, 25
+  index: -1

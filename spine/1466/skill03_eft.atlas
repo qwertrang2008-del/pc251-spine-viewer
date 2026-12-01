@@ -1,0 +1,47 @@
+
+skill03_eft_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/eft_a_00025
+  rotate: false
+  xy: 201, 2
+  size: 196, 168
+  orig: 198, 176
+  offset: 2, 5
+  index: -1
+skill03/eft_a_00027
+  rotate: false
+  xy: 2, 2
+  size: 197, 174
+  orig: 198, 176
+  offset: 1, 1
+  index: -1
+
+skill03_eft_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/eft_a_00029
+  rotate: false
+  xy: 2, 2
+  size: 190, 165
+  orig: 198, 176
+  offset: 8, 7
+  index: -1
+skill03/eft_a_00031
+  rotate: false
+  xy: 194, 2
+  size: 155, 158
+  orig: 198, 176
+  offset: 21, 11
+  index: -1
+skill03/eft_a_00021
+  rotate: false
+  xy: 351, 2
+  size: 147, 143
+  orig: 198, 176
+  offset: 27, 20
+  index: -1

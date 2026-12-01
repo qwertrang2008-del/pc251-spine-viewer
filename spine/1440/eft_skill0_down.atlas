@@ -1,0 +1,48 @@
+
+eft_skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/diliedilie
+  rotate: false
+  xy: 187, 154
+  size: 230, 31
+  orig: 233, 32
+  offset: 0, 1
+  index: -1
+skill0/fz03_00011
+  rotate: true
+  xy: 2, 2
+  size: 150, 152
+  orig: 150, 152
+  offset: 0, 0
+  index: -1
+skill02/juqi_00005
+  rotate: true
+  xy: 286, 2
+  size: 102, 207
+  orig: 125, 250
+  offset: 12, 22
+  index: -1
+skill02/guangquan_00009
+  rotate: true
+  xy: 286, 106
+  size: 34, 117
+  orig: 75, 150
+  offset: 19, 17
+  index: -1
+skill0/xingdian
+  rotate: false
+  xy: 156, 2
+  size: 128, 125
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+skill0/kuoshan_00000003
+  rotate: false
+  xy: 2, 154
+  size: 183, 70
+  orig: 183, 70
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,82 @@
+
+skill02_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02_up/skill02_up_00015
+  rotate: true
+  xy: 2, 127
+  size: 100, 127
+  orig: 140, 140
+  offset: 18, 3
+  index: -1
+skill02_up/skill02_up_00017
+  rotate: true
+  xy: 131, 127
+  size: 97, 136
+  orig: 140, 140
+  offset: 18, 4
+  index: -1
+skill02_up/skill02_up_00011
+  rotate: false
+  xy: 2, 2
+  size: 136, 123
+  orig: 140, 140
+  offset: 1, 2
+  index: -1
+skill02_up/skill02_up_00013
+  rotate: true
+  xy: 269, 127
+  size: 96, 123
+  orig: 140, 140
+  offset: 21, 3
+  index: -1
+skill02_up/skill02_up_00019
+  rotate: true
+  xy: 267, 2
+  size: 101, 135
+  orig: 140, 140
+  offset: 18, 1
+  index: -1
+skill02_up/skill02_up_00009
+  rotate: true
+  xy: 140, 2
+  size: 115, 125
+  orig: 140, 140
+  offset: 12, 0
+  index: -1
+skill02_up/skill02_up_00023
+  rotate: true
+  xy: 394, 127
+  size: 95, 110
+  orig: 140, 140
+  offset: 18, 15
+  index: -1
+skill02_up/skill02_up_00025
+  rotate: true
+  xy: 404, 2
+  size: 96, 108
+  orig: 140, 140
+  offset: 18, 17
+  index: -1
+
+skill02_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02_up/skill02_up_00021
+  rotate: true
+  xy: 2, 2
+  size: 92, 113
+  orig: 140, 140
+  offset: 20, 14
+  index: -1
+skill02_up/skill02_up_00007
+  rotate: false
+  xy: 117, 2
+  size: 140, 90
+  orig: 140, 140
+  offset: 0, 35
+  index: -1

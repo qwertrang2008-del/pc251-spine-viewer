@@ -1,0 +1,83 @@
+
+skill04_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/cengtu_b_00017
+  rotate: false
+  xy: 663, 2
+  size: 99, 64
+  orig: 135, 105
+  offset: 28, 15
+  index: -1
+skill02/cengtu_b_00016
+  rotate: false
+  xy: 849, 2
+  size: 83, 58
+  orig: 135, 105
+  offset: 42, 15
+  index: -1
+skill02/cengtu_b_00015
+  rotate: false
+  xy: 764, 2
+  size: 83, 58
+  orig: 135, 105
+  offset: 42, 15
+  index: -1
+skill02/cengtu_b_00014
+  rotate: false
+  xy: 934, 2
+  size: 72, 53
+  orig: 135, 105
+  offset: 53, 15
+  index: -1
+skill02/cengtu_b_00013
+  rotate: true
+  xy: 934, 57
+  size: 84, 38
+  orig: 135, 105
+  offset: 39, 16
+  index: -1
+skill02/jianqi_00017
+  rotate: false
+  xy: 2, 2
+  size: 360, 280
+  orig: 360, 280
+  offset: 0, 0
+  index: -1
+skill02/cengtu_b_00019
+  rotate: false
+  xy: 364, 2
+  size: 103, 69
+  orig: 135, 105
+  offset: 19, 15
+  index: -1
+skill02/cengtu_b_00018
+  rotate: false
+  xy: 469, 2
+  size: 97, 66
+  orig: 135, 105
+  offset: 25, 15
+  index: -1
+skill02/guangheng_00017
+  rotate: false
+  xy: 2, 284
+  size: 270, 41
+  orig: 270, 41
+  offset: 0, 0
+  index: -1
+skill02/shitou_00017
+  rotate: false
+  xy: 849, 62
+  size: 31, 38
+  orig: 31, 38
+  offset: 0, 0
+  index: -1
+skill02/cengtu_b_00020
+  rotate: false
+  xy: 568, 2
+  size: 93, 66
+  orig: 135, 105
+  offset: 29, 15
+  index: -1

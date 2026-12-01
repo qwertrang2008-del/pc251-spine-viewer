@@ -1,0 +1,104 @@
+
+eft_skill3_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03_boom/kuoshankai_00015
+  rotate: false
+  xy: 2, 296
+  size: 192, 55
+  orig: 192, 90
+  offset: 0, 10
+  index: -1
+skill03_boom/skill03boom_00021
+  rotate: true
+  xy: 574, 155
+  size: 72, 131
+  orig: 180, 151
+  offset: 56, 20
+  index: -1
+skill03_boom/skill03boom_00020
+  rotate: false
+  xy: 509, 2
+  size: 176, 144
+  orig: 180, 151
+  offset: 3, 7
+  index: -1
+skill03_boom/chiji_00014
+  rotate: false
+  xy: 477, 155
+  size: 95, 77
+  orig: 120, 90
+  offset: 13, 0
+  index: -1
+skill03_boom/skill03boom_00023
+  rotate: true
+  xy: 839, 155
+  size: 65, 112
+  orig: 180, 151
+  offset: 57, 27
+  index: -1
+skill03_boom/skill03boom_00022
+  rotate: true
+  xy: 707, 155
+  size: 71, 130
+  orig: 180, 151
+  offset: 56, 21
+  index: -1
+skill03_boom/skill03boom_00018
+  rotate: false
+  xy: 687, 2
+  size: 165, 143
+  orig: 180, 151
+  offset: 8, 8
+  index: -1
+skill03_boom/skill03boom_00019
+  rotate: false
+  xy: 337, 2
+  size: 170, 144
+  orig: 180, 151
+  offset: 6, 7
+  index: -1
+skill03_boom/skill03boom_00016
+  rotate: false
+  xy: 184, 2
+  size: 151, 151
+  orig: 180, 151
+  offset: 15, 0
+  index: -1
+skill03_boom/skill03boom_00017
+  rotate: false
+  xy: 854, 2
+  size: 155, 142
+  orig: 180, 151
+  offset: 13, 9
+  index: -1
+skill03_boom/skill03boom_00014
+  rotate: false
+  xy: 2, 155
+  size: 180, 139
+  orig: 180, 151
+  offset: 0, 0
+  index: -1
+skill03_boom/skill03boom_00015
+  rotate: false
+  xy: 2, 2
+  size: 180, 151
+  orig: 180, 151
+  offset: 0, 0
+  index: -1
+skill03_boom/skill03boom_00012
+  rotate: false
+  xy: 350, 155
+  size: 125, 109
+  orig: 180, 151
+  offset: 28, 0
+  index: -1
+skill03_boom/skill03boom_00013
+  rotate: false
+  xy: 184, 155
+  size: 164, 124
+  orig: 180, 151
+  offset: 9, 0
+  index: -1

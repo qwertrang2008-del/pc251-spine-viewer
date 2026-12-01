@@ -1,0 +1,153 @@
+
+skill03_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/shuizhu_00032
+  rotate: true
+  xy: 160, 322
+  size: 112, 155
+  orig: 140, 210
+  offset: 19, 25
+  index: -1
+skill03/shuizhu_00033
+  rotate: true
+  xy: 317, 322
+  size: 111, 159
+  orig: 140, 210
+  offset: 19, 21
+  index: -1
+skill03/shuizhu_00030
+  rotate: true
+  xy: 394, 203
+  size: 116, 164
+  orig: 140, 210
+  offset: 22, 16
+  index: -1
+skill03/shuizhu_00031
+  rotate: true
+  xy: 742, 203
+  size: 113, 163
+  orig: 140, 210
+  offset: 21, 17
+  index: -1
+skill03/shuizhu_00034
+  rotate: true
+  xy: 2, 322
+  size: 113, 156
+  orig: 140, 210
+  offset: 18, 20
+  index: -1
+skill03/shuizhu_00035
+  rotate: false
+  xy: 919, 91
+  size: 55, 78
+  orig: 140, 210
+  offset: 65, 91
+  index: -1
+skill03/guangzhu_00019
+  rotate: true
+  xy: 544, 125
+  size: 60, 181
+  orig: 70, 210
+  offset: 5, 10
+  index: -1
+skill03/kuosan_00019
+  rotate: false
+  xy: 919, 2
+  size: 87, 87
+  orig: 91, 91
+  offset: 3, 1
+  index: -1
+skill03/shuizhu_00029
+  rotate: true
+  xy: 560, 203
+  size: 113, 180
+  orig: 140, 210
+  offset: 23, 14
+  index: -1
+skill03/shuizhu_00028
+  rotate: true
+  xy: 729, 2
+  size: 121, 188
+  orig: 140, 210
+  offset: 14, 7
+  index: -1
+skill03/shuizhu_00021
+  rotate: true
+  xy: 729, 125
+  size: 71, 163
+  orig: 140, 210
+  offset: 44, 0
+  index: -1
+skill03/shuizhu_00020
+  rotate: true
+  xy: 337, 126
+  size: 56, 113
+  orig: 140, 210
+  offset: 48, 3
+  index: -1
+skill03/shuizhu_00023
+  rotate: true
+  xy: 188, 203
+  size: 116, 204
+  orig: 140, 210
+  offset: 13, 0
+  index: -1
+skill03/shuizhu_00022
+  rotate: true
+  xy: 478, 322
+  size: 109, 191
+  orig: 140, 210
+  offset: 15, 1
+  index: -1
+skill03/shuizhu_00025
+  rotate: false
+  xy: 204, 2
+  size: 131, 183
+  orig: 140, 210
+  offset: 0, 4
+  index: -1
+skill03/shuizhu_00024
+  rotate: true
+  xy: 337, 2
+  size: 122, 205
+  orig: 140, 210
+  offset: 10, 1
+  index: -1
+skill03/shuizhu_00027
+  rotate: true
+  xy: 2, 203
+  size: 117, 184
+  orig: 140, 210
+  offset: 16, 9
+  index: -1
+skill03/shuizhu_00026
+  rotate: true
+  xy: 544, 2
+  size: 121, 183
+  orig: 140, 210
+  offset: 9, 7
+  index: -1
+skill03/fz_00019
+  rotate: true
+  xy: 2, 2
+  size: 199, 200
+  orig: 210, 210
+  offset: 4, 3
+  index: -1
+skill03/shuizhu_00019
+  rotate: false
+  xy: 452, 126
+  size: 35, 49
+  orig: 140, 210
+  offset: 52, 4
+  index: -1
+skill03/guang_00019
+  rotate: false
+  xy: 671, 322
+  size: 129, 79
+  orig: 140, 91
+  offset: 5, 8
+  index: -1

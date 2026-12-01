@@ -1,0 +1,160 @@
+
+skill02_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/banyue_00032
+  rotate: false
+  xy: 872, 323
+  size: 93, 61
+  orig: 234, 90
+  offset: 136, 12
+  index: -1
+skill02/banyue_00030
+  rotate: false
+  xy: 352, 323
+  size: 167, 68
+  orig: 234, 90
+  offset: 62, 12
+  index: -1
+skill02/banyue_00031
+  rotate: false
+  xy: 176, 409
+  size: 167, 64
+  orig: 234, 90
+  offset: 62, 12
+  index: -1
+skill02/guangkuosan_00025
+  rotate: false
+  xy: 2, 323
+  size: 173, 84
+  orig: 180, 90
+  offset: 6, 6
+  index: -1
+skill02/guangci_00025
+  rotate: true
+  xy: 707, 164
+  size: 121, 180
+  orig: 144, 180
+  offset: 11, 0
+  index: -1
+skill02/banyue_b00032
+  rotate: false
+  xy: 165, 164
+  size: 400, 143
+  orig: 540, 208
+  offset: 130, 27
+  index: -1
+skill02/baodian_eft_00031
+  rotate: false
+  xy: 326, 2
+  size: 160, 159
+  orig: 180, 180
+  offset: 15, 7
+  index: -1
+skill02/baodian_eft_00030
+  rotate: false
+  xy: 2, 2
+  size: 160, 160
+  orig: 180, 180
+  offset: 15, 7
+  index: -1
+skill02/baodian_eft_00033
+  rotate: true
+  xy: 889, 164
+  size: 119, 125
+  orig: 180, 180
+  offset: 56, 7
+  index: -1
+skill02/baodian_eft_00032
+  rotate: false
+  xy: 164, 2
+  size: 160, 160
+  orig: 180, 180
+  offset: 15, 7
+  index: -1
+skill02/banyue_00025
+  rotate: false
+  xy: 704, 323
+  size: 166, 65
+  orig: 234, 90
+  offset: 63, 12
+  index: -1
+skill02/banyue_00027
+  rotate: false
+  xy: 518, 409
+  size: 172, 62
+  orig: 234, 90
+  offset: 57, 12
+  index: -1
+skill02/banyue_00026
+  rotate: false
+  xy: 345, 409
+  size: 171, 63
+  orig: 234, 90
+  offset: 58, 12
+  index: -1
+skill02/banyue_00023
+  rotate: false
+  xy: 521, 323
+  size: 181, 67
+  orig: 234, 90
+  offset: 53, 13
+  index: -1
+skill02/banyue_00022
+  rotate: false
+  xy: 177, 323
+  size: 173, 70
+  orig: 234, 90
+  offset: 9, 17
+  index: -1
+skill02/banyue_00029
+  rotate: false
+  xy: 2, 409
+  size: 172, 65
+  orig: 234, 90
+  offset: 57, 12
+  index: -1
+skill02/banyue_00028
+  rotate: false
+  xy: 692, 409
+  size: 173, 61
+  orig: 234, 90
+  offset: 56, 12
+  index: -1
+skill02/baodian_eft_00028
+  rotate: false
+  xy: 2, 164
+  size: 161, 157
+  orig: 180, 180
+  offset: 15, 7
+  index: -1
+skill02/baodian_eft_00029
+  rotate: false
+  xy: 488, 2
+  size: 161, 158
+  orig: 180, 180
+  offset: 15, 7
+  index: -1
+skill02/baodian_eft_00026
+  rotate: false
+  xy: 651, 2
+  size: 162, 157
+  orig: 180, 180
+  offset: 14, 7
+  index: -1
+skill02/baodian_eft_00027
+  rotate: false
+  xy: 815, 2
+  size: 162, 157
+  orig: 180, 180
+  offset: 14, 7
+  index: -1
+skill02/baodian_eft_00025
+  rotate: false
+  xy: 567, 164
+  size: 138, 140
+  orig: 180, 180
+  offset: 38, 8
+  index: -1

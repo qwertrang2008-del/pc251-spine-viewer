@@ -1,0 +1,13 @@
+
+eft_skill3_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/faz_00000
+  rotate: true
+  xy: 2, 2
+  size: 168, 169
+  orig: 180, 179
+  offset: 8, 0
+  index: -1

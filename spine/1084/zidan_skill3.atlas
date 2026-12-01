@@ -1,0 +1,34 @@
+
+zidan_skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill3/sd30004
+  rotate: true
+  xy: 2, 115
+  size: 110, 250
+  orig: 120, 257
+  offset: 7, 3
+  index: -1
+images/effect/skill3/sd30002
+  rotate: true
+  xy: 249, 2
+  size: 110, 249
+  orig: 120, 257
+  offset: 7, 4
+  index: -1
+images/effect/skill3/sd30003
+  rotate: true
+  xy: 2, 2
+  size: 111, 245
+  orig: 120, 257
+  offset: 6, 1
+  index: -1
+images/effect/skill3/sd30001
+  rotate: false
+  xy: 254, 115
+  size: 107, 94
+  orig: 120, 257
+  offset: 8, 12
+  index: -1

@@ -1,0 +1,13 @@
+
+eft_skill0_buff_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/eft_skill0_buff0001
+  rotate: true
+  xy: 2, 2
+  size: 110, 117
+  orig: 118, 125
+  offset: 2, 6
+  index: -1

@@ -1,0 +1,13 @@
+
+1501_back_effect.png
+size: 377,119
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx2/1xk
+  rotate: false
+  xy: 2, 2
+  size: 373, 115
+  orig: 380, 128
+  offset: 6, 10
+  index: -1

@@ -1,0 +1,27 @@
+
+skill01_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/guang_00000
+  rotate: false
+  xy: 2, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+skill1/hongzadan_00000
+  rotate: false
+  xy: 104, 2
+  size: 85, 97
+  orig: 100, 100
+  offset: 11, 0
+  index: -1
+skill1/zadan_00000
+  rotate: false
+  xy: 191, 2
+  size: 70, 83
+  orig: 100, 100
+  offset: 18, 8
+  index: -1

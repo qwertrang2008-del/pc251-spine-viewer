@@ -1,0 +1,27 @@
+
+skill1_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/feiskill10001
+  rotate: false
+  xy: 159, 2
+  size: 74, 36
+  orig: 80, 38
+  offset: 2, 0
+  index: -1
+images/effects/feiskill10002
+  rotate: false
+  xy: 2, 2
+  size: 75, 38
+  orig: 80, 38
+  offset: 3, 0
+  index: -1
+images/effects/feiskill10003
+  rotate: false
+  xy: 79, 2
+  size: 78, 37
+  orig: 80, 38
+  offset: 1, 1
+  index: -1

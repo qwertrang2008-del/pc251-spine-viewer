@@ -1,0 +1,69 @@
+
+eft_skill1_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_1_00002
+  rotate: false
+  xy: 144, 2
+  size: 35, 23
+  orig: 38, 38
+  offset: 3, 8
+  index: -1
+skill1__00000
+  rotate: false
+  xy: 181, 2
+  size: 25, 20
+  orig: 26, 20
+  offset: 1, 0
+  index: -1
+skill1_1_00003
+  rotate: false
+  xy: 37, 2
+  size: 29, 28
+  orig: 38, 38
+  offset: 6, 7
+  index: -1
+skill1_1_00001
+  rotate: false
+  xy: 105, 2
+  size: 37, 27
+  orig: 38, 38
+  offset: 1, 5
+  index: -1
+skill1_1_00000
+  rotate: false
+  xy: 68, 2
+  size: 35, 27
+  orig: 38, 38
+  offset: 0, 5
+  index: -1
+skill1__00003
+  rotate: false
+  xy: 264, 2
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+skill1__00002
+  rotate: false
+  xy: 236, 2
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+skill1__00001
+  rotate: false
+  xy: 208, 2
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+skill1_1_00004
+  rotate: false
+  xy: 2, 2
+  size: 33, 33
+  orig: 38, 38
+  offset: 5, 3
+  index: -1

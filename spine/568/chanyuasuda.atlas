@@ -1,0 +1,377 @@
+
+chanyuasuda.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Man_Arm_L
+  rotate: true
+  xy: 910, 140
+  size: 43, 57
+  orig: 43, 57
+  offset: 0, 0
+  index: -1
+Man_Arm_R
+  rotate: false
+  xy: 191, 29
+  size: 41, 56
+  orig: 41, 56
+  offset: 0, 0
+  index: -1
+Man_Belt
+  rotate: false
+  xy: 382, 147
+  size: 51, 24
+  orig: 51, 24
+  offset: 0, 0
+  index: -1
+Man_Body
+  rotate: false
+  xy: 2, 2
+  size: 77, 74
+  orig: 77, 74
+  offset: 0, 0
+  index: -1
+Man_Eye_2
+  rotate: false
+  xy: 144, 2
+  size: 43, 15
+  orig: 43, 15
+  offset: 0, 0
+  index: -1
+Man_Eye_3
+  rotate: false
+  xy: 381, 129
+  size: 43, 16
+  orig: 43, 16
+  offset: 0, 0
+  index: -1
+Man_Face
+  rotate: false
+  xy: 662, 175
+  size: 81, 79
+  orig: 81, 79
+  offset: 0, 0
+  index: -1
+Man_Forearm_L
+  rotate: false
+  xy: 534, 130
+  size: 42, 37
+  orig: 42, 37
+  offset: 0, 0
+  index: -1
+Man_Forearm_R
+  rotate: false
+  xy: 324, 3
+  size: 37, 37
+  orig: 37, 37
+  offset: 0, 0
+  index: -1
+Man_Hand_L1
+  rotate: true
+  xy: 353, 166
+  size: 38, 27
+  orig: 38, 27
+  offset: 0, 0
+  index: -1
+Man_Hand_R1
+  rotate: false
+  xy: 631, 145
+  size: 31, 26
+  orig: 31, 26
+  offset: 0, 0
+  index: -1
+Man_Hand_R2
+  rotate: true
+  xy: 711, 142
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+Man_Head_Hair_A
+  rotate: false
+  xy: 745, 193
+  size: 93, 61
+  orig: 93, 61
+  offset: 0, 0
+  index: -1
+Man_Head_Hair_B
+  rotate: false
+  xy: 489, 169
+  size: 88, 85
+  orig: 88, 86
+  offset: 0, 0
+  index: -1
+Man_Head_Hat_L
+  rotate: false
+  xy: 288, 142
+  size: 63, 62
+  orig: 63, 62
+  offset: 0, 0
+  index: -1
+Man_Head_Hat_M
+  rotate: false
+  xy: 215, 97
+  size: 71, 46
+  orig: 71, 46
+  offset: 0, 0
+  index: -1
+Man_Head_Hat_R
+  rotate: true
+  xy: 969, 113
+  size: 29, 53
+  orig: 29, 53
+  offset: 0, 0
+  index: -1
+Man_Hip
+  rotate: false
+  xy: 630, 122
+  size: 48, 21
+  orig: 48, 21
+  offset: 0, 0
+  index: -1
+Man_Leg_L
+  rotate: true
+  xy: 664, 145
+  size: 28, 45
+  orig: 28, 45
+  offset: 0, 0
+  index: -1
+Man_Mouth_1
+  rotate: false
+  xy: 828, 147
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+Man_Mouth_4
+  rotate: false
+  xy: 840, 191
+  size: 80, 63
+  orig: 80, 63
+  offset: 0, 0
+  index: -1
+Man_Mouth_5
+  rotate: true
+  xy: 157, 87
+  size: 84, 56
+  orig: 84, 56
+  offset: 0, 0
+  index: -1
+Man_Mouth_6
+  rotate: false
+  xy: 745, 143
+  size: 81, 48
+  orig: 81, 71
+  offset: 0, 0
+  index: -1
+Man_Thigh_L
+  rotate: true
+  xy: 298, 2
+  size: 38, 24
+  orig: 38, 24
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: false
+  xy: 579, 150
+  size: 50, 21
+  orig: 51, 22
+  offset: 0, 0
+  index: -1
+Weapon_A
+  rotate: false
+  xy: 2, 173
+  size: 188, 81
+  orig: 188, 81
+  offset: 0, 0
+  index: -1
+Weapon_B
+  rotate: false
+  xy: 192, 231
+  size: 188, 23
+  orig: 188, 23
+  offset: 0, 0
+  index: -1
+Weapon_C
+  rotate: false
+  xy: 192, 206
+  size: 188, 23
+  orig: 188, 23
+  offset: 0, 0
+  index: -1
+Wolf_Armor_A
+  rotate: false
+  xy: 144, 19
+  size: 45, 57
+  orig: 45, 57
+  offset: 0, 0
+  index: -1
+Wolf_Armor_B1
+  rotate: false
+  xy: 579, 173
+  size: 81, 81
+  orig: 81, 81
+  offset: 0, 0
+  index: -1
+Wolf_Armor_B2
+  rotate: false
+  xy: 215, 145
+  size: 71, 59
+  orig: 71, 59
+  offset: 0, 0
+  index: -1
+Wolf_Armor_B3
+  rotate: true
+  xy: 350, 84
+  size: 41, 35
+  orig: 41, 35
+  offset: 0, 0
+  index: -1
+Wolf_Armor_C
+  rotate: false
+  xy: 234, 44
+  size: 50, 51
+  orig: 50, 51
+  offset: 0, 0
+  index: -1
+Wolf_Body
+  rotate: false
+  xy: 2, 78
+  size: 153, 93
+  orig: 153, 93
+  offset: 0, 0
+  index: -1
+Wolf_Chin
+  rotate: true
+  xy: 922, 185
+  size: 69, 78
+  orig: 69, 78
+  offset: 0, 0
+  index: -1
+Wolf_Eye_4
+  rotate: false
+  xy: 578, 131
+  size: 50, 17
+  orig: 50, 17
+  offset: 0, 0
+  index: -1
+Wolf_Eye_5
+  rotate: true
+  xy: 288, 83
+  size: 57, 60
+  orig: 57, 60
+  offset: 0, 0
+  index: -1
+Wolf_Face_B
+  rotate: false
+  xy: 382, 173
+  size: 105, 81
+  orig: 105, 81
+  offset: 0, 0
+  index: -1
+Wolf_Foot_L_A
+  rotate: true
+  xy: 353, 127
+  size: 37, 26
+  orig: 37, 26
+  offset: 0, 0
+  index: -1
+Wolf_Foot_L_B
+  rotate: true
+  xy: 268, 2
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+Wolf_Foot_R_A
+  rotate: true
+  xy: 1002, 221
+  size: 33, 20
+  orig: 33, 20
+  offset: 0, 0
+  index: -1
+Wolf_Foot_R_B
+  rotate: true
+  xy: 1002, 188
+  size: 31, 20
+  orig: 31, 20
+  offset: 0, 0
+  index: -1
+Wolf_Leg_L_A
+  rotate: true
+  xy: 234, 2
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+Wolf_Leg_L_B
+  rotate: true
+  xy: 706, 109
+  size: 31, 34
+  orig: 31, 34
+  offset: 0, 0
+  index: -1
+Wolf_Leg_R_A
+  rotate: false
+  xy: 387, 94
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+Wolf_Leg_R_B
+  rotate: false
+  xy: 680, 111
+  size: 24, 32
+  orig: 24, 32
+  offset: 0, 0
+  index: -1
+Wolf_Tail
+  rotate: true
+  xy: 81, 2
+  size: 74, 61
+  orig: 74, 61
+  offset: 0, 0
+  index: -1
+Wolf_Thigh_L_A
+  rotate: true
+  xy: 969, 144
+  size: 39, 53
+  orig: 39, 53
+  offset: 0, 0
+  index: -1
+Wolf_Thigh_L_B1
+  rotate: true
+  xy: 286, 42
+  size: 39, 51
+  orig: 39, 51
+  offset: 0, 0
+  index: -1
+Wolf_Thigh_L_B2
+  rotate: true
+  xy: 339, 45
+  size: 36, 23
+  orig: 36, 23
+  offset: 0, 0
+  index: -1
+Wolf_Thigh_R_A
+  rotate: true
+  xy: 486, 135
+  size: 32, 46
+  orig: 32, 46
+  offset: 0, 0
+  index: -1
+Wolf_Thigh_R_B1
+  rotate: true
+  xy: 435, 135
+  size: 36, 49
+  orig: 36, 49
+  offset: 0, 0
+  index: -1
+Wolf_Thigh_R_B2
+  rotate: true
+  xy: 364, 50
+  size: 32, 22
+  orig: 32, 22
+  offset: 0, 0
+  index: -1

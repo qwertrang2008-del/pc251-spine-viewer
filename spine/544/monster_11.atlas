@@ -1,0 +1,97 @@
+
+monster_11.png
+size: 213,213
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao
+  rotate: false
+  xy: 108, 7
+  size: 39, 38
+  orig: 39, 38
+  offset: 0, 0
+  index: -1
+js_0
+  rotate: false
+  xy: 114, 110
+  size: 78, 102
+  orig: 78, 102
+  offset: 0, 0
+  index: -1
+js_1
+  rotate: false
+  xy: 109, 46
+  size: 54, 63
+  orig: 54, 63
+  offset: 0, 0
+  index: -1
+js_10
+  rotate: false
+  xy: 1, 171
+  size: 112, 41
+  orig: 112, 41
+  offset: 0, 0
+  index: -1
+js_11
+  rotate: true
+  xy: 1, 1
+  size: 78, 25
+  orig: 78, 25
+  offset: 0, 0
+  index: -1
+js_12
+  rotate: true
+  xy: 78, 67
+  size: 103, 30
+  orig: 103, 30
+  offset: 0, 0
+  index: -1
+js_2
+  rotate: true
+  xy: 27, 29
+  size: 50, 43
+  orig: 50, 43
+  offset: 0, 0
+  index: -1
+js_3
+  rotate: false
+  xy: 1, 80
+  size: 76, 90
+  orig: 76, 90
+  offset: 0, 0
+  index: -1
+js_4
+  rotate: false
+  xy: 164, 48
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+js_5
+  rotate: true
+  xy: 148, 13
+  size: 32, 37
+  orig: 32, 37
+  offset: 0, 0
+  index: -1
+js_6
+  rotate: true
+  xy: 164, 77
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+js_8
+  rotate: true
+  xy: 27, 5
+  size: 23, 35
+  orig: 23, 35
+  offset: 0, 0
+  index: -1
+js_9
+  rotate: false
+  xy: 71, 23
+  size: 36, 43
+  orig: 36, 43
+  offset: 0, 0
+  index: -1

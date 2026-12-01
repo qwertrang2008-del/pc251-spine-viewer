@@ -1,0 +1,27 @@
+
+skill0_since_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/bai_00039
+  rotate: false
+  xy: 2, 2
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+skill0/liuxian2_00048
+  rotate: false
+  xy: 2, 124
+  size: 400, 79
+  orig: 400, 120
+  offset: 0, 12
+  index: -1
+skill0/shanbian_00047
+  rotate: false
+  xy: 124, 2
+  size: 120, 31
+  orig: 120, 80
+  offset: 0, 0
+  index: -1

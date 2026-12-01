@@ -1,0 +1,263 @@
+
+skill0_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/guangzhao_00055
+  rotate: false
+  xy: 277, 375
+  size: 115, 105
+  orig: 200, 200
+  offset: 43, 24
+  index: -1
+skill0/ripple_a002_0009_00000
+  rotate: false
+  xy: 2, 375
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+skill0/guangshuluoxia_00032
+  rotate: true
+  xy: 963, 375
+  size: 64, 55
+  orig: 65, 140
+  offset: 0, 85
+  index: -1
+skill0/guangshuluoxia_00043
+  rotate: true
+  xy: 609, 450
+  size: 52, 99
+  orig: 65, 140
+  offset: 10, 41
+  index: -1
+skill0/guangci_00054
+  rotate: false
+  xy: 132, 375
+  size: 143, 121
+  orig: 175, 150
+  offset: 14, 14
+  index: -1
+skill0/dajidian_00030
+  rotate: true
+  xy: 980, 198
+  size: 61, 42
+  orig: 65, 50
+  offset: 0, 3
+  index: -1
+skill0/guangshuluoxia_00042
+  rotate: true
+  xy: 710, 450
+  size: 50, 98
+  orig: 65, 140
+  offset: 11, 42
+  index: -1
+skill0/luoguang_00059
+  rotate: true
+  xy: 817, 375
+  size: 69, 144
+  orig: 75, 225
+  offset: 5, 1
+  index: -1
+skill0/luoguang_00058
+  rotate: true
+  xy: 394, 375
+  size: 75, 213
+  orig: 75, 225
+  offset: 0, 2
+  index: -1
+skill0/luoguang_00055
+  rotate: true
+  xy: 609, 375
+  size: 73, 206
+  orig: 75, 225
+  offset: 2, 3
+  index: -1
+skill0/guangshuluoxia_00041
+  rotate: true
+  xy: 394, 452
+  size: 46, 97
+  orig: 65, 140
+  offset: 13, 43
+  index: -1
+skill0/guangzhao_00069
+  rotate: false
+  xy: 400, 198
+  size: 200, 170
+  orig: 200, 200
+  offset: 0, 20
+  index: -1
+skill0/guangzhao_00068
+  rotate: false
+  xy: 204, 2
+  size: 200, 190
+  orig: 200, 200
+  offset: 0, 5
+  index: -1
+skill0/guangzhao_00067
+  rotate: false
+  xy: 608, 2
+  size: 200, 188
+  orig: 200, 200
+  offset: 0, 5
+  index: -1
+skill0/guangzhao_00066
+  rotate: false
+  xy: 2, 2
+  size: 200, 194
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+skill0/guangzhao_00065
+  rotate: false
+  xy: 406, 2
+  size: 200, 188
+  orig: 200, 200
+  offset: 0, 2
+  index: -1
+skill0/guangzhao_00064
+  rotate: false
+  xy: 810, 2
+  size: 200, 181
+  orig: 200, 200
+  offset: 0, 5
+  index: -1
+skill0/guangzhao_00063
+  rotate: false
+  xy: 2, 198
+  size: 199, 175
+  orig: 200, 200
+  offset: 1, 7
+  index: -1
+skill0/guangzhao_00062
+  rotate: false
+  xy: 203, 198
+  size: 195, 171
+  orig: 200, 200
+  offset: 5, 7
+  index: -1
+skill0/guangzhao_00061
+  rotate: false
+  xy: 602, 198
+  size: 190, 166
+  orig: 200, 200
+  offset: 7, 8
+  index: -1
+skill0/guangzhao_00060
+  rotate: false
+  xy: 794, 198
+  size: 184, 161
+  orig: 200, 200
+  offset: 10, 8
+  index: -1
+skill0/guangquan_00030
+  rotate: false
+  xy: 817, 446
+  size: 125, 57
+  orig: 125, 75
+  offset: 0, 4
+  index: -1
+
+skill0_eft_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/luoguang_00054
+  rotate: true
+  xy: 123, 163
+  size: 63, 131
+  orig: 75, 225
+  offset: 5, 82
+  index: -1
+skill0/guangshuluoxia_00036
+  rotate: true
+  xy: 256, 163
+  size: 62, 134
+  orig: 65, 140
+  offset: 3, 6
+  index: -1
+skill0/guangshuluoxia_00035
+  rotate: true
+  xy: 2, 163
+  size: 64, 119
+  orig: 65, 140
+  offset: 0, 21
+  index: -1
+skill0/guangzhao_00058
+  rotate: false
+  xy: 181, 2
+  size: 170, 153
+  orig: 200, 200
+  offset: 17, 8
+  index: -1
+skill0/guangzhao_00059
+  rotate: false
+  xy: 2, 2
+  size: 177, 159
+  orig: 200, 200
+  offset: 14, 6
+  index: -1
+skill0/luoguang_00060
+  rotate: false
+  xy: 421, 2
+  size: 62, 104
+  orig: 75, 225
+  offset: 8, 0
+  index: -1
+skill0/luoguang_00053
+  rotate: false
+  xy: 353, 2
+  size: 66, 115
+  orig: 75, 225
+  offset: 4, 109
+  index: -1
+
+skill0_eft_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/guangzhao_00056
+  rotate: false
+  xy: 170, 2
+  size: 160, 140
+  orig: 200, 200
+  offset: 23, 11
+  index: -1
+skill0/guangzhao_00057
+  rotate: false
+  xy: 2, 2
+  size: 166, 146
+  orig: 200, 200
+  offset: 19, 10
+  index: -1
+skill0/guangshuluoxia_00039
+  rotate: false
+  xy: 393, 2
+  size: 58, 129
+  orig: 65, 140
+  offset: 3, 11
+  index: -1
+skill0/guangshuluoxia_00038
+  rotate: true
+  xy: 2, 150
+  size: 57, 140
+  orig: 65, 140
+  offset: 4, 0
+  index: -1
+skill0/guangshuluoxia_00037
+  rotate: false
+  xy: 332, 2
+  size: 59, 140
+  orig: 65, 140
+  offset: 5, 0
+  index: -1
+skill0/guangshuluoxia_00040
+  rotate: false
+  xy: 453, 2
+  size: 56, 128
+  orig: 65, 140
+  offset: 3, 12
+  index: -1

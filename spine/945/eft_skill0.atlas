@@ -1,0 +1,160 @@
+
+eft_skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0_bing1_00000
+  rotate: false
+  xy: 520, 274
+  size: 62, 31
+  orig: 84, 48
+  offset: 7, 14
+  index: -1
+skill0_bing1_00001
+  rotate: true
+  xy: 475, 132
+  size: 58, 28
+  orig: 84, 48
+  offset: 9, 17
+  index: -1
+skill0_bing1_00002
+  rotate: false
+  xy: 621, 338
+  size: 61, 33
+  orig: 84, 48
+  offset: 6, 15
+  index: -1
+eft_skill0_HCHC_06
+  rotate: true
+  xy: 769, 217
+  size: 76, 39
+  orig: 180, 54
+  offset: 103, 2
+  index: -1
+eft_skill0_HCHC_05
+  rotate: true
+  xy: 823, 187
+  size: 90, 43
+  orig: 180, 54
+  offset: 86, 0
+  index: -1
+eft_skill0_HCHC_04
+  rotate: true
+  xy: 823, 95
+  size: 90, 44
+  orig: 180, 54
+  offset: 77, 2
+  index: -1
+baodian
+  rotate: true
+  xy: 2, 2
+  size: 380, 386
+  orig: 398, 398
+  offset: 18, 12
+  index: -1
+skill2_quan_00000
+  rotate: false
+  xy: 520, 2
+  size: 99, 98
+  orig: 100, 100
+  offset: 1, 1
+  index: -1
+skill0_sb3
+  rotate: false
+  xy: 711, 240
+  size: 35, 47
+  orig: 43, 54
+  offset: 1, 6
+  index: -1
+skill0_sb2
+  rotate: false
+  xy: 711, 289
+  size: 33, 44
+  orig: 40, 51
+  offset: 1, 6
+  index: -1
+skill0_sb1
+  rotate: false
+  xy: 748, 240
+  size: 18, 44
+  orig: 23, 50
+  offset: 0, 5
+  index: -1
+skill2_bingmian1
+  rotate: false
+  xy: 213, 384
+  size: 396, 59
+  orig: 398, 75
+  offset: 2, 0
+  index: -1
+skill0_bing2_00002
+  rotate: false
+  xy: 769, 95
+  size: 52, 120
+  orig: 77, 169
+  offset: 5, 49
+  index: -1
+skill0_bing2_00001
+  rotate: false
+  xy: 711, 95
+  size: 56, 143
+  orig: 77, 169
+  offset: 5, 22
+  index: -1
+skill0_bing2_00000
+  rotate: false
+  xy: 871, 75
+  size: 59, 151
+  orig: 77, 169
+  offset: 4, 14
+  index: -1
+skill0_star_00000
+  rotate: false
+  xy: 390, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+skill0_bing4_00000
+  rotate: false
+  xy: 520, 102
+  size: 85, 170
+  orig: 109, 195
+  offset: 8, 14
+  index: -1
+skill0_bing4_00002
+  rotate: true
+  xy: 871, 2
+  size: 71, 148
+  orig: 109, 195
+  offset: 17, 37
+  index: -1
+skill0_bing3_00002
+  rotate: true
+  xy: 2, 384
+  size: 80, 209
+  orig: 128, 297
+  offset: 21, 51
+  index: -1
+skill0_bing3_00000
+  rotate: true
+  xy: 621, 2
+  size: 91, 248
+  orig: 128, 297
+  offset: 14, 32
+  index: -1
+skill0_bing3_00001
+  rotate: false
+  xy: 621, 95
+  size: 88, 241
+  orig: 128, 297
+  offset: 16, 39
+  index: -1
+skill0_bing4_00001
+  rotate: false
+  xy: 390, 132
+  size: 83, 166
+  orig: 109, 195
+  offset: 10, 19
+  index: -1

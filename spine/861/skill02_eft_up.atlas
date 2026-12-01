@@ -1,0 +1,89 @@
+
+skill02_eft_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/huidao_skill02_00048
+  rotate: false
+  xy: 152, 119
+  size: 142, 108
+  orig: 180, 130
+  offset: 25, 6
+  index: -1
+skill02/huidao_skill02_00046
+  rotate: false
+  xy: 2, 119
+  size: 148, 110
+  orig: 180, 130
+  offset: 25, 10
+  index: -1
+skill02/huidao_skill02_00044
+  rotate: false
+  xy: 296, 119
+  size: 145, 103
+  orig: 180, 130
+  offset: 18, 16
+  index: -1
+skill02/huidao_skill02_00050
+  rotate: false
+  xy: 150, 2
+  size: 141, 113
+  orig: 180, 130
+  offset: 26, 2
+  index: -1
+skill02/huidao_skill02_00051
+  rotate: false
+  xy: 2, 2
+  size: 146, 115
+  orig: 180, 130
+  offset: 26, 2
+  index: -1
+skill02/huidao_skill02_00052
+  rotate: false
+  xy: 293, 2
+  size: 134, 113
+  orig: 180, 130
+  offset: 40, 4
+  index: -1
+skill02/huidao_skill02_00040
+  rotate: true
+  xy: 429, 2
+  size: 96, 74
+  orig: 180, 130
+  offset: 0, 48
+  index: -1
+
+skill02_eft_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/huidao_skill02_00054
+  rotate: true
+  xy: 2, 2
+  size: 103, 104
+  orig: 180, 130
+  offset: 77, 5
+  index: -1
+skill02/huidao_skill02_00055
+  rotate: true
+  xy: 108, 2
+  size: 103, 104
+  orig: 180, 130
+  offset: 77, 5
+  index: -1
+skill02/huidao_skill02_00042
+  rotate: false
+  xy: 360, 2
+  size: 139, 70
+  orig: 180, 130
+  offset: 12, 53
+  index: -1
+skill02/huidao_skill02_00041
+  rotate: false
+  xy: 214, 2
+  size: 144, 77
+  orig: 180, 130
+  offset: 0, 46
+  index: -1

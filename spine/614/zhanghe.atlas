@@ -1,0 +1,272 @@
+
+zhanghe.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Arm_L
+  rotate: false
+  xy: 328, 124
+  size: 63, 77
+  orig: 63, 77
+  offset: 0, 0
+  index: -1
+Arm_R
+  rotate: false
+  xy: 512, 97
+  size: 46, 49
+  orig: 46, 49
+  offset: 0, 0
+  index: -1
+Belt
+  rotate: false
+  xy: 266, 93
+  size: 58, 21
+  orig: 58, 21
+  offset: 0, 0
+  index: -1
+Belt_L
+  rotate: true
+  xy: 746, 122
+  size: 31, 29
+  orig: 31, 29
+  offset: 0, 0
+  index: -1
+Belt_R
+  rotate: false
+  xy: 811, 123
+  size: 31, 20
+  orig: 31, 20
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 871, 167
+  size: 87, 95
+  orig: 87, 95
+  offset: 0, 0
+  index: -1
+Body_Cloth_A
+  rotate: true
+  xy: 2, 29
+  size: 56, 87
+  orig: 56, 87
+  offset: 0, 0
+  index: -1
+Body_Cloth_B
+  rotate: false
+  xy: 235, 33
+  size: 40, 52
+  orig: 40, 52
+  offset: 0, 0
+  index: -1
+Foot_L
+  rotate: false
+  xy: 42, 2
+  size: 33, 25
+  orig: 33, 25
+  offset: 0, 0
+  index: -1
+Foot_R
+  rotate: false
+  xy: 2, 2
+  size: 38, 25
+  orig: 38, 25
+  offset: 0, 0
+  index: -1
+Forearm_L
+  rotate: false
+  xy: 91, 27
+  size: 80, 58
+  orig: 80, 58
+  offset: 0, 0
+  index: -1
+Forearm_R
+  rotate: false
+  xy: 560, 111
+  size: 47, 49
+  orig: 47, 49
+  offset: 0, 0
+  index: -1
+Hand_L
+  rotate: false
+  xy: 517, 148
+  size: 34, 32
+  orig: 34, 32
+  offset: 0, 0
+  index: -1
+Hand_R
+  rotate: true
+  xy: 517, 182
+  size: 36, 34
+  orig: 36, 34
+  offset: 0, 0
+  index: -1
+Hand_R2
+  rotate: false
+  xy: 667, 113
+  size: 43, 40
+  orig: 43, 40
+  offset: 0, 0
+  index: -1
+Hand_R_Up
+  rotate: false
+  xy: 235, 2
+  size: 36, 29
+  orig: 36, 29
+  offset: 0, 0
+  index: -1
+Head_Ear
+  rotate: true
+  xy: 393, 104
+  size: 48, 60
+  orig: 48, 60
+  offset: 0, 0
+  index: -1
+Head_Eye_1
+  rotate: false
+  xy: 968, 145
+  size: 53, 53
+  orig: 53, 53
+  offset: 0, 0
+  index: -1
+Head_Eye_4
+  rotate: false
+  xy: 460, 154
+  size: 55, 64
+  orig: 55, 64
+  offset: 0, 0
+  index: -1
+Head_Eye_5
+  rotate: false
+  xy: 393, 154
+  size: 65, 64
+  orig: 65, 64
+  offset: 0, 0
+  index: -1
+Head_Eye_6
+  rotate: false
+  xy: 968, 200
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1
+Head_Eye_7
+  rotate: false
+  xy: 455, 101
+  size: 55, 51
+  orig: 55, 51
+  offset: 0, 0
+  index: -1
+Head_Face
+  rotate: true
+  xy: 199, 116
+  size: 85, 127
+  orig: 85, 127
+  offset: 0, 0
+  index: -1
+Head_Hat_A
+  rotate: false
+  xy: 776, 162
+  size: 93, 92
+  orig: 93, 92
+  offset: 0, 0
+  index: -1
+Head_Hat_A_Down
+  rotate: false
+  xy: 553, 162
+  size: 118, 92
+  orig: 118, 92
+  offset: 0, 0
+  index: -1
+Head_Hat_B
+  rotate: false
+  xy: 2, 87
+  size: 195, 114
+  orig: 195, 114
+  offset: 0, 0
+  index: -1
+Head_Tooth_L
+  rotate: true
+  xy: 811, 145
+  size: 15, 40
+  orig: 15, 40
+  offset: 0, 0
+  index: -1
+Head_Tooth_R
+  rotate: true
+  xy: 273, 2
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+Leg_L
+  rotate: false
+  xy: 712, 123
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+Leg_R
+  rotate: false
+  xy: 777, 130
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+Necklace
+  rotate: true
+  xy: 173, 27
+  size: 58, 60
+  orig: 58, 60
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: false
+  xy: 199, 87
+  size: 65, 27
+  orig: 66, 28
+  offset: 0, 0
+  index: -1
+Sword
+  rotate: true
+  xy: 374, 220
+  size: 34, 177
+  orig: 34, 177
+  offset: 0, 0
+  index: -1
+SwordBage
+  rotate: true
+  xy: 673, 155
+  size: 99, 101
+  orig: 99, 101
+  offset: 0, 0
+  index: -1
+Thigh_L
+  rotate: false
+  xy: 609, 113
+  size: 38, 47
+  orig: 38, 47
+  offset: 0, 0
+  index: -1
+Thigh_R
+  rotate: false
+  xy: 277, 49
+  size: 42, 42
+  orig: 42, 42
+  offset: 0, 0
+  index: -1
+Weapon
+  rotate: false
+  xy: 2, 203
+  size: 370, 51
+  orig: 370, 51
+  offset: 0, 0
+  index: -1
+zhayan
+  rotate: true
+  xy: 649, 116
+  size: 44, 16
+  orig: 44, 16
+  offset: 0, 0
+  index: -1

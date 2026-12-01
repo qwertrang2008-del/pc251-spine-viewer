@@ -1,0 +1,13 @@
+
+since_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/liuguang_00042
+  rotate: true
+  xy: 2, 2
+  size: 108, 110
+  orig: 113, 113
+  offset: 0, 1
+  index: -1

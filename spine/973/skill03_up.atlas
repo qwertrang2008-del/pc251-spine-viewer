@@ -1,0 +1,110 @@
+
+skill03_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/xuli_00002
+  rotate: false
+  xy: 415, 80
+  size: 63, 71
+  orig: 180, 120
+  offset: 20, 23
+  index: -1
+skill03/xuli_00003
+  rotate: false
+  xy: 415, 2
+  size: 91, 76
+  orig: 180, 120
+  offset: 20, 24
+  index: -1
+skill03/xuli_00004
+  rotate: false
+  xy: 2, 173
+  size: 117, 75
+  orig: 180, 120
+  offset: 22, 26
+  index: -1
+skill03/xuli_00005
+  rotate: false
+  xy: 293, 173
+  size: 119, 62
+  orig: 180, 120
+  offset: 32, 44
+  index: -1
+skill03/xuli_00007
+  rotate: false
+  xy: 414, 173
+  size: 73, 51
+  orig: 180, 120
+  offset: 79, 58
+  index: -1
+skill03/suduxian_00001
+  rotate: false
+  xy: 121, 173
+  size: 170, 67
+  orig: 180, 120
+  offset: 10, 25
+  index: -1
+skill03/ying_00010
+  rotate: false
+  xy: 173, 2
+  size: 240, 148
+  orig: 240, 148
+  offset: 0, 0
+  index: -1
+skill03/fazhen_00001
+  rotate: false
+  xy: 2, 2
+  size: 169, 169
+  orig: 169, 169
+  offset: 0, 0
+  index: -1
+
+skill03_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/xuli_00001
+  rotate: true
+  xy: 431, 2
+  size: 41, 51
+  orig: 180, 120
+  offset: 22, 25
+  index: -1
+skill03/xuli_00006
+  rotate: false
+  xy: 2, 2
+  size: 100, 52
+  orig: 180, 120
+  offset: 52, 56
+  index: -1
+skill03/penjian
+  rotate: true
+  xy: 2, 56
+  size: 33, 107
+  orig: 34, 107
+  offset: 1, 0
+  index: -1
+skill03/xuli_00008
+  rotate: false
+  xy: 385, 2
+  size: 44, 46
+  orig: 180, 120
+  offset: 107, 61
+  index: -1
+skill03/effect_00000
+  rotate: false
+  xy: 286, 2
+  size: 97, 47
+  orig: 102, 77
+  offset: 5, 16
+  index: -1
+skill02/guangdian_00001
+  rotate: false
+  xy: 104, 2
+  size: 180, 51
+  orig: 180, 60
+  offset: 0, 1
+  index: -1

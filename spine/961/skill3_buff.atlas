@@ -1,0 +1,153 @@
+
+skill3_buff_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/zhao_00003
+  rotate: false
+  xy: 163, 152
+  size: 152, 145
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00002
+  rotate: false
+  xy: 883, 302
+  size: 141, 120
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00001
+  rotate: true
+  xy: 904, 152
+  size: 133, 94
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00000
+  rotate: true
+  xy: 954, 2
+  size: 125, 68
+  orig: 300, 307
+  offset: 71, 58
+  index: -1
+skill3/zhao_00007
+  rotate: false
+  xy: 311, 2
+  size: 158, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00006
+  rotate: false
+  xy: 153, 2
+  size: 156, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00005
+  rotate: false
+  xy: 2, 2
+  size: 149, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00004
+  rotate: true
+  xy: 317, 152
+  size: 145, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00009
+  rotate: false
+  xy: 632, 2
+  size: 159, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00008
+  rotate: false
+  xy: 471, 2
+  size: 159, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00010
+  rotate: false
+  xy: 793, 2
+  size: 159, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/zhao_00011
+  rotate: false
+  xy: 2, 152
+  size: 159, 148
+  orig: 300, 307
+  offset: 70, 57
+  index: -1
+skill3/sao_00008
+  rotate: false
+  xy: 736, 302
+  size: 145, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00005
+  rotate: false
+  xy: 295, 302
+  size: 145, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00004
+  rotate: false
+  xy: 148, 302
+  size: 145, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00007
+  rotate: false
+  xy: 589, 302
+  size: 145, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00006
+  rotate: false
+  xy: 442, 302
+  size: 145, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00001
+  rotate: false
+  xy: 613, 152
+  size: 143, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00000
+  rotate: false
+  xy: 467, 152
+  size: 144, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00003
+  rotate: false
+  xy: 2, 302
+  size: 144, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1
+skill3/sao_00002
+  rotate: false
+  xy: 758, 152
+  size: 144, 138
+  orig: 300, 307
+  offset: 76, 63
+  index: -1

@@ -1,0 +1,237 @@
+
+skill0_buff_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sanyaoshui_00086
+  rotate: false
+  xy: 482, 51
+  size: 28, 36
+  orig: 40, 75
+  offset: 8, 33
+  index: -1
+skill3_yaoping_00018
+  rotate: true
+  xy: 2, 2
+  size: 47, 51
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00010
+  rotate: true
+  xy: 394, 2
+  size: 43, 58
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00012
+  rotate: true
+  xy: 454, 2
+  size: 43, 52
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00014
+  rotate: true
+  xy: 2, 51
+  size: 43, 53
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00016
+  rotate: true
+  xy: 57, 51
+  size: 43, 55
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00020
+  rotate: false
+  xy: 114, 51
+  size: 51, 43
+  orig: 65, 65
+  offset: 8, 8
+  index: -1
+skill3_yaoping_00022
+  rotate: false
+  xy: 167, 51
+  size: 51, 43
+  orig: 65, 65
+  offset: 7, 7
+  index: -1
+skill3_yaoping_00024
+  rotate: false
+  xy: 55, 2
+  size: 51, 44
+  orig: 65, 65
+  offset: 6, 7
+  index: -1
+skill3_yaoping_00026
+  rotate: false
+  xy: 220, 51
+  size: 52, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+skill3_yaoping_00028
+  rotate: false
+  xy: 274, 51
+  size: 53, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+sanyaoshui_00085
+  rotate: false
+  xy: 487, 96
+  size: 25, 26
+  orig: 40, 75
+  offset: 8, 43
+  index: -1
+sanyaoshui_00087
+  rotate: true
+  xy: 2, 141
+  size: 31, 46
+  orig: 40, 75
+  offset: 8, 23
+  index: -1
+sanyaoshui_00091
+  rotate: true
+  xy: 276, 96
+  size: 33, 54
+  orig: 40, 75
+  offset: 6, 13
+  index: -1
+sanyaoshui_00089
+  rotate: true
+  xy: 104, 141
+  size: 31, 56
+  orig: 40, 75
+  offset: 8, 13
+  index: -1
+sanyaoshui_00088
+  rotate: true
+  xy: 50, 141
+  size: 31, 52
+  orig: 40, 75
+  offset: 8, 16
+  index: -1
+skill3_yaoping_00008
+  rotate: true
+  xy: 334, 2
+  size: 43, 58
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00042
+  rotate: false
+  xy: 167, 96
+  size: 56, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+skill3_yaoping_00040
+  rotate: false
+  xy: 110, 96
+  size: 55, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+skill3_yaoping_00002
+  rotate: true
+  xy: 164, 2
+  size: 43, 53
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00000
+  rotate: true
+  xy: 108, 2
+  size: 43, 54
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00006
+  rotate: true
+  xy: 276, 2
+  size: 43, 56
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00004
+  rotate: true
+  xy: 219, 2
+  size: 43, 55
+  orig: 65, 65
+  offset: 8, 7
+  index: -1
+skill3_yaoping_00036
+  rotate: false
+  xy: 2, 96
+  size: 51, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+skill3_yaoping_00034
+  rotate: false
+  xy: 431, 51
+  size: 49, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+skill3_yaoping_00032
+  rotate: false
+  xy: 382, 51
+  size: 47, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+skill3_yaoping_00030
+  rotate: false
+  xy: 329, 51
+  size: 51, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+skill3_yaoping_00038
+  rotate: false
+  xy: 55, 96
+  size: 53, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+sanyaoshui_00092
+  rotate: true
+  xy: 432, 96
+  size: 32, 53
+  orig: 40, 75
+  offset: 7, 13
+  index: -1
+sanyaoshui_00093
+  rotate: true
+  xy: 162, 141
+  size: 30, 49
+  orig: 40, 75
+  offset: 7, 13
+  index: -1
+sanyaoshui_00090
+  rotate: true
+  xy: 375, 96
+  size: 32, 55
+  orig: 40, 75
+  offset: 7, 13
+  index: -1
+skill3_yaoping_00044
+  rotate: false
+  xy: 225, 96
+  size: 49, 43
+  orig: 65, 65
+  offset: 6, 8
+  index: -1
+sanyaoshui_00094
+  rotate: true
+  xy: 332, 96
+  size: 33, 41
+  orig: 40, 75
+  offset: 5, 13
+  index: -1

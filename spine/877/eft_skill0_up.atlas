@@ -1,0 +1,256 @@
+
+eft_skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/shi0004
+  rotate: false
+  xy: 538, 338
+  size: 196, 143
+  orig: 196, 143
+  offset: 0, 0
+  index: -1
+effect/shi0003
+  rotate: false
+  xy: 736, 338
+  size: 195, 139
+  orig: 196, 143
+  offset: 0, 0
+  index: -1
+effect/san_0003
+  rotate: true
+  xy: 933, 338
+  size: 123, 81
+  orig: 143, 102
+  offset: 6, 11
+  index: -1
+effect/san_0006
+  rotate: true
+  xy: 891, 2
+  size: 136, 96
+  orig: 143, 102
+  offset: 2, 4
+  index: -1
+effect/san_0007
+  rotate: true
+  xy: 893, 172
+  size: 136, 96
+  orig: 143, 102
+  offset: 2, 4
+  index: -1
+effect/skill0/qi_00014
+  rotate: true
+  xy: 712, 172
+  size: 161, 179
+  orig: 210, 180
+  offset: 25, 0
+  index: -1
+effect/skill0/qi_00010
+  rotate: true
+  xy: 536, 172
+  size: 161, 174
+  orig: 210, 180
+  offset: 28, 0
+  index: -1
+effect/skill0/qi_00011
+  rotate: true
+  xy: 2, 172
+  size: 164, 175
+  orig: 210, 180
+  offset: 27, 0
+  index: -1
+effect/skill0/qi_00012
+  rotate: true
+  xy: 537, 2
+  size: 167, 175
+  orig: 210, 180
+  offset: 25, 0
+  index: -1
+effect/skill0/qi_00013
+  rotate: true
+  xy: 181, 2
+  size: 168, 177
+  orig: 210, 180
+  offset: 24, 0
+  index: -1
+effect/line_0
+  rotate: true
+  xy: 989, 2
+  size: 83, 22
+  orig: 83, 22
+  offset: 0, 0
+  index: -1
+effect/skill0/qi_00003
+  rotate: true
+  xy: 714, 2
+  size: 164, 175
+  orig: 210, 180
+  offset: 27, 0
+  index: -1
+effect/skill0/qi_00002
+  rotate: true
+  xy: 360, 172
+  size: 161, 174
+  orig: 210, 180
+  offset: 28, 0
+  index: -1
+effect/skill0/qi_00001
+  rotate: true
+  xy: 2, 338
+  size: 160, 172
+  orig: 210, 180
+  offset: 29, 0
+  index: -1
+effect/skill0/qi_00000
+  rotate: true
+  xy: 176, 338
+  size: 158, 179
+  orig: 210, 180
+  offset: 30, 0
+  index: -1
+effect/skill0/qi_00007
+  rotate: true
+  xy: 357, 338
+  size: 154, 179
+  orig: 210, 180
+  offset: 33, 0
+  index: -1
+effect/skill0/qi_00006
+  rotate: true
+  xy: 179, 172
+  size: 162, 179
+  orig: 210, 180
+  offset: 24, 0
+  index: -1
+effect/skill0/qi_00005
+  rotate: true
+  xy: 2, 2
+  size: 168, 177
+  orig: 210, 180
+  offset: 24, 0
+  index: -1
+effect/skill0/qi_00004
+  rotate: true
+  xy: 360, 2
+  size: 167, 175
+  orig: 210, 180
+  offset: 25, 0
+  index: -1
+
+eft_skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/line_3
+  rotate: false
+  xy: 242, 130
+  size: 113, 67
+  orig: 113, 67
+  offset: 0, 0
+  index: -1
+effect/shi0002
+  rotate: false
+  xy: 2, 2
+  size: 183, 126
+  orig: 196, 143
+  offset: 4, 0
+  index: -1
+effect/shi0001
+  rotate: false
+  xy: 187, 2
+  size: 167, 101
+  orig: 196, 143
+  offset: 10, 2
+  index: -1
+effect/line_8
+  rotate: false
+  xy: 472, 175
+  size: 37, 36
+  orig: 38, 37
+  offset: 1, 1
+  index: -1
+effect/san_0002
+  rotate: false
+  xy: 138, 130
+  size: 102, 69
+  orig: 143, 102
+  offset: 19, 19
+  index: -1
+effect/q
+  rotate: true
+  xy: 472, 130
+  size: 43, 37
+  orig: 43, 37
+  offset: 0, 0
+  index: -1
+effect/san_0004
+  rotate: false
+  xy: 356, 2
+  size: 133, 94
+  orig: 143, 102
+  offset: 4, 5
+  index: -1
+effect/san_0005
+  rotate: false
+  xy: 2, 130
+  size: 134, 94
+  orig: 143, 102
+  offset: 3, 5
+  index: -1
+effect/line_2
+  rotate: false
+  xy: 357, 130
+  size: 113, 65
+  orig: 113, 65
+  offset: 0, 0
+  index: -1
+
+eft_skill0_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/san_0001
+  rotate: false
+  xy: 2, 69
+  size: 78, 51
+  orig: 143, 102
+  offset: 26, 20
+  index: -1
+effect/line_1
+  rotate: false
+  xy: 287, 2
+  size: 115, 56
+  orig: 115, 56
+  offset: 0, 0
+  index: -1
+effect/line_4
+  rotate: false
+  xy: 2, 2
+  size: 107, 65
+  orig: 107, 65
+  offset: 0, 0
+  index: -1
+effect/line_5
+  rotate: false
+  xy: 111, 2
+  size: 86, 63
+  orig: 87, 64
+  offset: 0, 1
+  index: -1
+effect/line_6
+  rotate: false
+  xy: 199, 2
+  size: 86, 62
+  orig: 86, 62
+  offset: 0, 0
+  index: -1
+effect/line_7
+  rotate: false
+  xy: 404, 2
+  size: 62, 54
+  orig: 63, 55
+  offset: 1, 1
+  index: -1

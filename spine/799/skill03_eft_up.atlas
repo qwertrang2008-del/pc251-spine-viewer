@@ -1,0 +1,131 @@
+
+skill03_eft_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/eft_skill03_00026
+  rotate: true
+  xy: 439, 99
+  size: 33, 71
+  orig: 180, 150
+  offset: 76, 79
+  index: -1
+skill03/dianhub_00013
+  rotate: true
+  xy: 328, 154
+  size: 90, 98
+  orig: 156, 108
+  offset: 20, 0
+  index: -1
+skill03/dianhub_00012
+  rotate: false
+  xy: 428, 154
+  size: 65, 85
+  orig: 156, 108
+  offset: 41, 14
+  index: -1
+skill03/dianhub_00010
+  rotate: false
+  xy: 106, 154
+  size: 116, 94
+  orig: 156, 108
+  offset: 12, 14
+  index: -1
+skill03/dianhub_00016
+  rotate: false
+  xy: 439, 2
+  size: 73, 95
+  orig: 156, 108
+  offset: 37, 0
+  index: -1
+skill03/dianhub_00015
+  rotate: true
+  xy: 224, 154
+  size: 94, 102
+  orig: 156, 108
+  offset: 25, 0
+  index: -1
+skill03/dianhub_00014
+  rotate: false
+  xy: 2, 154
+  size: 102, 98
+  orig: 156, 108
+  offset: 25, 0
+  index: -1
+skill03/eft_skill03_00029
+  rotate: false
+  xy: 2, 2
+  size: 169, 150
+  orig: 180, 150
+  offset: 8, 0
+  index: -1
+skill03/eft_skill03_00028
+  rotate: false
+  xy: 173, 2
+  size: 139, 150
+  orig: 180, 150
+  offset: 25, 0
+  index: -1
+skill03/eft_skill03_00030
+  rotate: false
+  xy: 314, 2
+  size: 123, 136
+  orig: 180, 150
+  offset: 41, 14
+  index: -1
+
+skill03_eft_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/dianhub_00011
+  rotate: false
+  xy: 267, 2
+  size: 96, 89
+  orig: 156, 108
+  offset: 34, 10
+  index: -1
+skill03/diandian
+  rotate: true
+  xy: 365, 89
+  size: 20, 48
+  orig: 20, 48
+  offset: 0, 0
+  index: -1
+skill03/liandian_00028
+  rotate: false
+  xy: 2, 111
+  size: 76, 54
+  orig: 90, 90
+  offset: 8, 24
+  index: -1
+skill03/dianhub_00007
+  rotate: false
+  xy: 142, 2
+  size: 123, 103
+  orig: 156, 108
+  offset: 30, 5
+  index: -1
+skill03/eft_skill03_00027
+  rotate: true
+  xy: 80, 111
+  size: 34, 107
+  orig: 180, 150
+  offset: 75, 43
+  index: -1
+skill03/dianhub_00008
+  rotate: false
+  xy: 365, 2
+  size: 126, 85
+  orig: 156, 108
+  offset: 14, 18
+  index: -1
+skill03/dianhub_00009
+  rotate: false
+  xy: 2, 2
+  size: 138, 107
+  orig: 156, 108
+  offset: 0, 1
+  index: -1

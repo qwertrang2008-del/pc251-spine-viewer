@@ -1,0 +1,194 @@
+
+skill0_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/xingxing_00006
+  rotate: false
+  xy: 641, 388
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+skill03/baozha_00006
+  rotate: false
+  xy: 414, 388
+  size: 110, 112
+  orig: 187, 222
+  offset: 46, 46
+  index: -1
+skill0/posui0004
+  rotate: true
+  xy: 132, 388
+  size: 118, 153
+  orig: 128, 157
+  offset: 0, 0
+  index: -1
+skill0/posui0005
+  rotate: true
+  xy: 2, 388
+  size: 119, 128
+  orig: 128, 136
+  offset: 8, 5
+  index: -1
+skill0/posui0006
+  rotate: false
+  xy: 287, 388
+  size: 125, 113
+  orig: 128, 118
+  offset: 3, 4
+  index: -1
+skill0/posui0000
+  rotate: false
+  xy: 526, 388
+  size: 113, 84
+  orig: 128, 111
+  offset: 2, 27
+  index: -1
+lizi
+  rotate: true
+  xy: 827, 388
+  size: 77, 82
+  orig: 102, 102
+  offset: 14, 9
+  index: -1
+skill0/posui0003
+  rotate: false
+  xy: 893, 206
+  size: 126, 119
+  orig: 128, 120
+  offset: 2, 0
+  index: -1
+skill03/baozha_00003
+  rotate: false
+  xy: 375, 206
+  size: 151, 157
+  orig: 187, 222
+  offset: 14, 18
+  index: -1
+skill03/baozha_00002
+  rotate: false
+  xy: 204, 206
+  size: 169, 161
+  orig: 187, 222
+  offset: 16, 10
+  index: -1
+skill0/skill0_shouji_00036
+  rotate: true
+  xy: 528, 206
+  size: 149, 189
+  orig: 240, 240
+  offset: 67, 26
+  index: -1
+skill0/skill0_shouji_00034
+  rotate: false
+  xy: 2, 206
+  size: 200, 180
+  orig: 240, 240
+  offset: 14, 22
+  index: -1
+skill0/skill0_shouji_00035
+  rotate: false
+  xy: 421, 2
+  size: 201, 183
+  orig: 240, 240
+  offset: 14, 22
+  index: -1
+skill03/baozha_00001
+  rotate: false
+  xy: 826, 2
+  size: 166, 163
+  orig: 187, 222
+  offset: 14, 13
+  index: -1
+skill0/skill0_shouji_00037
+  rotate: true
+  xy: 719, 206
+  size: 141, 172
+  orig: 240, 240
+  offset: 75, 23
+  index: -1
+skill03/baozha_00007
+  rotate: true
+  xy: 723, 388
+  size: 79, 102
+  orig: 187, 222
+  offset: 70, 46
+  index: -1
+skill0/skill0_shouji_00031
+  rotate: true
+  xy: 2, 2
+  size: 202, 213
+  orig: 240, 240
+  offset: 14, 0
+  index: -1
+skill0/skill0_shouji_00032
+  rotate: false
+  xy: 217, 2
+  size: 202, 196
+  orig: 240, 240
+  offset: 14, 12
+  index: -1
+skill0/skill0_shouji_00033
+  rotate: false
+  xy: 624, 2
+  size: 200, 180
+  orig: 240, 240
+  offset: 14, 22
+  index: -1
+
+skill0_eft_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/baozha_00005
+  rotate: true
+  xy: 330, 2
+  size: 134, 144
+  orig: 187, 222
+  offset: 21, 19
+  index: -1
+skill03/baozha_00004
+  rotate: true
+  xy: 182, 2
+  size: 138, 146
+  orig: 187, 222
+  offset: 17, 19
+  index: -1
+skill0/skill0_shouji_00038
+  rotate: true
+  xy: 2, 2
+  size: 138, 178
+  orig: 240, 240
+  offset: 77, 18
+  index: -1
+skill03/ks
+  rotate: true
+  xy: 2, 142
+  size: 72, 132
+  orig: 72, 132
+  offset: 0, 0
+  index: -1
+skill0/guangci
+  rotate: false
+  xy: 2, 216
+  size: 200, 22
+  orig: 200, 22
+  offset: 0, 0
+  index: -1
+skill0/posui0001
+  rotate: false
+  xy: 136, 142
+  size: 124, 63
+  orig: 128, 74
+  offset: 4, 0
+  index: -1
+skill0/posui0002
+  rotate: false
+  xy: 262, 142
+  size: 124, 60
+  orig: 128, 66
+  offset: 0, 5
+  index: -1

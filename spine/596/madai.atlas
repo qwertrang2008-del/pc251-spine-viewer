@@ -1,0 +1,251 @@
+
+madai.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Arm_L
+  rotate: false
+  xy: 491, 89
+  size: 52, 74
+  orig: 52, 74
+  offset: 0, 0
+  index: -1
+Arm_L_Cuff
+  rotate: true
+  xy: 990, 83
+  size: 35, 32
+  orig: 35, 33
+  offset: 0, 0
+  index: -1
+Arm_R
+  rotate: true
+  xy: 748, 81
+  size: 46, 66
+  orig: 46, 66
+  offset: 0, 0
+  index: -1
+Belt
+  rotate: false
+  xy: 411, 47
+  size: 77, 38
+  orig: 78, 39
+  offset: 0, 1
+  index: -1
+Body_New
+  rotate: false
+  xy: 821, 134
+  size: 109, 120
+  orig: 109, 121
+  offset: 0, 1
+  index: -1
+Body_Up
+  rotate: false
+  xy: 932, 120
+  size: 81, 55
+  orig: 81, 55
+  offset: 0, 0
+  index: -1
+Forearm_L_New
+  rotate: false
+  xy: 545, 98
+  size: 59, 65
+  orig: 60, 67
+  offset: 0, 0
+  index: -1
+Forearm_R
+  rotate: false
+  xy: 606, 60
+  size: 61, 44
+  orig: 62, 44
+  offset: 1, 0
+  index: -1
+Hand_L1
+  rotate: false
+  xy: 411, 2
+  size: 50, 43
+  orig: 50, 44
+  offset: 0, 1
+  index: -1
+Hand_L2
+  rotate: false
+  xy: 790, 27
+  size: 47, 52
+  orig: 48, 52
+  offset: 0, 0
+  index: -1
+Hand_L3
+  rotate: true
+  xy: 883, 17
+  size: 49, 55
+  orig: 49, 55
+  offset: 0, 0
+  index: -1
+Hand_R1
+  rotate: false
+  xy: 463, 2
+  size: 37, 43
+  orig: 38, 44
+  offset: 0, 1
+  index: -1
+Hand_R1_Up
+  rotate: false
+  xy: 991, 38
+  size: 31, 43
+  orig: 31, 44
+  offset: 0, 1
+  index: -1
+Hand_R2
+  rotate: true
+  xy: 821, 88
+  size: 44, 66
+  orig: 44, 67
+  offset: 0, 1
+  index: -1
+Head_Hair_A
+  rotate: false
+  xy: 360, 133
+  size: 26, 30
+  orig: 26, 31
+  offset: 0, 1
+  index: -1
+Head_Hair_B
+  rotate: true
+  xy: 311, 31
+  size: 100, 98
+  orig: 100, 98
+  offset: 0, 0
+  index: -1
+Head_Hair_R
+  rotate: false
+  xy: 889, 68
+  size: 37, 64
+  orig: 38, 68
+  offset: 0, 1
+  index: -1
+Head_New
+  rotate: true
+  xy: 677, 129
+  size: 125, 142
+  orig: 125, 143
+  offset: 0, 1
+  index: -1
+Hip
+  rotate: false
+  xy: 670, 95
+  size: 76, 32
+  orig: 76, 32
+  offset: 0, 0
+  index: -1
+Knife_L
+  rotate: false
+  xy: 360, 165
+  size: 315, 89
+  orig: 318, 94
+  offset: 2, 1
+  index: -1
+Knife_R
+  rotate: false
+  xy: 2, 14
+  size: 307, 117
+  orig: 312, 123
+  offset: 1, 3
+  index: -1
+Leg_L1
+  rotate: false
+  xy: 606, 2
+  size: 52, 56
+  orig: 54, 57
+  offset: 1, 0
+  index: -1
+Leg_L2
+  rotate: true
+  xy: 731, 30
+  size: 49, 57
+  orig: 50, 58
+  offset: 0, 0
+  index: -1
+Leg_R
+  rotate: false
+  xy: 940, 14
+  size: 49, 52
+  orig: 52, 54
+  offset: 1, 1
+  index: -1
+Mouth_04
+  rotate: false
+  xy: 839, 50
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+Mouth_05
+  rotate: false
+  xy: 928, 68
+  size: 60, 50
+  orig: 60, 50
+  offset: 0, 0
+  index: -1
+Mouth_06
+  rotate: false
+  xy: 606, 106
+  size: 62, 57
+  orig: 62, 58
+  offset: 0, 1
+  index: -1
+Mouth_07
+  rotate: false
+  xy: 411, 87
+  size: 78, 76
+  orig: 78, 76
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: false
+  xy: 311, 8
+  size: 50, 21
+  orig: 51, 22
+  offset: 0, 0
+  index: -1
+Shoulder_L
+  rotate: false
+  xy: 932, 177
+  size: 87, 77
+  orig: 89, 81
+  offset: 2, 1
+  index: -1
+Shoulder_R
+  rotate: true
+  xy: 660, 3
+  size: 34, 39
+  orig: 36, 39
+  offset: 1, 0
+  index: -1
+Thigh_L
+  rotate: false
+  xy: 545, 37
+  size: 59, 59
+  orig: 60, 60
+  offset: 1, 1
+  index: -1
+Thigh_R
+  rotate: false
+  xy: 669, 39
+  size: 60, 54
+  orig: 60, 54
+  offset: 0, 0
+  index: -1
+Weapon
+  rotate: false
+  xy: 2, 133
+  size: 356, 121
+  orig: 356, 122
+  offset: 0, 0
+  index: -1
+Weapon_Bowstring
+  rotate: false
+  xy: 2, 5
+  size: 274, 7
+  orig: 274, 7
+  offset: 0, 0
+  index: -1

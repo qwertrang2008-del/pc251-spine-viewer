@@ -1,0 +1,223 @@
+
+ganning.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+8
+  rotate: true
+  xy: 182, 125
+  size: 108, 52
+  orig: 108, 52
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: true
+  xy: 182, 22
+  size: 101, 41
+  orig: 102, 43
+  offset: 0, 0
+  index: -1
+bojing
+  rotate: true
+  xy: 532, 435
+  size: 75, 98
+  orig: 75, 98
+  offset: 0, 0
+  index: -1
+daiji
+  rotate: false
+  xy: 955, 438
+  size: 67, 72
+  orig: 67, 72
+  offset: 0, 0
+  index: -1
+lian
+  rotate: false
+  xy: 2, 4
+  size: 178, 229
+  orig: 178, 229
+  offset: 0, 0
+  index: -1
+pigu
+  rotate: false
+  xy: 374, 90
+  size: 48, 56
+  orig: 48, 56
+  offset: 0, 0
+  index: -1
+shenli
+  rotate: true
+  xy: 880, 443
+  size: 67, 73
+  orig: 67, 73
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 403, 230
+  size: 95, 114
+  orig: 95, 114
+  offset: 0, 0
+  index: -1
+shouji
+  rotate: true
+  xy: 804, 440
+  size: 70, 74
+  orig: 70, 74
+  offset: 0, 0
+  index: -1
+shouxing
+  rotate: true
+  xy: 727, 451
+  size: 59, 75
+  orig: 59, 75
+  offset: 0, 0
+  index: -1
+wuqi1
+  rotate: false
+  xy: 2, 444
+  size: 528, 66
+  orig: 528, 66
+  offset: 0, 0
+  index: -1
+yaodai
+  rotate: false
+  xy: 632, 454
+  size: 93, 56
+  orig: 93, 56
+  offset: 0, 0
+  index: -1
+yaodai2
+  rotate: false
+  xy: 225, 39
+  size: 43, 60
+  orig: 43, 60
+  offset: 0, 0
+  index: -1
+youdabi
+  rotate: false
+  xy: 353, 43
+  size: 54, 45
+  orig: 54, 45
+  offset: 0, 0
+  index: -1
+youdatui
+  rotate: false
+  xy: 236, 101
+  size: 67, 44
+  orig: 67, 44
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: false
+  xy: 424, 89
+  size: 45, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1
+youqianbi
+  rotate: false
+  xy: 296, 46
+  size: 55, 47
+  orig: 55, 47
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 225, 2
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: false
+  xy: 510, 362
+  size: 53, 71
+  orig: 53, 71
+  offset: 0, 0
+  index: -1
+youwuqi
+  rotate: false
+  xy: 253, 346
+  size: 255, 96
+  orig: 255, 96
+  offset: 0, 0
+  index: -1
+zhangdou
+  rotate: false
+  xy: 236, 147
+  size: 67, 72
+  orig: 67, 72
+  offset: 0, 0
+  index: -1
+zhayan
+  rotate: true
+  xy: 270, 36
+  size: 63, 24
+  orig: 63, 24
+  offset: 0, 0
+  index: -1
+zuodabi
+  rotate: true
+  xy: 374, 148
+  size: 71, 51
+  orig: 71, 51
+  offset: 0, 0
+  index: -1
+zuodatui
+  rotate: false
+  xy: 427, 168
+  size: 58, 60
+  orig: 58, 60
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: false
+  xy: 632, 424
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+zuokuijia
+  rotate: true
+  xy: 253, 221
+  size: 123, 148
+  orig: 123, 148
+  offset: 0, 0
+  index: -1
+zuokuijia2
+  rotate: false
+  xy: 305, 95
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 427, 117
+  size: 49, 50
+  orig: 49, 50
+  offset: 0, 0
+  index: -1
+zuoshoubi
+  rotate: false
+  xy: 305, 147
+  size: 67, 72
+  orig: 67, 72
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: false
+  xy: 565, 372
+  size: 63, 61
+  orig: 63, 61
+  offset: 0, 0
+  index: -1
+zuowuqi
+  rotate: false
+  xy: 2, 235
+  size: 249, 207
+  orig: 249, 207
+  offset: 0, 0
+  index: -1

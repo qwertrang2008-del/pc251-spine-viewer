@@ -1,0 +1,103 @@
+
+skill2_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_down/skill2_down_00016
+  rotate: false
+  xy: 211, 136
+  size: 207, 128
+  orig: 210, 140
+  offset: 3, 7
+  index: -1
+skill2_down/skill2_down_00017
+  rotate: false
+  xy: 631, 2
+  size: 207, 130
+  orig: 210, 140
+  offset: 3, 5
+  index: -1
+skill2_down/skill2_down_00021
+  rotate: false
+  xy: 2, 136
+  size: 207, 130
+  orig: 210, 140
+  offset: 3, 4
+  index: -1
+skill2_down/skill2_down_00020
+  rotate: false
+  xy: 421, 2
+  size: 208, 131
+  orig: 210, 140
+  offset: 2, 3
+  index: -1
+skill2_down/skill2_down_00012
+  rotate: false
+  xy: 419, 268
+  size: 205, 125
+  orig: 210, 140
+  offset: 5, 10
+  index: -1
+skill2_down/skill2_down_00013
+  rotate: false
+  xy: 628, 136
+  size: 205, 126
+  orig: 210, 140
+  offset: 5, 9
+  index: -1
+skill2_down/skill2_down_00010
+  rotate: false
+  xy: 626, 268
+  size: 200, 123
+  orig: 210, 140
+  offset: 8, 12
+  index: -1
+skill2_down/skill2_down_00022
+  rotate: false
+  xy: 211, 268
+  size: 206, 126
+  orig: 210, 140
+  offset: 4, 6
+  index: -1
+skill2_down/skill2_down_00014
+  rotate: false
+  xy: 420, 136
+  size: 206, 127
+  orig: 210, 140
+  offset: 4, 8
+  index: -1
+skill2_down/skill2_down_00018
+  rotate: false
+  xy: 212, 2
+  size: 207, 131
+  orig: 210, 140
+  offset: 3, 4
+  index: -1
+skill2_down/skill2_down_00019
+  rotate: false
+  xy: 2, 2
+  size: 208, 132
+  orig: 210, 140
+  offset: 2, 3
+  index: -1
+skill2_down/skill2_down_00015
+  rotate: false
+  xy: 2, 268
+  size: 207, 126
+  orig: 210, 140
+  offset: 3, 9
+  index: -1
+
+skill2_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_down/skill2_down_00011
+  rotate: false
+  xy: 2, 2
+  size: 205, 123
+  orig: 210, 140
+  offset: 5, 12
+  index: -1

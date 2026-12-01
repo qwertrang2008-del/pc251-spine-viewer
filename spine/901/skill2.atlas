@@ -1,0 +1,48 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/daoguang0004
+  rotate: false
+  xy: 2, 143
+  size: 114, 69
+  orig: 153, 72
+  offset: 39, 0
+  index: -1
+images/effects/daoguang0006
+  rotate: false
+  xy: 299, 74
+  size: 118, 39
+  orig: 153, 72
+  offset: 23, 13
+  index: -1
+images/effects/daoguang0005
+  rotate: false
+  xy: 118, 143
+  size: 112, 68
+  orig: 153, 72
+  offset: 41, 0
+  index: -1
+images/effects/skill0/baodian
+  rotate: false
+  xy: 2, 2
+  size: 140, 139
+  orig: 144, 144
+  offset: 0, 2
+  index: -1
+images/effects/daoguang0003
+  rotate: false
+  xy: 299, 2
+  size: 121, 70
+  orig: 153, 72
+  offset: 32, 0
+  index: -1
+images/effects/daoguang0002
+  rotate: false
+  xy: 144, 2
+  size: 153, 71
+  orig: 153, 72
+  offset: 0, 0
+  index: -1

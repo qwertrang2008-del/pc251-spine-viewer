@@ -1,0 +1,291 @@
+
+skill2_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pifu_2/10_jiao_l
+  rotate: true
+  xy: 680, 155
+  size: 85, 131
+  orig: 86, 131
+  offset: 1, 0
+  index: -1
+skill0/bao_cl_00154
+  rotate: false
+  xy: 770, 382
+  size: 119, 102
+  orig: 156, 156
+  offset: 11, 16
+  index: -1
+pifu_2/09_xiaobi_l
+  rotate: true
+  xy: 501, 382
+  size: 104, 113
+  orig: 104, 113
+  offset: 0, 0
+  index: -1
+skill2/kuo_00028
+  rotate: false
+  xy: 385, 246
+  size: 127, 125
+  orig: 156, 156
+  offset: 8, 18
+  index: -1
+pifu_2/04_shou_r
+  rotate: true
+  xy: 514, 246
+  size: 121, 161
+  orig: 121, 161
+  offset: 0, 0
+  index: -1
+pifu_2/16_ci6
+  rotate: true
+  xy: 597, 176
+  size: 50, 68
+  orig: 50, 68
+  offset: 0, 0
+  index: -1
+pifu_2/17_ci7
+  rotate: false
+  xy: 499, 176
+  size: 96, 62
+  orig: 96, 62
+  offset: 0, 0
+  index: -1
+skill2/zadi_00016
+  rotate: false
+  xy: 2, 2
+  size: 244, 242
+  orig: 540, 540
+  offset: 112, 63
+  index: -1
+skill0/guang_00024
+  rotate: false
+  xy: 499, 2
+  size: 179, 172
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+pifu_2/20_ci9
+  rotate: false
+  xy: 940, 246
+  size: 82, 77
+  orig: 82, 77
+  offset: 0, 0
+  index: -1
+pifu_2/08_shou_l
+  rotate: false
+  xy: 2, 246
+  size: 184, 134
+  orig: 184, 134
+  offset: 0, 0
+  index: -1
+pifu_2/24_datui_l
+  rotate: false
+  xy: 813, 155
+  size: 85, 83
+  orig: 85, 83
+  offset: 0, 0
+  index: -1
+pifu_2/05_xiaobi_r
+  rotate: true
+  xy: 616, 382
+  size: 102, 152
+  orig: 102, 152
+  offset: 0, 0
+  index: -1
+pifu_2/23_xiaotui_l
+  rotate: true
+  xy: 238, 382
+  size: 110, 140
+  orig: 110, 140
+  offset: 0, 0
+  index: -1
+pifu_2/02_xiaotui_r
+  rotate: true
+  xy: 188, 246
+  size: 131, 195
+  orig: 131, 195
+  offset: 0, 0
+  index: -1
+skill0/bao_cl_00158
+  rotate: true
+  xy: 2, 382
+  size: 115, 116
+  orig: 156, 156
+  offset: 24, 22
+  index: -1
+skill0/bao_cl_00159
+  rotate: false
+  xy: 905, 122
+  size: 116, 122
+  orig: 156, 156
+  offset: 26, 22
+  index: -1
+pifu_2/06_dabi_r
+  rotate: true
+  xy: 680, 2
+  size: 151, 223
+  orig: 151, 223
+  offset: 0, 0
+  index: -1
+skill0/bao_cl_00155
+  rotate: false
+  xy: 803, 246
+  size: 135, 115
+  orig: 156, 156
+  offset: 9, 15
+  index: -1
+skill0/bao_cl_00156
+  rotate: false
+  xy: 380, 382
+  size: 119, 107
+  orig: 156, 156
+  offset: 20, 21
+  index: -1
+skill0/bao_cl_00157
+  rotate: false
+  xy: 905, 2
+  size: 116, 118
+  orig: 156, 156
+  offset: 24, 22
+  index: -1
+skill0/bao_cl_00153
+  rotate: false
+  xy: 891, 382
+  size: 110, 100
+  orig: 156, 156
+  offset: 14, 12
+  index: -1
+skill0/bao_cl_00161
+  rotate: true
+  xy: 120, 382
+  size: 112, 116
+  orig: 156, 156
+  offset: 32, 32
+  index: -1
+skill0/bao_cl_00160
+  rotate: true
+  xy: 677, 246
+  size: 116, 124
+  orig: 156, 156
+  offset: 29, 25
+  index: -1
+pifu_2/18_shenti
+  rotate: false
+  xy: 248, 2
+  size: 249, 222
+  orig: 254, 224
+  offset: 3, 0
+  index: -1
+
+skill2_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pifu_2/01_jiao_r
+  rotate: false
+  xy: 267, 2
+  size: 175, 91
+  orig: 175, 91
+  offset: 0, 0
+  index: -1
+pifu_2/03_datui_r
+  rotate: false
+  xy: 146, 2
+  size: 119, 99
+  orig: 122, 102
+  offset: 3, 3
+  index: -1
+skill2/gz_00013
+  rotate: true
+  xy: 2, 2
+  size: 102, 142
+  orig: 180, 180
+  offset: 48, 16
+  index: -1
+pifu_2/15_ci5
+  rotate: true
+  xy: 277, 199
+  size: 38, 85
+  orig: 38, 85
+  offset: 0, 0
+  index: -1
+pifu_2/21_ci10
+  rotate: false
+  xy: 364, 199
+  size: 83, 33
+  orig: 86, 35
+  offset: 3, 0
+  index: -1
+pifu_2/22_dabi_l
+  rotate: true
+  xy: 2, 106
+  size: 91, 116
+  orig: 91, 118
+  offset: 0, 0
+  index: -1
+pifu_2/19_ci8
+  rotate: false
+  xy: 444, 2
+  size: 57, 91
+  orig: 57, 91
+  offset: 0, 0
+  index: -1
+pifu_2/11_ci1
+  rotate: false
+  xy: 91, 199
+  size: 83, 53
+  orig: 83, 53
+  offset: 0, 0
+  index: -1
+pifu_2/14_ci4
+  rotate: false
+  xy: 176, 199
+  size: 99, 42
+  orig: 100, 42
+  offset: 0, 0
+  index: -1
+pifu_2/13_ci3
+  rotate: false
+  xy: 2, 199
+  size: 87, 55
+  orig: 92, 62
+  offset: 5, 7
+  index: -1
+pifu_2/07_tou
+  rotate: true
+  xy: 218, 106
+  size: 76, 127
+  orig: 76, 127
+  offset: 0, 0
+  index: -1
+skill0/bao_cl_00152
+  rotate: false
+  xy: 120, 106
+  size: 96, 91
+  orig: 156, 156
+  offset: 14, 11
+  index: -1
+pifu_2/12_ci2
+  rotate: false
+  xy: 347, 106
+  size: 82, 56
+  orig: 82, 56
+  offset: 0, 0
+  index: -1
+
+skill2_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/gc_00037
+  rotate: false
+  xy: 2, 2
+  size: 163, 29
+  orig: 180, 60
+  offset: 10, 17
+  index: -1

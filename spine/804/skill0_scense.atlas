@@ -1,0 +1,20 @@
+
+skill0_scense_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/scense0001
+  rotate: true
+  xy: 17, 2
+  size: 8, 88
+  orig: 8, 106
+  offset: 0, 18
+  index: -1
+images/effect/xing
+  rotate: false
+  xy: 2, 2
+  size: 13, 12
+  orig: 14, 14
+  offset: 0, 1
+  index: -1

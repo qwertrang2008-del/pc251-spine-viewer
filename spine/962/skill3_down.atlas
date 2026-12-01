@@ -1,0 +1,20 @@
+
+skill3_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/faz1
+  rotate: false
+  xy: 2, 2
+  size: 120, 120
+  orig: 126, 126
+  offset: 3, 2
+  index: -1
+images/skill1/faz2
+  rotate: false
+  xy: 124, 2
+  size: 104, 105
+  orig: 126, 126
+  offset: 11, 11
+  index: -1

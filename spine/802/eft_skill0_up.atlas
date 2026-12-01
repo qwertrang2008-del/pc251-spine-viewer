@@ -1,0 +1,664 @@
+
+eft_skill0_up_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/chibangxs0021
+  rotate: false
+  xy: 2030, 334
+  size: 17, 18
+  orig: 69, 67
+  offset: 11, 49
+  index: -1
+images/effect/skill0/chibang0011
+  rotate: true
+  xy: 379, 2
+  size: 168, 195
+  orig: 216, 200
+  offset: 12, 4
+  index: -1
+images/effect/skill0/chibangxs0012
+  rotate: false
+  xy: 1834, 618
+  size: 38, 39
+  orig: 69, 67
+  offset: 4, 24
+  index: -1
+images/effect/skill0/baiyan0004
+  rotate: false
+  xy: 1484, 618
+  size: 69, 51
+  orig: 73, 56
+  offset: 0, 1
+  index: -1
+images/effect/skill0/baiyan0005
+  rotate: false
+  xy: 1627, 618
+  size: 66, 50
+  orig: 73, 56
+  offset: 0, 1
+  index: -1
+images/effect/skill0/baiyan0006
+  rotate: false
+  xy: 1768, 618
+  size: 64, 49
+  orig: 73, 56
+  offset: 0, 1
+  index: -1
+images/effect/skill0/baiyan0007
+  rotate: false
+  xy: 1971, 555
+  size: 55, 43
+  orig: 73, 56
+  offset: 3, 6
+  index: -1
+images/effect/skill0/baiyan0001
+  rotate: false
+  xy: 1415, 618
+  size: 67, 53
+  orig: 73, 56
+  offset: 6, 3
+  index: -1
+images/effect/skill0/baiyan0002
+  rotate: false
+  xy: 1555, 618
+  size: 70, 50
+  orig: 73, 56
+  offset: 2, 3
+  index: -1
+images/effect/skill0/baiyan0003
+  rotate: false
+  xy: 1695, 618
+  size: 71, 49
+  orig: 73, 56
+  offset: 1, 3
+  index: -1
+images/effect/skill0/fengtou0015
+  rotate: true
+  xy: 1188, 175
+  size: 151, 194
+  orig: 166, 212
+  offset: 7, 1
+  index: -1
+images/effect/skill0/fengtou0017
+  rotate: true
+  xy: 782, 175
+  size: 155, 200
+  orig: 166, 212
+  offset: 5, 1
+  index: -1
+images/effect/skill0/fengtou0011
+  rotate: true
+  xy: 971, 334
+  size: 139, 176
+  orig: 166, 212
+  offset: 13, 1
+  index: -1
+images/effect/skill0/fengtou0013
+  rotate: true
+  xy: 1855, 175
+  size: 145, 186
+  orig: 166, 212
+  offset: 10, 1
+  index: -1
+images/effect/skill0/chibang0031
+  rotate: true
+  xy: 1349, 483
+  size: 102, 112
+  orig: 216, 200
+  offset: 18, 49
+  index: -1
+images/effect/skill0/chibang0033
+  rotate: false
+  xy: 1916, 618
+  size: 62, 34
+  orig: 216, 200
+  offset: 23, 84
+  index: -1
+images/skill0_sucai/bao0004
+  rotate: false
+  xy: 1117, 483
+  size: 120, 109
+  orig: 152, 128
+  offset: 18, 11
+  index: -1
+images/skill0_sucai/bao0005
+  rotate: false
+  xy: 1239, 483
+  size: 108, 103
+  orig: 152, 128
+  offset: 25, 14
+  index: -1
+images/skill0_sucai/bao0001
+  rotate: false
+  xy: 699, 483
+  size: 140, 118
+  orig: 152, 128
+  offset: 6, 8
+  index: -1
+images/skill0_sucai/bao0002
+  rotate: false
+  xy: 841, 483
+  size: 146, 116
+  orig: 152, 128
+  offset: 2, 4
+  index: -1
+images/skill0_sucai/bao0003
+  rotate: false
+  xy: 989, 483
+  size: 126, 113
+  orig: 152, 128
+  offset: 16, 8
+  index: -1
+images/effect/skill0/eft_guang
+  rotate: false
+  xy: 679, 618
+  size: 95, 91
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+images/effect/skill0/ring
+  rotate: false
+  xy: 1728, 581
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+images/effect/skill0/chibangxs0019
+  rotate: true
+  xy: 1463, 587
+  size: 19, 32
+  orig: 69, 67
+  offset: 8, 35
+  index: -1
+images/effect/skill0/chibangxs0020
+  rotate: true
+  xy: 1853, 155
+  size: 18, 32
+  orig: 69, 67
+  offset: 9, 35
+  index: -1
+images/effect/skill0/eft_skill00008
+  rotate: true
+  xy: 1699, 175
+  size: 148, 154
+  orig: 158, 278
+  offset: 2, 22
+  index: -1
+images/effect/skill0/fengtou0009
+  rotate: true
+  xy: 370, 483
+  size: 133, 179
+  orig: 166, 212
+  offset: 16, 2
+  index: -1
+images/effect/skill0/fengtou0007
+  rotate: true
+  xy: 187, 483
+  size: 133, 181
+  orig: 166, 212
+  offset: 16, 2
+  index: -1
+images/effect/skill0/fengtou0005
+  rotate: true
+  xy: 1706, 334
+  size: 134, 181
+  orig: 166, 212
+  offset: 15, 3
+  index: -1
+images/effect/skill0/fengtou0003
+  rotate: true
+  xy: 1331, 334
+  size: 135, 183
+  orig: 166, 212
+  offset: 15, 0
+  index: -1
+images/effect/skill0/fengtou0001
+  rotate: true
+  xy: 1149, 334
+  size: 136, 180
+  orig: 166, 212
+  offset: 14, 2
+  index: -1
+images/effect/skill0/fengtou0019
+  rotate: true
+  xy: 984, 175
+  size: 155, 202
+  orig: 166, 212
+  offset: 5, 1
+  index: -1
+images/effect/skill0/chibang0029
+  rotate: true
+  xy: 551, 483
+  size: 123, 146
+  orig: 216, 200
+  offset: 13, 26
+  index: -1
+images/effect/skill0/chibang0027
+  rotate: true
+  xy: 203, 334
+  size: 143, 152
+  orig: 216, 200
+  offset: 5, 23
+  index: -1
+images/effect/skill0/chibang0025
+  rotate: true
+  xy: 811, 334
+  size: 142, 158
+  orig: 216, 200
+  offset: 6, 20
+  index: -1
+images/effect/skill0/chibang0023
+  rotate: true
+  xy: 1135, 2
+  size: 164, 171
+  orig: 216, 200
+  offset: 7, 18
+  index: -1
+images/effect/skill0/chibang0021
+  rotate: true
+  xy: 947, 2
+  size: 165, 186
+  orig: 216, 200
+  offset: 10, 10
+  index: -1
+images/effect/skill0/juhuo0002
+  rotate: false
+  xy: 423, 618
+  size: 111, 94
+  orig: 280, 111
+  offset: 156, 13
+  index: -1
+images/effect/skill0/juhuo0003
+  rotate: false
+  xy: 536, 618
+  size: 141, 93
+  orig: 280, 111
+  offset: 122, 16
+  index: -1
+images/effect/skill0/juhuo0001
+  rotate: false
+  xy: 1971, 483
+  size: 57, 70
+  orig: 280, 111
+  offset: 213, 13
+  index: -1
+images/effect/skill0/eft_skill3_fire0006
+  rotate: true
+  xy: 1626, 581
+  size: 35, 58
+  orig: 41, 64
+  offset: 2, 4
+  index: -1
+images/effect/skill0/eft_skill3_fire0007
+  rotate: true
+  xy: 1686, 581
+  size: 35, 40
+  orig: 41, 64
+  offset: 1, 10
+  index: -1
+images/effect/skill0/eft_skill3_fire0004
+  rotate: false
+  xy: 1980, 654
+  size: 34, 57
+  orig: 41, 64
+  offset: 2, 3
+  index: -1
+images/effect/skill0/juhuo0005
+  rotate: false
+  xy: 213, 618
+  size: 208, 94
+  orig: 280, 111
+  offset: 46, 17
+  index: -1
+images/effect/skill0/eft_skill3_fire0008
+  rotate: false
+  xy: 1768, 669
+  size: 32, 38
+  orig: 41, 64
+  offset: 3, 12
+  index: -1
+images/effect/skill0/eft_skill3_fire0009
+  rotate: false
+  xy: 1728, 669
+  size: 30, 35
+  orig: 41, 64
+  offset: 4, 14
+  index: -1
+images/effect/skill0/eft_skill00001
+  rotate: true
+  xy: 357, 334
+  size: 143, 262
+  orig: 158, 278
+  offset: 5, 0
+  index: -1
+images/effect/skill0/eft_skill3_fire0002
+  rotate: false
+  xy: 1916, 654
+  size: 32, 45
+  orig: 41, 64
+  offset: 4, 2
+  index: -1
+images/effect/skill0/eft_skill3_fire0003
+  rotate: true
+  xy: 1980, 618
+  size: 34, 53
+  orig: 41, 64
+  offset: 1, 3
+  index: -1
+images/effect/skill0/chibang0009
+  rotate: true
+  xy: 576, 2
+  size: 167, 196
+  orig: 216, 200
+  offset: 16, 4
+  index: -1
+images/effect/skill0/eft_skill00006
+  rotate: true
+  xy: 1384, 175
+  size: 148, 156
+  orig: 158, 278
+  offset: 2, 20
+  index: -1
+images/effect/skill0/eft_skill3_fire0001
+  rotate: true
+  xy: 1497, 587
+  size: 19, 32
+  orig: 41, 64
+  offset: 11, 2
+  index: -1
+images/effect/skill0/eft_skill00005
+  rotate: true
+  xy: 1853, 2
+  size: 151, 193
+  orig: 158, 278
+  offset: 0, 17
+  index: -1
+images/effect/skill0/juhuo0006
+  rotate: false
+  xy: 2, 618
+  size: 209, 95
+  orig: 280, 111
+  offset: 34, 16
+  index: -1
+images/effect/skill0/eft_skill00004
+  rotate: true
+  xy: 2, 175
+  size: 157, 250
+  orig: 158, 278
+  offset: 0, 12
+  index: -1
+images/effect/skill0/juhuo0007
+  rotate: false
+  xy: 1566, 483
+  size: 203, 96
+  orig: 280, 111
+  offset: 22, 11
+  index: -1
+images/effect/skill0/juhuo0004
+  rotate: false
+  xy: 1771, 483
+  size: 198, 95
+  orig: 280, 111
+  offset: 64, 16
+  index: -1
+images/effect/skill0/eft_skill3_fire0005
+  rotate: true
+  xy: 1566, 581
+  size: 35, 58
+  orig: 41, 64
+  offset: 2, 3
+  index: -1
+images/effect/skill0/juhuo0010
+  rotate: false
+  xy: 1165, 618
+  size: 104, 66
+  orig: 280, 111
+  offset: 18, 22
+  index: -1
+images/effect/skill0/eft_skill3_fire0011
+  rotate: false
+  xy: 2030, 354
+  size: 13, 15
+  orig: 41, 64
+  offset: 14, 30
+  index: -1
+images/effect/skill0/eft_skill3_fire0010
+  rotate: false
+  xy: 1889, 459
+  size: 24, 22
+  orig: 41, 64
+  offset: 6, 26
+  index: -1
+images/effect/skill0/juhuo0008
+  rotate: false
+  xy: 776, 618
+  size: 192, 88
+  orig: 280, 111
+  offset: 25, 19
+  index: -1
+images/effect/skill0/fengtou0025
+  rotate: true
+  xy: 1516, 334
+  size: 135, 188
+  orig: 166, 212
+  offset: 15, 3
+  index: -1
+images/effect/skill0/fengtou0027
+  rotate: true
+  xy: 2, 483
+  size: 133, 183
+  orig: 166, 212
+  offset: 16, 4
+  index: -1
+images/effect/skill0/juhuo0009
+  rotate: false
+  xy: 970, 618
+  size: 193, 79
+  orig: 280, 111
+  offset: 20, 22
+  index: -1
+images/effect/skill0/fengtou0021
+  rotate: true
+  xy: 2, 334
+  size: 147, 199
+  orig: 166, 212
+  offset: 9, 2
+  index: -1
+images/effect/skill0/fengtou0023
+  rotate: true
+  xy: 621, 334
+  size: 142, 188
+  orig: 166, 212
+  offset: 11, 3
+  index: -1
+images/effect/skill0/chibang0013
+  rotate: true
+  xy: 2, 2
+  size: 171, 177
+  orig: 216, 200
+  offset: 10, 10
+  index: -1
+images/effect/skill0/guang
+  rotate: true
+  xy: 1271, 618
+  size: 54, 142
+  orig: 64, 163
+  offset: 5, 20
+  index: -1
+images/effect/skill0/chibang0017
+  rotate: true
+  xy: 774, 2
+  size: 165, 171
+  orig: 216, 200
+  offset: 16, 13
+  index: -1
+images/effect/skill0/chibang0015
+  rotate: false
+  xy: 1501, 2
+  size: 168, 162
+  orig: 216, 200
+  offset: 13, 12
+  index: -1
+images/effect/skill0/chibang0019
+  rotate: true
+  xy: 1671, 2
+  size: 162, 180
+  orig: 216, 200
+  offset: 19, 12
+  index: -1
+images/effect/skill0/chibangxs0008
+  rotate: false
+  xy: 1860, 580
+  size: 38, 35
+  orig: 69, 67
+  offset: 8, 20
+  index: -1
+images/effect/skill0/chibangxs0009
+  rotate: true
+  xy: 1874, 618
+  size: 37, 40
+  orig: 69, 67
+  offset: 8, 21
+  index: -1
+images/skill0_sucai/suishi4
+  rotate: true
+  xy: 1855, 322
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+images/skill0_sucai/suishi1
+  rotate: false
+  xy: 1915, 459
+  size: 19, 13
+  orig: 19, 13
+  offset: 0, 0
+  index: -1
+images/skill0_sucai/suishi3
+  rotate: false
+  xy: 1955, 459
+  size: 11, 9
+  orig: 11, 9
+  offset: 0, 0
+  index: -1
+images/skill0_sucai/suishi2
+  rotate: false
+  xy: 1936, 459
+  size: 17, 11
+  orig: 17, 11
+  offset: 0, 0
+  index: -1
+images/effect/skill0/chibang0005
+  rotate: true
+  xy: 1308, 2
+  size: 162, 191
+  orig: 216, 200
+  offset: 37, 1
+  index: -1
+images/effect/skill0/chibang0007
+  rotate: true
+  xy: 181, 2
+  size: 168, 196
+  orig: 216, 200
+  offset: 22, 2
+  index: -1
+images/effect/skill0/chibangxs0018
+  rotate: false
+  xy: 1940, 580
+  size: 23, 33
+  orig: 69, 67
+  offset: 4, 34
+  index: -1
+images/effect/skill0/chibang0001
+  rotate: false
+  xy: 1463, 483
+  size: 101, 102
+  orig: 216, 200
+  offset: 103, 0
+  index: -1
+images/effect/skill0/chibang0003
+  rotate: false
+  xy: 1889, 334
+  size: 139, 123
+  orig: 216, 200
+  offset: 64, 1
+  index: -1
+images/effect/skill0/chibangxs0013
+  rotate: false
+  xy: 1900, 580
+  size: 38, 35
+  orig: 69, 67
+  offset: 3, 27
+  index: -1
+images/effect/skill0/eft_skill00002
+  rotate: true
+  xy: 254, 175
+  size: 156, 261
+  orig: 158, 278
+  offset: 0, 0
+  index: -1
+images/effect/skill0/chibangxs0011
+  rotate: true
+  xy: 1815, 580
+  size: 36, 43
+  orig: 69, 67
+  offset: 7, 20
+  index: -1
+images/effect/skill0/chibangxs0010
+  rotate: true
+  xy: 1771, 580
+  size: 36, 42
+  orig: 69, 67
+  offset: 8, 20
+  index: -1
+images/effect/skill0/chibangxs0017
+  rotate: false
+  xy: 1802, 669
+  size: 30, 34
+  orig: 69, 67
+  offset: 3, 33
+  index: -1
+images/effect/skill0/chibangxs0016
+  rotate: false
+  xy: 1695, 669
+  size: 31, 35
+  orig: 69, 67
+  offset: 3, 32
+  index: -1
+images/effect/skill0/chibangxs0015
+  rotate: false
+  xy: 1834, 659
+  size: 32, 36
+  orig: 69, 67
+  offset: 3, 30
+  index: -1
+images/effect/skill0/chibangxs0014
+  rotate: false
+  xy: 1874, 657
+  size: 32, 35
+  orig: 69, 67
+  offset: 4, 29
+  index: -1
+images/effect/skill0/eft_skill00003
+  rotate: true
+  xy: 517, 175
+  size: 155, 263
+  orig: 158, 278
+  offset: 1, 4
+  index: -1
+images/effect/skill0/bai
+  rotate: false
+  xy: 1671, 166
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+images/effect/skill0/eft_skill00007
+  rotate: true
+  xy: 1542, 175
+  size: 148, 155
+  orig: 158, 278
+  offset: 2, 21
+  index: -1

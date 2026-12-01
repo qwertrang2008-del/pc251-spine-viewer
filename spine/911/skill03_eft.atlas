@@ -1,0 +1,152 @@
+
+skill03_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/xingxing
+  rotate: false
+  xy: 873, 368
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+skill03/eft_bing_00026
+  rotate: false
+  xy: 968, 198
+  size: 44, 38
+  orig: 224, 210
+  offset: 21, 69
+  index: -1
+skill02/eft_00030
+  rotate: false
+  xy: 573, 198
+  size: 210, 160
+  orig: 245, 175
+  offset: 12, 10
+  index: -1
+skill03/eft_bing_00034
+  rotate: false
+  xy: 174, 368
+  size: 170, 117
+  orig: 224, 210
+  offset: 14, 35
+  index: -1
+skill02/eft_00027
+  rotate: false
+  xy: 595, 2
+  size: 203, 172
+  orig: 245, 175
+  offset: 16, 3
+  index: -1
+skill02/xingguang_00021
+  rotate: true
+  xy: 2, 2
+  size: 194, 198
+  orig: 210, 210
+  offset: 8, 2
+  index: -1
+skill02/eft_00029
+  rotate: false
+  xy: 361, 198
+  size: 210, 165
+  orig: 245, 175
+  offset: 12, 8
+  index: -1
+skill02/eft_00028
+  rotate: false
+  xy: 800, 2
+  size: 204, 169
+  orig: 245, 175
+  offset: 15, 6
+  index: -1
+skill03/eft_bing_00027
+  rotate: false
+  xy: 770, 368
+  size: 101, 104
+  orig: 224, 210
+  offset: 18, 40
+  index: -1
+skill02/eft_00026
+  rotate: false
+  xy: 178, 198
+  size: 181, 167
+  orig: 245, 175
+  offset: 18, 0
+  index: -1
+skill03/lizi
+  rotate: false
+  xy: 968, 238
+  size: 30, 103
+  orig: 42, 123
+  offset: 5, 14
+  index: -1
+skill03/eft_bing_00035
+  rotate: false
+  xy: 346, 368
+  size: 170, 117
+  orig: 224, 210
+  offset: 14, 35
+  index: -1
+skill03/eft_bing_00031
+  rotate: false
+  xy: 785, 198
+  size: 181, 156
+  orig: 224, 210
+  offset: 14, 22
+  index: -1
+skill03/eft_bing_00030
+  rotate: false
+  xy: 202, 2
+  size: 196, 191
+  orig: 224, 210
+  offset: 14, 5
+  index: -1
+skill03/eft_bing_00033
+  rotate: false
+  xy: 2, 368
+  size: 170, 117
+  orig: 224, 210
+  offset: 14, 35
+  index: -1
+skill02/kuosan_00021
+  rotate: true
+  xy: 518, 368
+  size: 106, 250
+  orig: 140, 280
+  offset: 20, 17
+  index: -1
+skill03/eft_bing_00028
+  rotate: false
+  xy: 2, 198
+  size: 174, 168
+  orig: 224, 210
+  offset: 14, 12
+  index: -1
+skill03/eft_bing_00029
+  rotate: false
+  xy: 400, 2
+  size: 193, 173
+  orig: 224, 210
+  offset: 12, 14
+  index: -1
+
+skill03_eft_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/eft_00031
+  rotate: false
+  xy: 174, 2
+  size: 83, 83
+  orig: 245, 175
+  offset: 116, 53
+  index: -1
+skill03/eft_bing_00032
+  rotate: false
+  xy: 2, 2
+  size: 170, 146
+  orig: 224, 210
+  offset: 14, 35
+  index: -1

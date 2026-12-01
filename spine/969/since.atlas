@@ -1,0 +1,122 @@
+
+since_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/guangci
+  rotate: false
+  xy: 2, 436
+  size: 200, 22
+  orig: 200, 22
+  offset: 0, 0
+  index: -1
+skill0/huoyankanji_00002
+  rotate: false
+  xy: 644, 292
+  size: 319, 141
+  orig: 320, 160
+  offset: 0, 1
+  index: -1
+skill0/huoyankanji_00005
+  rotate: false
+  xy: 323, 2
+  size: 319, 143
+  orig: 320, 160
+  offset: 0, 0
+  index: -1
+skill0/huoyankanji_00004
+  rotate: false
+  xy: 2, 2
+  size: 319, 143
+  orig: 320, 160
+  offset: 0, 0
+  index: -1
+skill0/huoyankanji_00012
+  rotate: false
+  xy: 2, 292
+  size: 319, 142
+  orig: 320, 160
+  offset: 0, 1
+  index: -1
+skill0/huoyankanji_00011
+  rotate: false
+  xy: 644, 147
+  size: 319, 142
+  orig: 320, 160
+  offset: 0, 1
+  index: -1
+skill0/huoyankanji_00010
+  rotate: false
+  xy: 323, 147
+  size: 319, 143
+  orig: 320, 160
+  offset: 0, 0
+  index: -1
+skill0/huoyankanji_00008
+  rotate: false
+  xy: 644, 2
+  size: 319, 143
+  orig: 320, 160
+  offset: 0, 0
+  index: -1
+skill0/huoyankanji_00009
+  rotate: false
+  xy: 2, 147
+  size: 319, 143
+  orig: 320, 160
+  offset: 0, 0
+  index: -1
+skill0/huoyankanji_00001
+  rotate: false
+  xy: 323, 292
+  size: 319, 141
+  orig: 320, 160
+  offset: 0, 1
+  index: -1
+
+since_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lizi
+  rotate: false
+  xy: 323, 2
+  size: 77, 82
+  orig: 102, 102
+  offset: 14, 9
+  index: -1
+skill0/huoyankanji_00014
+  rotate: false
+  xy: 2, 2
+  size: 319, 139
+  orig: 320, 160
+  offset: 0, 4
+  index: -1
+
+since_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/huoyankanji_00013
+  rotate: false
+  xy: 2, 2
+  size: 319, 136
+  orig: 320, 160
+  offset: 0, 7
+  index: -1
+
+since_new_3.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/huoyankanji_00000
+  rotate: false
+  xy: 2, 2
+  size: 291, 127
+  orig: 320, 160
+  offset: 0, 1
+  index: -1

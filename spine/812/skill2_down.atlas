@@ -1,0 +1,76 @@
+
+skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/down_00000
+  rotate: false
+  xy: 2, 2
+  size: 124, 124
+  orig: 125, 125
+  offset: 0, 0
+  index: -1
+images/skill2/line_down0008
+  rotate: false
+  xy: 362, 59
+  size: 79, 34
+  orig: 224, 150
+  offset: 139, 39
+  index: -1
+images/skill1/down1_00000
+  rotate: false
+  xy: 305, 2
+  size: 55, 55
+  orig: 55, 55
+  offset: 0, 0
+  index: -1
+images/skill2/line_down0001
+  rotate: false
+  xy: 362, 2
+  size: 146, 55
+  orig: 224, 150
+  offset: 10, 76
+  index: -1
+images/skill2/line_down0003
+  rotate: true
+  xy: 305, 59
+  size: 58, 31
+  orig: 224, 150
+  offset: 149, 118
+  index: -1
+images/skill2/line_down0002
+  rotate: false
+  xy: 2, 128
+  size: 161, 46
+  orig: 224, 150
+  offset: 29, 88
+  index: -1
+images/skill2/line_down0005
+  rotate: false
+  xy: 197, 2
+  size: 106, 57
+  orig: 224, 150
+  offset: 1, 21
+  index: -1
+images/skill2/line_down0004
+  rotate: false
+  xy: 128, 2
+  size: 67, 62
+  orig: 224, 150
+  offset: 2, 5
+  index: -1
+images/skill2/line_down0007
+  rotate: false
+  xy: 351, 128
+  size: 146, 24
+  orig: 224, 150
+  offset: 68, 50
+  index: -1
+images/skill2/line_down0006
+  rotate: false
+  xy: 165, 128
+  size: 184, 33
+  orig: 224, 150
+  offset: 9, 43
+  index: -1

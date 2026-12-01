@@ -1,0 +1,139 @@
+
+skill3_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2_a_00009
+  rotate: false
+  xy: 2, 169
+  size: 173, 141
+  orig: 210, 168
+  offset: 15, 18
+  index: -1
+images/effect/skill2_a_00008
+  rotate: false
+  xy: 405, 2
+  size: 189, 156
+  orig: 210, 168
+  offset: 12, 5
+  index: -1
+images/effect/skill2_a_00003
+  rotate: false
+  xy: 782, 169
+  size: 149, 76
+  orig: 210, 168
+  offset: 58, 0
+  index: -1
+images/effect/skill2_a_00002
+  rotate: false
+  xy: 641, 169
+  size: 139, 76
+  orig: 210, 168
+  offset: 67, 0
+  index: -1
+images/effect/skill2_a_00001
+  rotate: false
+  xy: 641, 247
+  size: 94, 41
+  orig: 210, 168
+  offset: 110, 1
+  index: -1
+images/effect/skill2_a_00000
+  rotate: false
+  xy: 933, 169
+  size: 90, 40
+  orig: 210, 168
+  offset: 106, 1
+  index: -1
+images/effect/skill2_a_00007
+  rotate: false
+  xy: 206, 2
+  size: 197, 163
+  orig: 210, 168
+  offset: 7, 1
+  index: -1
+images/effect/skill2_a_00006
+  rotate: false
+  xy: 2, 2
+  size: 202, 165
+  orig: 210, 168
+  offset: 2, 1
+  index: -1
+images/effect/skill2_a_00005
+  rotate: false
+  xy: 761, 2
+  size: 158, 142
+  orig: 210, 168
+  offset: 48, 0
+  index: -1
+images/effect/skill2_a_00004
+  rotate: false
+  xy: 596, 2
+  size: 163, 144
+  orig: 210, 168
+  offset: 46, 0
+  index: -1
+images/effect/skill2_d_00004
+  rotate: false
+  xy: 340, 169
+  size: 93, 88
+  orig: 120, 88
+  offset: 0, 0
+  index: -1
+images/effect/skill2_d_00005
+  rotate: false
+  xy: 435, 169
+  size: 86, 88
+  orig: 120, 88
+  offset: 0, 0
+  index: -1
+images/effect/skill2_d_00002
+  rotate: false
+  xy: 523, 169
+  size: 116, 84
+  orig: 120, 88
+  offset: 4, 0
+  index: -1
+images/effect/skill2_d_00003
+  rotate: true
+  xy: 921, 2
+  size: 104, 88
+  orig: 120, 88
+  offset: 1, 0
+  index: -1
+images/effect/skill2_d_00000
+  rotate: false
+  xy: 782, 247
+  size: 100, 60
+  orig: 120, 88
+  offset: 10, 0
+  index: -1
+images/effect/skill2_d_00001
+  rotate: false
+  xy: 103, 312
+  size: 106, 69
+  orig: 120, 88
+  offset: 10, 0
+  index: -1
+images/effect/skill2_a_00010
+  rotate: false
+  xy: 177, 169
+  size: 161, 108
+  orig: 210, 168
+  offset: 17, 43
+  index: -1
+images/effect/skill2_a_00011
+  rotate: false
+  xy: 2, 312
+  size: 99, 70
+  orig: 210, 168
+  offset: 69, 53
+  index: -1
+images/effect/skill2_a_00012
+  rotate: false
+  xy: 921, 108
+  size: 77, 30
+  orig: 210, 168
+  offset: 91, 67
+  index: -1

@@ -1,0 +1,167 @@
+
+skill02_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill0/dilie_00055
+  rotate: false
+  xy: 676, 2
+  size: 280, 99
+  orig: 280, 99
+  offset: 0, 0
+  index: -1
+effect/skill02/skill02_huozhu_00007
+  rotate: true
+  xy: 424, 342
+  size: 68, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill02/skill02_huozhu_00020
+  rotate: true
+  xy: 349, 120
+  size: 56, 172
+  orig: 126, 245
+  offset: 12, 22
+  index: -1
+effect/skill02/skill02_huozhu_00009
+  rotate: true
+  xy: 632, 268
+  size: 69, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill02/skill02_huozhu_00008
+  rotate: true
+  xy: 421, 268
+  size: 69, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill02/ks01_00006
+  rotate: false
+  xy: 2, 179
+  size: 209, 87
+  orig: 210, 88
+  offset: 0, 0
+  index: -1
+effect/skill0/kuoshankai_00030005
+  rotate: false
+  xy: 829, 179
+  size: 138, 52
+  orig: 140, 52
+  offset: 0, 0
+  index: -1
+effect/skill02/skill02_huozhu_00012
+  rotate: true
+  xy: 676, 103
+  size: 73, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill02/fz01_00006
+  rotate: false
+  xy: 2, 2
+  size: 175, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1
+effect/skill02/skill02_huozhu_00010
+  rotate: true
+  xy: 2, 342
+  size: 69, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill02/skill02_huozhu_00011
+  rotate: true
+  xy: 213, 342
+  size: 69, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill0/xx_00018
+  rotate: false
+  xy: 179, 2
+  size: 168, 172
+  orig: 168, 172
+  offset: 0, 0
+  index: -1
+effect/skill02/skill02_huozhu_00013
+  rotate: true
+  xy: 618, 179
+  size: 72, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill02/skill02_huozhu_00014
+  rotate: true
+  xy: 2, 268
+  size: 72, 209
+  orig: 126, 245
+  offset: 12, 19
+  index: -1
+effect/skill02/skill02_huozhu_00015
+  rotate: true
+  xy: 2, 413
+  size: 64, 206
+  orig: 126, 245
+  offset: 12, 22
+  index: -1
+effect/skill02/skill02_huozhu_00016
+  rotate: true
+  xy: 635, 342
+  size: 67, 206
+  orig: 126, 245
+  offset: 12, 22
+  index: -1
+effect/skill02/skill02_huozhu_00017
+  rotate: true
+  xy: 213, 268
+  size: 70, 206
+  orig: 126, 245
+  offset: 12, 22
+  index: -1
+effect/skill02/skill02_huozhu_00018
+  rotate: true
+  xy: 410, 179
+  size: 73, 206
+  orig: 126, 245
+  offset: 12, 22
+  index: -1
+effect/skill02/skill02_huozhu_00019
+  rotate: true
+  xy: 213, 179
+  size: 76, 195
+  orig: 126, 245
+  offset: 12, 22
+  index: -1
+effect/skill02/suishi02
+  rotate: false
+  xy: 529, 2
+  size: 145, 103
+  orig: 147, 119
+  offset: 2, 7
+  index: -1
+effect/skill02/suishi03
+  rotate: false
+  xy: 958, 2
+  size: 51, 85
+  orig: 66, 85
+  offset: 10, 0
+  index: -1
+effect/skill02/suishi04
+  rotate: true
+  xy: 529, 107
+  size: 60, 101
+  orig: 76, 118
+  offset: 8, 7
+  index: -1
+effect/skill02/suishi
+  rotate: false
+  xy: 349, 2
+  size: 178, 116
+  orig: 185, 116
+  offset: 0, 0
+  index: -1

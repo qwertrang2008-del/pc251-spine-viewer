@@ -1,0 +1,13 @@
+
+skill3_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/yuan1
+  rotate: false
+  xy: 2, 2
+  size: 85, 43
+  orig: 85, 43
+  offset: 0, 0
+  index: -1

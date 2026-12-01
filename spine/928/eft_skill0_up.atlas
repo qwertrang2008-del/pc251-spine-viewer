@@ -1,0 +1,167 @@
+
+eft_skill0_up_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0_xuli/eft_baodian_00031
+  rotate: true
+  xy: 290, 2
+  size: 214, 286
+  orig: 250, 290
+  offset: 4, 0
+  index: -1
+images/effects/skill0_xuli/eft_baodian_00033
+  rotate: true
+  xy: 1133, 2
+  size: 206, 238
+  orig: 250, 290
+  offset: 25, 14
+  index: -1
+images/effects/skill0_xuli/eft_baodian_00032
+  rotate: true
+  xy: 2, 2
+  size: 225, 286
+  orig: 250, 290
+  offset: 0, 0
+  index: -1
+images/effects/skill0_xuli/eft_baodian_00035
+  rotate: true
+  xy: 2, 229
+  size: 200, 267
+  orig: 250, 290
+  offset: 43, 19
+  index: -1
+images/effects/skill0_xuli/eft_baodian_00034
+  rotate: true
+  xy: 271, 229
+  size: 188, 272
+  orig: 250, 290
+  offset: 41, 0
+  index: -1
+images/effects/skill0_xuli/eft_baodian_00037
+  rotate: true
+  xy: 2, 431
+  size: 108, 238
+  orig: 250, 290
+  offset: 61, 14
+  index: -1
+images/effects/skill0_xuli/eft_baodian_00036
+  rotate: true
+  xy: 1029, 229
+  size: 131, 270
+  orig: 250, 290
+  offset: 56, 16
+  index: -1
+images/effects/skill0_xuli/eft_baodian_00038
+  rotate: true
+  xy: 1588, 229
+  size: 109, 238
+  orig: 250, 290
+  offset: 64, 14
+  index: -1
+images/effects/baozha0012
+  rotate: true
+  xy: 1984, 2
+  size: 65, 61
+  orig: 234, 277
+  offset: 111, 111
+  index: -1
+images/effects/baozha0011
+  rotate: false
+  xy: 1956, 229
+  size: 73, 72
+  orig: 234, 277
+  offset: 106, 100
+  index: -1
+images/effects/baozha0010
+  rotate: true
+  xy: 1828, 331
+  size: 85, 116
+  orig: 234, 277
+  offset: 98, 60
+  index: -1
+images/effects/guangdie
+  rotate: false
+  xy: 1984, 69
+  size: 56, 55
+  orig: 56, 55
+  offset: 0, 0
+  index: -1
+images/effects/skill0_xuli/kuoshankai_00032
+  rotate: true
+  xy: 1301, 229
+  size: 117, 285
+  orig: 117, 300
+  offset: 0, 11
+  index: -1
+images/effects/baozha0001
+  rotate: true
+  xy: 868, 2
+  size: 212, 263
+  orig: 234, 277
+  offset: 15, 0
+  index: -1
+images/effects/baozha0002
+  rotate: false
+  xy: 1373, 2
+  size: 207, 202
+  orig: 234, 277
+  offset: 18, 17
+  index: -1
+images/effects/baozha0003
+  rotate: false
+  xy: 1582, 2
+  size: 210, 200
+  orig: 234, 277
+  offset: 21, 13
+  index: -1
+images/effects/baozha0004
+  rotate: false
+  xy: 1794, 2
+  size: 188, 195
+  orig: 234, 277
+  offset: 18, 23
+  index: -1
+images/effects/baozha0005
+  rotate: false
+  xy: 545, 229
+  size: 172, 182
+  orig: 234, 277
+  offset: 21, 24
+  index: -1
+images/effects/baozha0006
+  rotate: false
+  xy: 719, 229
+  size: 168, 179
+  orig: 234, 277
+  offset: 26, 24
+  index: -1
+images/effects/baozha0007
+  rotate: false
+  xy: 889, 229
+  size: 138, 140
+  orig: 234, 277
+  offset: 57, 57
+  index: -1
+images/effects/baozha0008
+  rotate: true
+  xy: 1828, 229
+  size: 100, 126
+  orig: 234, 277
+  offset: 86, 58
+  index: -1
+images/effects/baozha0009
+  rotate: true
+  xy: 242, 431
+  size: 100, 125
+  orig: 234, 277
+  offset: 86, 58
+  index: -1
+images/effects/skill0_xuli/liangdian_00032
+  rotate: true
+  xy: 578, 2
+  size: 214, 288
+  orig: 350, 350
+  offset: 72, 31
+  index: -1

@@ -1,0 +1,48 @@
+
+eft_skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/shouji0003
+  rotate: false
+  xy: 239, 2
+  size: 101, 101
+  orig: 119, 119
+  offset: 10, 9
+  index: -1
+images/skill2/shouji0002
+  rotate: false
+  xy: 342, 2
+  size: 89, 88
+  orig: 119, 119
+  offset: 18, 17
+  index: -1
+images/skill2/shouji0001
+  rotate: false
+  xy: 433, 2
+  size: 60, 67
+  orig: 119, 119
+  offset: 33, 28
+  index: -1
+images/skill2/shouji0005
+  rotate: false
+  xy: 2, 2
+  size: 119, 117
+  orig: 119, 119
+  offset: 0, 2
+  index: -1
+images/skill2/shouji0004
+  rotate: false
+  xy: 123, 2
+  size: 114, 113
+  orig: 119, 119
+  offset: 3, 2
+  index: -1
+images/skill2/baodian
+  rotate: false
+  xy: 433, 71
+  size: 51, 46
+  orig: 51, 51
+  offset: 0, 5
+  index: -1

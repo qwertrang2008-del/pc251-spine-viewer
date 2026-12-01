@@ -1,0 +1,39 @@
+
+eft_skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/shangguange_00002
+  rotate: false
+  xy: 2, 2
+  size: 337, 203
+  orig: 402, 298
+  offset: 28, 42
+  index: -1
+
+eft_skill0_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/shangguange_00000
+  rotate: false
+  xy: 2, 2
+  size: 338, 178
+  orig: 402, 298
+  offset: 28, 48
+  index: -1
+
+eft_skill0_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/shangguange_00003
+  rotate: false
+  xy: 2, 2
+  size: 335, 164
+  orig: 402, 298
+  offset: 29, 57
+  index: -1

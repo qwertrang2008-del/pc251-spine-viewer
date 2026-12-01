@@ -1,0 +1,335 @@
+
+machao.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Horese_Body
+  rotate: false
+  xy: 182, 318
+  size: 161, 96
+  orig: 161, 96
+  offset: 0, 0
+  index: -1
+Horese_Leg_LA
+  rotate: false
+  xy: 111, 2
+  size: 30, 53
+  orig: 30, 53
+  offset: 0, 0
+  index: -1
+Horese_Leg_LB
+  rotate: false
+  xy: 258, 217
+  size: 27, 50
+  orig: 27, 51
+  offset: 0, 0
+  index: -1
+Horese_Leg_RA
+  rotate: false
+  xy: 287, 219
+  size: 26, 48
+  orig: 27, 48
+  offset: 0, 0
+  index: -1
+Horese_Leg_RB
+  rotate: false
+  xy: 318, 267
+  size: 23, 49
+  orig: 23, 49
+  offset: 0, 0
+  index: -1
+Horse_Cloth
+  rotate: true
+  xy: 247, 269
+  size: 47, 69
+  orig: 47, 69
+  offset: 0, 0
+  index: -1
+Horse_Eye_02
+  rotate: false
+  xy: 779, 315
+  size: 26, 18
+  orig: 26, 18
+  offset: 0, 0
+  index: -1
+Horse_Eye_03
+  rotate: true
+  xy: 727, 316
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+Horse_Head_A
+  rotate: true
+  xy: 139, 189
+  size: 71, 44
+  orig: 71, 44
+  offset: 0, 0
+  index: -1
+Horse_Head_B
+  rotate: false
+  xy: 345, 316
+  size: 108, 98
+  orig: 108, 98
+  offset: 0, 0
+  index: -1
+Horse_Head_Face
+  rotate: false
+  xy: 455, 316
+  size: 99, 98
+  orig: 100, 98
+  offset: 0, 0
+  index: -1
+Horse_Head_Hair_A
+  rotate: false
+  xy: 857, 402
+  size: 72, 44
+  orig: 73, 44
+  offset: 0, 0
+  index: -1
+Horse_Head_Hair_B
+  rotate: true
+  xy: 498, 287
+  size: 27, 51
+  orig: 27, 53
+  offset: 0, 1
+  index: -1
+Horse_Horn
+  rotate: true
+  xy: 660, 344
+  size: 55, 89
+  orig: 55, 90
+  offset: 0, 0
+  index: -1
+Horse_Neck
+  rotate: true
+  xy: 680, 401
+  size: 76, 87
+  orig: 76, 87
+  offset: 0, 0
+  index: -1
+Horse_Shield_L
+  rotate: true
+  xy: 571, 413
+  size: 64, 107
+  orig: 65, 108
+  offset: 0, 1
+  index: -1
+Horse_Shield_M
+  rotate: true
+  xy: 180, 263
+  size: 53, 65
+  orig: 53, 65
+  offset: 0, 0
+  index: -1
+Horse_Shield_R
+  rotate: true
+  xy: 2, 3
+  size: 52, 107
+  orig: 53, 107
+  offset: 0, 0
+  index: -1
+Horse_Tail
+  rotate: true
+  xy: 934, 450
+  size: 59, 73
+  orig: 59, 74
+  offset: 0, 1
+  index: -1
+Role_Arm_L
+  rotate: false
+  xy: 185, 202
+  size: 42, 59
+  orig: 42, 59
+  offset: 0, 0
+  index: -1
+Role_Arm_R
+  rotate: false
+  xy: 139, 262
+  size: 39, 57
+  orig: 39, 57
+  offset: 0, 0
+  index: -1
+Role_Belt
+  rotate: false
+  xy: 660, 322
+  size: 65, 20
+  orig: 65, 21
+  offset: 0, 0
+  index: -1
+Role_Body
+  rotate: false
+  xy: 769, 400
+  size: 86, 77
+  orig: 86, 77
+  offset: 0, 0
+  index: -1
+Role_Cloak
+  rotate: false
+  xy: 2, 188
+  size: 135, 131
+  orig: 135, 131
+  offset: 0, 0
+  index: -1
+Role_Eye_02
+  rotate: false
+  xy: 391, 266
+  size: 50, 17
+  orig: 50, 17
+  offset: 0, 0
+  index: -1
+Role_Eye_03
+  rotate: false
+  xy: 859, 336
+  size: 50, 20
+  orig: 50, 20
+  offset: 0, 0
+  index: -1
+Role_Eye_04
+  rotate: true
+  xy: 229, 210
+  size: 51, 27
+  orig: 51, 27
+  offset: 0, 0
+  index: -1
+Role_Eye_05
+  rotate: false
+  xy: 391, 285
+  size: 53, 29
+  orig: 53, 29
+  offset: 0, 0
+  index: -1
+Role_Eye_06
+  rotate: false
+  xy: 446, 285
+  size: 50, 29
+  orig: 50, 29
+  offset: 0, 0
+  index: -1
+Role_Foot_L
+  rotate: false
+  xy: 911, 333
+  size: 29, 26
+  orig: 29, 26
+  offset: 0, 0
+  index: -1
+Role_Forearm_L
+  rotate: false
+  xy: 859, 358
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+Role_Forearm_R
+  rotate: false
+  xy: 343, 270
+  size: 46, 44
+  orig: 46, 44
+  offset: 0, 0
+  index: -1
+Role_Hand_L1
+  rotate: true
+  xy: 315, 226
+  size: 39, 31
+  orig: 39, 31
+  offset: 0, 0
+  index: -1
+Role_Hand_R1
+  rotate: false
+  xy: 381, 231
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+Role_Hand_R2A
+  rotate: false
+  xy: 415, 232
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+Role_Hand_R2B
+  rotate: false
+  xy: 749, 310
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+Role_Head
+  rotate: false
+  xy: 2, 57
+  size: 129, 129
+  orig: 129, 129
+  offset: 0, 0
+  index: -1
+Role_Hip
+  rotate: true
+  xy: 831, 338
+  size: 60, 26
+  orig: 60, 26
+  offset: 0, 0
+  index: -1
+Role_Leg_L
+  rotate: false
+  xy: 348, 231
+  size: 31, 37
+  orig: 31, 37
+  offset: 0, 0
+  index: -1
+Role_Shoulder_LA
+  rotate: false
+  xy: 556, 324
+  size: 102, 87
+  orig: 102, 87
+  offset: 0, 0
+  index: -1
+Role_Shoulder_LB
+  rotate: false
+  xy: 857, 448
+  size: 75, 61
+  orig: 75, 61
+  offset: 0, 0
+  index: -1
+Role_Thigh_L
+  rotate: true
+  xy: 909, 361
+  size: 39, 29
+  orig: 39, 29
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: false
+  xy: 420, 416
+  size: 149, 61
+  orig: 153, 65
+  offset: 0, 0
+  index: -1
+Shoulder_R
+  rotate: true
+  xy: 751, 335
+  size: 63, 78
+  orig: 65, 78
+  offset: 0, 0
+  index: -1
+Weapon
+  rotate: false
+  xy: 2, 416
+  size: 416, 93
+  orig: 416, 93
+  offset: 0, 0
+  index: -1
+Weapon_B
+  rotate: false
+  xy: 420, 479
+  size: 417, 30
+  orig: 417, 30
+  offset: 0, 0
+  index: -1
+Weapon_Light
+  rotate: false
+  xy: 2, 321
+  size: 178, 93
+  orig: 416, 93
+  offset: 238, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+skill03_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/dilie_00030
+  rotate: false
+  xy: 248, 2
+  size: 160, 22
+  orig: 160, 22
+  offset: 0, 0
+  index: -1
+skill0/cengtu/kuoshankai_00000
+  rotate: true
+  xy: 2, 2
+  size: 203, 205
+  orig: 205, 205
+  offset: 2, 0
+  index: -1
+skill0/cengtu/st016660035k
+  rotate: false
+  xy: 209, 2
+  size: 37, 38
+  orig: 40, 42
+  offset: 3, 0
+  index: -1

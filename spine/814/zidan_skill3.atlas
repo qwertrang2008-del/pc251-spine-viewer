@@ -1,0 +1,76 @@
+
+zidan_skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/skill3_zidan1
+  rotate: false
+  xy: 353, 2
+  size: 65, 9
+  orig: 67, 9
+  offset: 2, 0
+  index: -1
+images/skill3/skill3_zidan2
+  rotate: false
+  xy: 100, 2
+  size: 58, 30
+  orig: 59, 30
+  offset: 1, 0
+  index: -1
+images/skill3/skill3_zidan3
+  rotate: false
+  xy: 160, 2
+  size: 54, 28
+  orig: 58, 28
+  offset: 4, 0
+  index: -1
+images/skill3/skill3_zidan4
+  rotate: false
+  xy: 288, 2
+  size: 14, 14
+  orig: 17, 17
+  offset: 1, 2
+  index: -1
+images/skill0/eft_skill0_tou
+  rotate: true
+  xy: 2, 2
+  size: 78, 96
+  orig: 116, 102
+  offset: 35, 3
+  index: -1
+images/skill1/yinfu1
+  rotate: true
+  xy: 239, 2
+  size: 19, 23
+  orig: 22, 25
+  offset: 0, 2
+  index: -1
+images/skill1/yinfu3
+  rotate: false
+  xy: 216, 2
+  size: 21, 21
+  orig: 24, 23
+  offset: 0, 2
+  index: -1
+images/skill1/yinfu2
+  rotate: true
+  xy: 264, 2
+  size: 18, 22
+  orig: 20, 25
+  offset: 0, 3
+  index: -1
+images/skill1/yinfu5
+  rotate: true
+  xy: 328, 2
+  size: 12, 23
+  orig: 14, 25
+  offset: 0, 2
+  index: -1
+images/skill1/yinfu4
+  rotate: true
+  xy: 304, 2
+  size: 12, 22
+  orig: 14, 25
+  offset: 0, 3
+  index: -1

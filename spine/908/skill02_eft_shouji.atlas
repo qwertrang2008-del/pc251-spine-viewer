@@ -1,0 +1,48 @@
+
+skill02_eft_shouji_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/eft_00030
+  rotate: false
+  xy: 2, 200
+  size: 240, 183
+  orig: 280, 200
+  offset: 13, 11
+  index: -1
+skill02/eft_00031
+  rotate: false
+  xy: 922, 2
+  size: 95, 94
+  orig: 280, 200
+  offset: 132, 61
+  index: -1
+skill02/eft_00027
+  rotate: false
+  xy: 2, 2
+  size: 233, 196
+  orig: 280, 200
+  offset: 18, 4
+  index: -1
+skill02/eft_00026
+  rotate: false
+  xy: 472, 2
+  size: 206, 191
+  orig: 280, 200
+  offset: 21, 0
+  index: -1
+skill02/eft_00029
+  rotate: false
+  xy: 680, 2
+  size: 240, 189
+  orig: 280, 200
+  offset: 14, 9
+  index: -1
+skill02/eft_00028
+  rotate: false
+  xy: 237, 2
+  size: 233, 193
+  orig: 280, 200
+  offset: 17, 7
+  index: -1

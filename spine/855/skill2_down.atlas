@@ -1,0 +1,76 @@
+
+skill2_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/yandi0009
+  rotate: false
+  xy: 239, 108
+  size: 240, 93
+  orig: 326, 110
+  offset: 33, 5
+  index: -1
+images/effects/yandi0008
+  rotate: false
+  xy: 2, 108
+  size: 235, 96
+  orig: 326, 110
+  offset: 40, 5
+  index: -1
+images/effects/yandi0001
+  rotate: false
+  xy: 306, 206
+  size: 215, 84
+  orig: 326, 110
+  offset: 68, 13
+  index: -1
+images/effects/yandi0003
+  rotate: false
+  xy: 523, 206
+  size: 297, 80
+  orig: 326, 110
+  offset: 13, 15
+  index: -1
+images/effects/yandi0002
+  rotate: false
+  xy: 723, 108
+  size: 231, 85
+  orig: 326, 110
+  offset: 42, 12
+  index: -1
+images/effects/yandi0005
+  rotate: false
+  xy: 263, 2
+  size: 287, 102
+  orig: 326, 110
+  offset: 9, 7
+  index: -1
+images/effects/yandi0004
+  rotate: false
+  xy: 2, 206
+  size: 302, 86
+  orig: 326, 110
+  offset: 11, 9
+  index: -1
+images/effects/yandi0007
+  rotate: false
+  xy: 552, 2
+  size: 256, 98
+  orig: 326, 110
+  offset: 21, 5
+  index: -1
+images/effects/yandi0006
+  rotate: false
+  xy: 2, 2
+  size: 259, 104
+  orig: 326, 110
+  offset: 18, 5
+  index: -1
+images/effects/yandi0010
+  rotate: false
+  xy: 481, 108
+  size: 240, 87
+  orig: 326, 110
+  offset: 33, 6
+  index: -1

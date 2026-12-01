@@ -1,0 +1,41 @@
+
+skill0_eft_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/xingxing_00016
+  rotate: true
+  xy: 2, 2
+  size: 172, 187
+  orig: 187, 187
+  offset: 8, 0
+  index: -1
+skill0/bingshuang_00029
+  rotate: false
+  xy: 768, 2
+  size: 240, 107
+  orig: 240, 120
+  offset: 0, 0
+  index: -1
+skill0/kuosanci_00056
+  rotate: false
+  xy: 2, 176
+  size: 354, 117
+  orig: 440, 200
+  offset: 48, 28
+  index: -1
+skill0/dilie_00068
+  rotate: false
+  xy: 191, 2
+  size: 287, 139
+  orig: 320, 200
+  offset: 16, 28
+  index: -1
+skill02/kuosan_00021
+  rotate: true
+  xy: 480, 2
+  size: 121, 286
+  orig: 160, 320
+  offset: 23, 19
+  index: -1

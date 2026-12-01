@@ -1,0 +1,110 @@
+
+eft_skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/eft_skill2/lvse_00009
+  rotate: true
+  xy: 94, 128
+  size: 88, 90
+  orig: 132, 132
+  offset: 19, 29
+  index: -1
+images/effects/eft_skill2/lvse_00008
+  rotate: true
+  xy: 2, 128
+  size: 88, 90
+  orig: 132, 132
+  offset: 19, 29
+  index: -1
+images/effects/eft_skill2/lvse_00002
+  rotate: false
+  xy: 251, 2
+  size: 117, 117
+  orig: 132, 132
+  offset: 15, 15
+  index: -1
+images/effects/eft_skill2/lvse_00001
+  rotate: true
+  xy: 2, 2
+  size: 124, 125
+  orig: 132, 132
+  offset: 6, 5
+  index: -1
+images/effects/eft_skill2/lvse_00000
+  rotate: false
+  xy: 129, 2
+  size: 120, 119
+  orig: 132, 132
+  offset: 7, 7
+  index: -1
+images/effects/eft_skill2/lvse_00006
+  rotate: true
+  xy: 375, 128
+  size: 84, 95
+  orig: 132, 132
+  offset: 22, 24
+  index: -1
+images/effects/eft_skill2/lvse_00005
+  rotate: false
+  xy: 186, 128
+  size: 88, 87
+  orig: 132, 132
+  offset: 18, 23
+  index: -1
+images/effects/eft_skill2/guang
+  rotate: false
+  xy: 370, 2
+  size: 131, 91
+  orig: 140, 96
+  offset: 5, 2
+  index: -1
+images/effects/eft_skill2/lvse_00004
+  rotate: false
+  xy: 276, 128
+  size: 97, 86
+  orig: 132, 132
+  offset: 18, 22
+  index: -1
+images/effects/eft_skill2/guang1
+  rotate: false
+  xy: 370, 95
+  size: 20, 19
+  orig: 21, 20
+  offset: 1, 0
+  index: -1
+
+eft_skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/eft_skill2/lvse_00010
+  rotate: false
+  xy: 194, 2
+  size: 62, 46
+  orig: 132, 132
+  offset: 21, 73
+  index: -1
+images/effects/eft_skill2/lvse_00003
+  rotate: false
+  xy: 99, 2
+  size: 93, 83
+  orig: 132, 132
+  offset: 19, 23
+  index: -1
+images/effects/eft_skill2/lvse_00011
+  rotate: false
+  xy: 258, 2
+  size: 62, 46
+  orig: 132, 132
+  offset: 21, 73
+  index: -1
+images/effects/eft_skill2/lvse_00007
+  rotate: true
+  xy: 2, 2
+  size: 84, 95
+  orig: 132, 132
+  offset: 22, 24
+  index: -1

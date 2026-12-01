@@ -1,0 +1,83 @@
+
+shouji_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill1_san_00001
+  rotate: true
+  xy: 296, 101
+  size: 52, 98
+  orig: 97, 120
+  offset: 25, 12
+  index: -1
+images/effect/skill1_san_00000
+  rotate: true
+  xy: 396, 101
+  size: 48, 77
+  orig: 97, 120
+  offset: 28, 30
+  index: -1
+images/effect/skill1_san_00003
+  rotate: true
+  xy: 395, 2
+  size: 67, 114
+  orig: 97, 120
+  offset: 14, 3
+  index: -1
+images/effect/skill1_san_00002
+  rotate: true
+  xy: 2, 101
+  size: 63, 103
+  orig: 97, 120
+  offset: 17, 12
+  index: -1
+images/effect/skill1_san_00005
+  rotate: true
+  xy: 107, 101
+  size: 59, 108
+  orig: 97, 120
+  offset: 13, 10
+  index: -1
+images/effect/skill1_san_00004
+  rotate: true
+  xy: 276, 2
+  size: 68, 117
+  orig: 97, 120
+  offset: 13, 3
+  index: -1
+images/effect/skill1_attack_00000
+  rotate: true
+  xy: 217, 101
+  size: 54, 77
+  orig: 97, 98
+  offset: 0, 16
+  index: -1
+images/effect/skill1_attack_00001
+  rotate: false
+  xy: 193, 2
+  size: 81, 84
+  orig: 97, 98
+  offset: 0, 12
+  index: -1
+images/effect/skill1_attack_00002
+  rotate: false
+  xy: 102, 2
+  size: 89, 89
+  orig: 97, 98
+  offset: 0, 7
+  index: -1
+images/effect/skill1_attack_00003
+  rotate: true
+  xy: 2, 2
+  size: 97, 98
+  orig: 97, 98
+  offset: 0, 0
+  index: -1
+images/effect/skill1_san_00006
+  rotate: true
+  xy: 2, 166
+  size: 44, 73
+  orig: 97, 120
+  offset: 28, 20
+  index: -1

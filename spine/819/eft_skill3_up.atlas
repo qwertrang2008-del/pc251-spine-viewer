@@ -1,0 +1,139 @@
+
+eft_skill3_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/baodian
+  rotate: false
+  xy: 907, 163
+  size: 51, 46
+  orig: 51, 51
+  offset: 0, 5
+  index: -1
+images/skill3/shouji20018
+  rotate: true
+  xy: 2, 163
+  size: 131, 144
+  orig: 276, 192
+  offset: 63, 19
+  index: -1
+images/skill3/xxx
+  rotate: false
+  xy: 847, 135
+  size: 22, 26
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+images/skill3/shouji20014
+  rotate: true
+  xy: 178, 2
+  size: 155, 173
+  orig: 276, 192
+  offset: 65, 18
+  index: -1
+images/skill3/shouji20016
+  rotate: true
+  xy: 847, 2
+  size: 131, 171
+  orig: 276, 192
+  offset: 64, 20
+  index: -1
+images/skill3/shouji20010
+  rotate: true
+  xy: 525, 2
+  size: 134, 172
+  orig: 276, 192
+  offset: 51, 20
+  index: -1
+images/skill3/shouji20012
+  rotate: true
+  xy: 2, 2
+  size: 159, 174
+  orig: 276, 192
+  offset: 46, 18
+  index: -1
+images/skill3/shouji20024
+  rotate: true
+  xy: 148, 163
+  size: 131, 132
+  orig: 276, 192
+  offset: 84, 19
+  index: -1
+images/skill3/shouji20026
+  rotate: false
+  xy: 431, 163
+  size: 134, 128
+  orig: 276, 192
+  offset: 69, 23
+  index: -1
+images/skill3/shouji20020
+  rotate: false
+  xy: 282, 163
+  size: 147, 129
+  orig: 276, 192
+  offset: 62, 19
+  index: -1
+images/skill3/shouji20022
+  rotate: false
+  xy: 699, 2
+  size: 146, 134
+  orig: 276, 192
+  offset: 70, 16
+  index: -1
+images/skill3/shouji20028
+  rotate: true
+  xy: 678, 296
+  size: 63, 126
+  orig: 276, 192
+  offset: 112, 23
+  index: -1
+images/skill3/shouji20008
+  rotate: true
+  xy: 353, 2
+  size: 136, 170
+  orig: 276, 192
+  offset: 67, 22
+  index: -1
+images/skill3/shouji20003
+  rotate: false
+  xy: 406, 296
+  size: 270, 67
+  orig: 276, 192
+  offset: 4, 12
+  index: -1
+images/skill3/shouji20002
+  rotate: false
+  xy: 2, 296
+  size: 268, 68
+  orig: 276, 192
+  offset: 4, 20
+  index: -1
+images/skill3/shouji20001
+  rotate: false
+  xy: 272, 296
+  size: 132, 67
+  orig: 276, 192
+  offset: 28, 28
+  index: -1
+images/skill3/shouji20006
+  rotate: true
+  xy: 735, 163
+  size: 89, 170
+  orig: 276, 192
+  offset: 89, 22
+  index: -1
+images/skill3/shouji20005
+  rotate: false
+  xy: 567, 163
+  size: 166, 93
+  orig: 276, 192
+  offset: 34, 9
+  index: -1
+images/skill3/shouji20004
+  rotate: false
+  xy: 2, 366
+  size: 267, 60
+  orig: 276, 192
+  offset: 5, 5
+  index: -1

@@ -1,0 +1,47 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill3/skill3_bao
+  rotate: false
+  xy: 367, 2
+  size: 40, 55
+  orig: 40, 55
+  offset: 0, 0
+  index: -1
+images/effect/skill3/b01
+  rotate: false
+  xy: 191, 2
+  size: 174, 122
+  orig: 174, 122
+  offset: 0, 0
+  index: -1
+images/effect/skill3/b02
+  rotate: false
+  xy: 2, 2
+  size: 187, 169
+  orig: 187, 169
+  offset: 0, 0
+  index: -1
+
+skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill3/b03
+  rotate: true
+  xy: 150, 2
+  size: 93, 154
+  orig: 93, 154
+  offset: 0, 0
+  index: -1
+images/effect/skill3/03
+  rotate: false
+  xy: 2, 2
+  size: 146, 121
+  orig: 164, 128
+  offset: 9, 7
+  index: -1

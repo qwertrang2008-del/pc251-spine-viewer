@@ -1,0 +1,111 @@
+
+skill1_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_zidan/skill1_zidan_00022
+  rotate: false
+  xy: 250, 2
+  size: 48, 19
+  orig: 50, 25
+  offset: 0, 1
+  index: -1
+skill1_zidan/skill1_zidan_00028
+  rotate: false
+  xy: 150, 24
+  size: 49, 18
+  orig: 50, 25
+  offset: 0, 2
+  index: -1
+skill1_zidan/skill1_zidan_00029
+  rotate: false
+  xy: 350, 2
+  size: 50, 19
+  orig: 50, 25
+  offset: 0, 1
+  index: -1
+skill1_zidan/skill1_zidan_00018
+  rotate: false
+  xy: 54, 2
+  size: 44, 19
+  orig: 50, 25
+  offset: 4, 1
+  index: -1
+skill1_zidan/skill1_zidan_00019
+  rotate: false
+  xy: 100, 2
+  size: 46, 19
+  orig: 50, 25
+  offset: 2, 1
+  index: -1
+skill1_zidan/skill1_zidan_00030
+  rotate: false
+  xy: 402, 2
+  size: 48, 19
+  orig: 50, 25
+  offset: 0, 1
+  index: -1
+skill1_zidan/skill1_zidan_00031
+  rotate: false
+  xy: 201, 24
+  size: 49, 18
+  orig: 50, 25
+  offset: 0, 2
+  index: -1
+skill1_zidan/skill1_zidan_00021
+  rotate: false
+  xy: 199, 2
+  size: 49, 19
+  orig: 50, 25
+  offset: 0, 1
+  index: -1
+skill1_zidan/skill1_zidan_00020
+  rotate: false
+  xy: 148, 2
+  size: 49, 19
+  orig: 50, 25
+  offset: 0, 1
+  index: -1
+skill1_zidan/skill1_zidan_00023
+  rotate: false
+  xy: 300, 2
+  size: 48, 19
+  orig: 50, 25
+  offset: 0, 1
+  index: -1
+skill1_zidan/skill1_zidan_00017
+  rotate: false
+  xy: 2, 2
+  size: 50, 20
+  orig: 50, 25
+  offset: 0, 0
+  index: -1
+skill1_zidan/skill1_zidan_00025
+  rotate: false
+  xy: 2, 24
+  size: 47, 18
+  orig: 50, 25
+  offset: 1, 2
+  index: -1
+skill1_zidan/skill1_zidan_00024
+  rotate: false
+  xy: 452, 2
+  size: 48, 18
+  orig: 50, 25
+  offset: 0, 2
+  index: -1
+skill1_zidan/skill1_zidan_00027
+  rotate: false
+  xy: 100, 24
+  size: 48, 18
+  orig: 50, 25
+  offset: 0, 2
+  index: -1
+skill1_zidan/skill1_zidan_00026
+  rotate: false
+  xy: 51, 24
+  size: 47, 18
+  orig: 50, 25
+  offset: 0, 2
+  index: -1

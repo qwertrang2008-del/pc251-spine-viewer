@@ -1,0 +1,90 @@
+
+skill03_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/kuosan_00016
+  rotate: true
+  xy: 187, 2
+  size: 166, 184
+  orig: 240, 240
+  offset: 28, 27
+  index: -1
+skill03/kuosan_00014
+  rotate: false
+  xy: 373, 2
+  size: 132, 154
+  orig: 240, 240
+  offset: 50, 46
+  index: -1
+skill03/kuosan_00015
+  rotate: true
+  xy: 2, 2
+  size: 169, 183
+  orig: 240, 240
+  offset: 27, 29
+  index: -1
+skill03/kuosan_00013
+  rotate: false
+  xy: 507, 2
+  size: 110, 134
+  orig: 240, 240
+  offset: 61, 53
+  index: -1
+skill03/dianmao_00013
+  rotate: true
+  xy: 222, 173
+  size: 96, 102
+  orig: 120, 120
+  offset: 10, 0
+  index: -1
+skill03/dianmao_00027
+  rotate: false
+  xy: 326, 173
+  size: 98, 92
+  orig: 120, 120
+  offset: 22, 0
+  index: -1
+skill03/dianmao_00025
+  rotate: true
+  xy: 112, 173
+  size: 97, 108
+  orig: 120, 120
+  offset: 4, 7
+  index: -1
+skill03/dianmao_00017
+  rotate: false
+  xy: 619, 2
+  size: 100, 107
+  orig: 120, 120
+  offset: 3, 2
+  index: -1
+skill03/dianmao_00019
+  rotate: false
+  xy: 823, 2
+  size: 99, 107
+  orig: 120, 120
+  offset: 3, 5
+  index: -1
+skill03/dianmao_00015
+  rotate: false
+  xy: 924, 2
+  size: 98, 106
+  orig: 120, 120
+  offset: 6, 0
+  index: -1
+skill03/dianmao_00023
+  rotate: true
+  xy: 2, 173
+  size: 97, 108
+  orig: 120, 120
+  offset: 4, 6
+  index: -1
+skill03/dianmao_00021
+  rotate: false
+  xy: 721, 2
+  size: 100, 107
+  orig: 120, 120
+  offset: 2, 6
+  index: -1

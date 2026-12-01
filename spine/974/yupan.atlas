@@ -1,0 +1,40 @@
+
+yupan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/zhunxin01
+  rotate: true
+  xy: 2, 2
+  size: 249, 254
+  orig: 256, 256
+  offset: 5, 1
+  index: -1
+skill0/zhunxin02
+  rotate: false
+  xy: 447, 2
+  size: 30, 30
+  orig: 256, 256
+  offset: 113, 113
+  index: -1
+skill0/zhunxin03
+  rotate: false
+  xy: 258, 2
+  size: 187, 186
+  orig: 256, 256
+  offset: 35, 35
+  index: -1
+
+yupan_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/zhunxin04
+  rotate: false
+  xy: 2, 2
+  size: 159, 156
+  orig: 256, 256
+  offset: 49, 50
+  index: -1

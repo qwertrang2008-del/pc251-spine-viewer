@@ -1,0 +1,20 @@
+
+skill03_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/zidankeng_00050
+  rotate: false
+  xy: 108, 2
+  size: 65, 29
+  orig: 80, 48
+  offset: 9, 9
+  index: -1
+skill03/guangdian_00041
+  rotate: true
+  xy: 2, 2
+  size: 103, 104
+  orig: 112, 112
+  offset: 5, 4
+  index: -1

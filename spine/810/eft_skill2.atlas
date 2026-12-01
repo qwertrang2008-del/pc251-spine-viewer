@@ -1,0 +1,223 @@
+
+eft_skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/jiaxue_up_00003
+  rotate: true
+  xy: 107, 270
+  size: 92, 103
+  orig: 105, 105
+  offset: 6, 0
+  index: -1
+images/skill2/jiaxue_up_00005
+  rotate: false
+  xy: 141, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00004
+  rotate: false
+  xy: 888, 2
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00007
+  rotate: false
+  xy: 331, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00006
+  rotate: false
+  xy: 236, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00009
+  rotate: false
+  xy: 426, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/g_00001
+  rotate: false
+  xy: 312, 2
+  size: 163, 119
+  orig: 190, 167
+  offset: 7, 1
+  index: -1
+images/skill2/g_00002
+  rotate: false
+  xy: 2, 2
+  size: 175, 158
+  orig: 190, 167
+  offset: 7, 2
+  index: -1
+images/skill2/0_00000
+  rotate: false
+  xy: 477, 2
+  size: 118, 119
+  orig: 119, 119
+  offset: 1, 0
+  index: -1
+images/skill2/g_00004
+  rotate: false
+  xy: 597, 2
+  size: 142, 110
+  orig: 190, 167
+  offset: 43, 49
+  index: -1
+images/skill2/g_00005
+  rotate: false
+  xy: 741, 2
+  size: 145, 110
+  orig: 190, 167
+  offset: 45, 49
+  index: -1
+images/skill2/g_00006
+  rotate: false
+  xy: 2, 162
+  size: 137, 106
+  orig: 190, 167
+  offset: 44, 52
+  index: -1
+images/skill2/jiaxue_up_00011
+  rotate: true
+  xy: 317, 270
+  size: 92, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/g_00000
+  rotate: false
+  xy: 422, 270
+  size: 123, 74
+  orig: 190, 167
+  offset: 15, 1
+  index: -1
+images/skill2/jia0008
+  rotate: true
+  xy: 547, 270
+  size: 46, 106
+  orig: 48, 112
+  offset: 0, 5
+  index: -1
+images/skill2/jia0005
+  rotate: true
+  xy: 2, 365
+  size: 41, 110
+  orig: 48, 112
+  offset: 2, 2
+  index: -1
+images/skill2/jiaxue_up_00008
+  rotate: true
+  xy: 212, 270
+  size: 92, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jia0004
+  rotate: false
+  xy: 983, 2
+  size: 41, 94
+  orig: 48, 112
+  offset: 2, 12
+  index: -1
+images/skill2/jiaxue_up_00012
+  rotate: false
+  xy: 616, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00013
+  rotate: false
+  xy: 711, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00010
+  rotate: false
+  xy: 521, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/g_00003
+  rotate: false
+  xy: 179, 2
+  size: 131, 133
+  orig: 190, 167
+  offset: 49, 32
+  index: -1
+images/skill2/jiaxue_up_00016
+  rotate: true
+  xy: 2, 270
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00014
+  rotate: false
+  xy: 806, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jiaxue_up_00015
+  rotate: false
+  xy: 901, 162
+  size: 93, 103
+  orig: 105, 105
+  offset: 5, 0
+  index: -1
+images/skill2/jia0002
+  rotate: true
+  xy: 597, 114
+  size: 46, 108
+  orig: 48, 112
+  offset: 0, 3
+  index: -1
+images/skill2/jia0003
+  rotate: true
+  xy: 655, 270
+  size: 44, 102
+  orig: 48, 112
+  offset: 1, 6
+  index: -1
+images/skill2/jia0006
+  rotate: true
+  xy: 867, 270
+  size: 42, 104
+  orig: 48, 112
+  offset: 1, 5
+  index: -1
+images/skill2/jia0001
+  rotate: true
+  xy: 741, 114
+  size: 46, 109
+  orig: 48, 112
+  offset: 0, 3
+  index: -1
+images/skill1/down1_00000
+  rotate: false
+  xy: 983, 98
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+images/skill2/jia0007
+  rotate: true
+  xy: 759, 270
+  size: 43, 106
+  orig: 48, 112
+  offset: 1, 4
+  index: -1

@@ -1,0 +1,69 @@
+
+skill2_buff_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/liuguangguangyun_00007
+  rotate: false
+  xy: 2, 144
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1
+images/effects/bufftubiao
+  rotate: false
+  xy: 148, 144
+  size: 94, 97
+  orig: 142, 138
+  offset: 18, 26
+  index: -1
+images/effects/liuguangguangyun_00006
+  rotate: false
+  xy: 878, 2
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1
+images/effects/liuguangguangyun_00004
+  rotate: false
+  xy: 586, 2
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1
+images/effects/liuguangguangyun_00005
+  rotate: false
+  xy: 732, 2
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1
+images/effects/liuguangguangyun_00002
+  rotate: false
+  xy: 294, 2
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1
+images/effects/liuguangguangyun_00003
+  rotate: false
+  xy: 440, 2
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1
+images/effects/liuguangguangyun_00000
+  rotate: false
+  xy: 2, 2
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1
+images/effects/liuguangguangyun_00001
+  rotate: false
+  xy: 148, 2
+  size: 144, 140
+  orig: 182, 270
+  offset: 19, 65
+  index: -1

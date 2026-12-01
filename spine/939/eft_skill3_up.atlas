@@ -1,0 +1,102 @@
+
+eft_skill3_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03eft/xingxing
+  rotate: false
+  xy: 926, 252
+  size: 49, 49
+  orig: 49, 49
+  offset: 0, 0
+  index: -1
+skill03eft/guangci_00019
+  rotate: false
+  xy: 764, 218
+  size: 210, 30
+  orig: 210, 39
+  offset: 0, 2
+  index: -1
+skill03eft/biaoxue_00019
+  rotate: false
+  xy: 530, 2
+  size: 232, 234
+  orig: 280, 280
+  offset: 11, 23
+  index: -1
+skill03eft/guanyuyingzi_00019
+  rotate: false
+  xy: 466, 252
+  size: 290, 184
+  orig: 358, 256
+  offset: 27, 46
+  index: -1
+skill03eft/biaoxue_00022
+  rotate: false
+  xy: 2, 252
+  size: 249, 212
+  orig: 280, 280
+  offset: 11, 24
+  index: -1
+skill03eft/biaoxue_00023
+  rotate: false
+  xy: 764, 2
+  size: 242, 214
+  orig: 280, 280
+  offset: 11, 24
+  index: -1
+skill03eft/biaoxue_00020
+  rotate: false
+  xy: 267, 2
+  size: 261, 244
+  orig: 280, 280
+  offset: 11, 4
+  index: -1
+skill03eft/biaoxue_00021
+  rotate: false
+  xy: 2, 2
+  size: 263, 248
+  orig: 280, 280
+  offset: 11, 0
+  index: -1
+skill03eft/biaoxue_00024
+  rotate: false
+  xy: 253, 252
+  size: 211, 188
+  orig: 280, 280
+  offset: 15, 25
+  index: -1
+skill03eft/biaoxue_00025
+  rotate: false
+  xy: 758, 252
+  size: 166, 134
+  orig: 280, 280
+  offset: 43, 77
+  index: -1
+
+eft_skill3_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03eft/xingxing_00019
+  rotate: false
+  xy: 2, 2
+  size: 276, 162
+  orig: 280, 205
+  offset: 4, 28
+  index: -1
+
+eft_skill3_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03eft/lasi_00019
+  rotate: false
+  xy: 2, 2
+  size: 268, 119
+  orig: 280, 140
+  offset: 8, 9
+  index: -1

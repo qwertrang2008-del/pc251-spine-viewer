@@ -1,0 +1,151 @@
+
+skill0_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/cengtu/kuoshankai_00000
+  rotate: false
+  xy: 158, 2
+  size: 152, 154
+  orig: 154, 154
+  offset: 2, 0
+  index: -1
+skill0/xuli_00026
+  rotate: false
+  xy: 421, 158
+  size: 84, 52
+  orig: 240, 132
+  offset: 29, 66
+  index: -1
+skill0/xuli_00019
+  rotate: false
+  xy: 312, 2
+  size: 180, 92
+  orig: 240, 132
+  offset: 11, 27
+  index: -1
+skill0/xuli_00023
+  rotate: false
+  xy: 312, 96
+  size: 123, 58
+  orig: 240, 132
+  offset: 21, 61
+  index: -1
+skill0/xuli_00017
+  rotate: false
+  xy: 2, 158
+  size: 206, 95
+  orig: 240, 132
+  offset: 11, 23
+  index: -1
+skill0/guang_00020
+  rotate: false
+  xy: 2, 2
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+skill0/xuli_00015
+  rotate: false
+  xy: 210, 158
+  size: 209, 93
+  orig: 240, 132
+  offset: 12, 23
+  index: -1
+skill0/xuli_00029
+  rotate: false
+  xy: 421, 212
+  size: 58, 39
+  orig: 240, 132
+  offset: 29, 67
+  index: -1
+
+skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/xuli_00027
+  rotate: false
+  xy: 217, 186
+  size: 84, 52
+  orig: 240, 132
+  offset: 29, 66
+  index: -1
+skill0/xuli_00024
+  rotate: false
+  xy: 104, 186
+  size: 111, 53
+  orig: 240, 132
+  offset: 22, 66
+  index: -1
+skill0/xuli_00025
+  rotate: false
+  xy: 2, 186
+  size: 100, 54
+  orig: 240, 132
+  offset: 22, 65
+  index: -1
+skill0/xuli_00009
+  rotate: false
+  xy: 2, 2
+  size: 166, 90
+  orig: 240, 132
+  offset: 62, 23
+  index: -1
+skill0/xuli_00021
+  rotate: false
+  xy: 312, 94
+  size: 148, 71
+  orig: 240, 132
+  offset: 12, 48
+  index: -1
+skill0/xuli_00013
+  rotate: false
+  xy: 2, 94
+  size: 205, 90
+  orig: 240, 132
+  offset: 18, 23
+  index: -1
+skill0/xuli_00005
+  rotate: false
+  xy: 209, 94
+  size: 101, 83
+  orig: 240, 132
+  offset: 124, 27
+  index: -1
+skill0/xuli_00011
+  rotate: false
+  xy: 170, 2
+  size: 192, 90
+  orig: 240, 132
+  offset: 34, 23
+  index: -1
+skill0/xuli_00007
+  rotate: false
+  xy: 364, 2
+  size: 125, 87
+  orig: 240, 132
+  offset: 101, 26
+  index: -1
+skill0/xuli_00028
+  rotate: false
+  xy: 303, 186
+  size: 72, 48
+  orig: 240, 132
+  offset: 29, 67
+  index: -1
+
+skill0_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/xuli_00022
+  rotate: false
+  xy: 2, 2
+  size: 148, 71
+  orig: 240, 132
+  offset: 12, 48
+  index: -1

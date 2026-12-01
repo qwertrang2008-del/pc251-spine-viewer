@@ -1,0 +1,41 @@
+
+skill03_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/kuoshan_00018
+  rotate: false
+  xy: 2, 91
+  size: 141, 62
+  orig: 156, 72
+  offset: 11, 0
+  index: -1
+skill03/kuoshan01_00018
+  rotate: false
+  xy: 335, 2
+  size: 141, 62
+  orig: 156, 72
+  offset: 11, 0
+  index: -1
+skill03/dilie_00018
+  rotate: false
+  xy: 2, 2
+  size: 173, 87
+  orig: 180, 120
+  offset: 6, 12
+  index: -1
+skill03/daliangdian_00018
+  rotate: false
+  xy: 177, 2
+  size: 156, 86
+  orig: 156, 120
+  offset: 0, 11
+  index: -1
+skill03/guangquan_00018
+  rotate: false
+  xy: 145, 91
+  size: 88, 37
+  orig: 156, 72
+  offset: 38, 16
+  index: -1

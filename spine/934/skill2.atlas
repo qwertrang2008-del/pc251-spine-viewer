@@ -1,0 +1,181 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill2/gx_00000
+  rotate: true
+  xy: 331, 72
+  size: 40, 54
+  orig: 45, 60
+  offset: 4, 1
+  index: -1
+images/effects/guangjian1
+  rotate: false
+  xy: 365, 59
+  size: 53, 7
+  orig: 55, 8
+  offset: 2, 0
+  index: -1
+images/effects/chongjibo
+  rotate: false
+  xy: 78, 2
+  size: 76, 66
+  orig: 76, 66
+  offset: 0, 0
+  index: -1
+images/effects/skill2/sk2_ju0008
+  rotate: true
+  xy: 228, 2
+  size: 61, 67
+  orig: 110, 156
+  offset: 27, 43
+  index: -1
+images/effects/skill2/gong
+  rotate: true
+  xy: 387, 72
+  size: 33, 45
+  orig: 35, 47
+  offset: 0, 1
+  index: -1
+images/effects/skill2/sk2_ju0006
+  rotate: true
+  xy: 2, 2
+  size: 68, 74
+  orig: 110, 156
+  offset: 20, 44
+  index: -1
+images/effects/skill2/sk2_ju0007
+  rotate: true
+  xy: 156, 2
+  size: 65, 70
+  orig: 110, 156
+  offset: 23, 44
+  index: -1
+images/effects/skill2/sk2_ju0004
+  rotate: true
+  xy: 2, 72
+  size: 51, 55
+  orig: 110, 156
+  offset: 26, 58
+  index: -1
+images/effects/skill2/sk2_ju0005
+  rotate: true
+  xy: 432, 2
+  size: 52, 57
+  orig: 110, 156
+  offset: 27, 55
+  index: -1
+images/effects/skill2/sk2_ju0002
+  rotate: true
+  xy: 175, 72
+  size: 49, 52
+  orig: 110, 156
+  offset: 24, 63
+  index: -1
+images/effects/skill2/sk2_ju0003
+  rotate: true
+  xy: 120, 72
+  size: 50, 53
+  orig: 110, 156
+  offset: 25, 61
+  index: -1
+images/effects/skill2/sk2_ju0001
+  rotate: false
+  xy: 229, 72
+  size: 47, 49
+  orig: 110, 156
+  offset: 23, 67
+  index: -1
+images/effects/skill2/sk2_ju0009
+  rotate: true
+  xy: 297, 2
+  size: 58, 66
+  orig: 110, 156
+  offset: 30, 43
+  index: -1
+images/effects/skill2/quan
+  rotate: true
+  xy: 434, 72
+  size: 30, 76
+  orig: 35, 78
+  offset: 0, 2
+  index: -1
+images/effects/skill2/sk2_ju0011
+  rotate: true
+  xy: 59, 72
+  size: 51, 59
+  orig: 110, 156
+  offset: 36, 42
+  index: -1
+images/effects/skill2/sk2_ju0010
+  rotate: true
+  xy: 365, 2
+  size: 55, 65
+  orig: 110, 156
+  offset: 33, 43
+  index: -1
+images/effects/skill2/sk2_ju0012
+  rotate: true
+  xy: 278, 72
+  size: 47, 51
+  orig: 110, 156
+  offset: 40, 42
+  index: -1
+images/effects/eft_skill2/guang1
+  rotate: false
+  xy: 432, 56
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+images/effects/sk2huojian0007
+  rotate: false
+  xy: 491, 23
+  size: 19, 18
+  orig: 52, 25
+  offset: 33, 7
+  index: -1
+images/effects/sk2huojian0006
+  rotate: false
+  xy: 491, 2
+  size: 19, 19
+  orig: 52, 25
+  offset: 33, 6
+  index: -1
+images/effects/sk2huojian0005
+  rotate: false
+  xy: 209, 125
+  size: 35, 22
+  orig: 52, 25
+  offset: 17, 3
+  index: -1
+images/effects/sk2huojian0004
+  rotate: false
+  xy: 163, 125
+  size: 44, 24
+  orig: 52, 25
+  offset: 8, 1
+  index: -1
+images/effects/sk2huojian0003
+  rotate: false
+  xy: 110, 125
+  size: 51, 24
+  orig: 52, 25
+  offset: 1, 1
+  index: -1
+images/effects/sk2huojian0002
+  rotate: false
+  xy: 56, 125
+  size: 52, 24
+  orig: 52, 25
+  offset: 0, 1
+  index: -1
+images/effects/sk2huojian0001
+  rotate: false
+  xy: 2, 125
+  size: 52, 24
+  orig: 52, 25
+  offset: 0, 1
+  index: -1

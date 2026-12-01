@@ -1,0 +1,104 @@
+
+eft_skill2_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill3/skill3_d_6
+  rotate: true
+  xy: 114, 99
+  size: 58, 113
+  orig: 103, 143
+  offset: 30, 13
+  index: -1
+images/effect/skill3/skill3_d_11
+  rotate: false
+  xy: 384, 65
+  size: 42, 30
+  orig: 47, 49
+  offset: 2, 15
+  index: -1
+images/effect/skill3/skill3_d_10
+  rotate: false
+  xy: 200, 159
+  size: 42, 33
+  orig: 47, 50
+  offset: 2, 14
+  index: -1
+images/effect/skill3/skill3_d_7
+  rotate: false
+  xy: 447, 99
+  size: 42, 35
+  orig: 50, 50
+  offset: 2, 13
+  index: -1
+images/effect/skill3/skill3_d_5
+  rotate: true
+  xy: 337, 99
+  size: 55, 108
+  orig: 103, 130
+  offset: 35, 5
+  index: -1
+images/effect/skill3/skill3_d_4
+  rotate: true
+  xy: 2, 159
+  size: 51, 108
+  orig: 103, 130
+  offset: 36, 5
+  index: -1
+images/effect/skill3/skill3_d_3
+  rotate: true
+  xy: 2, 99
+  size: 58, 110
+  orig: 103, 130
+  offset: 25, 4
+  index: -1
+images/effect/skill3/skill3_d_2
+  rotate: true
+  xy: 384, 2
+  size: 61, 111
+  orig: 103, 130
+  offset: 21, 4
+  index: -1
+images/effect/skill3/skill3_d_1
+  rotate: true
+  xy: 229, 99
+  size: 56, 106
+  orig: 103, 130
+  offset: 25, 4
+  index: -1
+images/effect/skill3/skill3_d_0
+  rotate: true
+  xy: 146, 2
+  size: 78, 111
+  orig: 103, 130
+  offset: 15, 4
+  index: -1
+images/effect/skill3/skill3_a0010
+  rotate: false
+  xy: 2, 2
+  size: 142, 95
+  orig: 160, 118
+  offset: 6, 16
+  index: -1
+images/effect/skill3/skill3_a0011
+  rotate: false
+  xy: 259, 2
+  size: 123, 63
+  orig: 160, 118
+  offset: 22, 27
+  index: -1
+images/effect/skill3/skill3_d_9
+  rotate: false
+  xy: 156, 159
+  size: 42, 34
+  orig: 47, 51
+  offset: 2, 14
+  index: -1
+images/effect/skill3/skill3_d_8
+  rotate: false
+  xy: 112, 159
+  size: 42, 34
+  orig: 47, 50
+  offset: 2, 13
+  index: -1

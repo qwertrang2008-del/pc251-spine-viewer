@@ -1,0 +1,48 @@
+
+skill02_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/skill02_zidan_00004
+  rotate: false
+  xy: 202, 73
+  size: 195, 48
+  orig: 200, 50
+  offset: 0, 2
+  index: -1
+skill02/skill02_zidan_00002
+  rotate: false
+  xy: 2, 123
+  size: 194, 47
+  orig: 200, 50
+  offset: 1, 3
+  index: -1
+skill02/skill02_zidan_00003
+  rotate: false
+  xy: 2, 73
+  size: 198, 48
+  orig: 200, 50
+  offset: 0, 2
+  index: -1
+skill02/skill02_zidan_00000
+  rotate: false
+  xy: 104, 2
+  size: 187, 48
+  orig: 200, 50
+  offset: 0, 2
+  index: -1
+skill02/skill02_zidan_00001
+  rotate: false
+  xy: 293, 2
+  size: 191, 48
+  orig: 200, 50
+  offset: 0, 2
+  index: -1
+skill02/guang_00000
+  rotate: false
+  xy: 2, 2
+  size: 100, 69
+  orig: 100, 70
+  offset: 0, 0
+  index: -1

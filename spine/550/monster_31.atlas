@@ -1,0 +1,153 @@
+
+monster_31.png
+size: 239,239
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gz_0
+  rotate: false
+  xy: 95, 9
+  size: 26, 53
+  orig: 26, 53
+  offset: 0, 0
+  index: -1
+gz_1
+  rotate: false
+  xy: 113, 178
+  size: 58, 60
+  orig: 58, 60
+  offset: 0, 0
+  index: -1
+gz_10
+  rotate: false
+  xy: 199, 132
+  size: 32, 45
+  orig: 32, 45
+  offset: 0, 0
+  index: -1
+gz_11
+  rotate: true
+  xy: 1, 33
+  size: 100, 50
+  orig: 100, 50
+  offset: 0, 0
+  index: -1
+gz_12
+  rotate: true
+  xy: 172, 202
+  size: 36, 57
+  orig: 36, 57
+  offset: 0, 0
+  index: -1
+gz_13
+  rotate: true
+  xy: 122, 12
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+gz_14
+  rotate: false
+  xy: 187, 4
+  size: 45, 27
+  orig: 45, 27
+  offset: 0, 0
+  index: -1
+gz_15
+  rotate: false
+  xy: 199, 84
+  size: 22, 47
+  orig: 22, 47
+  offset: 0, 0
+  index: -1
+gz_16
+  rotate: true
+  xy: 1, 1
+  size: 31, 44
+  orig: 31, 44
+  offset: 0, 0
+  index: -1
+gz_17
+  rotate: true
+  xy: 152, 3
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+gz_18
+  rotate: true
+  xy: 154, 32
+  size: 41, 44
+  orig: 41, 44
+  offset: 0, 0
+  index: -1
+gz_19
+  rotate: false
+  xy: 1, 134
+  size: 111, 104
+  orig: 111, 104
+  offset: 0, 0
+  index: -1
+gz_2
+  rotate: true
+  xy: 113, 117
+  size: 60, 54
+  orig: 60, 54
+  offset: 0, 0
+  index: -1
+gz_20
+  rotate: true
+  xy: 168, 74
+  size: 103, 30
+  orig: 103, 30
+  offset: 0, 0
+  index: -1
+gz_3
+  rotate: false
+  xy: 52, 67
+  size: 52, 66
+  orig: 52, 66
+  offset: 0, 0
+  index: -1
+gz_4
+  rotate: false
+  xy: 52, 16
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+gz_5
+  rotate: true
+  xy: 122, 30
+  size: 32, 29
+  orig: 32, 29
+  offset: 0, 0
+  index: -1
+gz_6
+  rotate: true
+  xy: 105, 63
+  size: 53, 48
+  orig: 53, 48
+  offset: 0, 0
+  index: -1
+gz_7
+  rotate: false
+  xy: 172, 178
+  size: 29, 23
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+gz_8
+  rotate: false
+  xy: 199, 37
+  size: 18, 46
+  orig: 18, 46
+  offset: 0, 0
+  index: -1
+gz_9
+  rotate: true
+  xy: 46, 1
+  size: 14, 35
+  orig: 14, 35
+  offset: 0, 0
+  index: -1

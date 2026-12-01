@@ -1,0 +1,97 @@
+
+monster_21.png
+size: 217,217
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mozu_0
+  rotate: false
+  xy: 1, 126
+  size: 92, 90
+  orig: 92, 90
+  offset: 0, 0
+  index: -1
+mozu_1
+  rotate: true
+  xy: 45, 56
+  size: 29, 48
+  orig: 29, 48
+  offset: 0, 0
+  index: -1
+mozu_10
+  rotate: false
+  xy: 84, 15
+  size: 37, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+mozu_11
+  rotate: false
+  xy: 1, 12
+  size: 82, 41
+  orig: 82, 41
+  offset: 0, 0
+  index: -1
+mozu_12
+  rotate: true
+  xy: 186, 54
+  size: 103, 30
+  orig: 103, 30
+  offset: 0, 0
+  index: -1
+mozu_2
+  rotate: false
+  xy: 94, 158
+  size: 95, 58
+  orig: 95, 58
+  offset: 0, 0
+  index: -1
+mozu_3
+  rotate: true
+  xy: 1, 79
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+mozu_4
+  rotate: true
+  xy: 94, 107
+  size: 50, 91
+  orig: 50, 91
+  offset: 0, 0
+  index: -1
+mozu_5
+  rotate: true
+  xy: 94, 66
+  size: 40, 35
+  orig: 40, 35
+  offset: 0, 0
+  index: -1
+mozu_6
+  rotate: false
+  xy: 122, 30
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+mozu_7
+  rotate: false
+  xy: 45, 86
+  size: 40, 39
+  orig: 40, 39
+  offset: 0, 0
+  index: -1
+mozu_8
+  rotate: true
+  xy: 130, 71
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+mozu_9
+  rotate: false
+  xy: 190, 187
+  size: 18, 29
+  orig: 18, 29
+  offset: 0, 0
+  index: -1

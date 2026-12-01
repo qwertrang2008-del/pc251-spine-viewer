@@ -1,0 +1,61 @@
+
+skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0/zishen0005
+  rotate: true
+  xy: 287, 2
+  size: 110, 139
+  orig: 158, 208
+  offset: 16, 21
+  index: -1
+images/skill0/zishen0004
+  rotate: true
+  xy: 2, 120
+  size: 109, 140
+  orig: 158, 208
+  offset: 17, 22
+  index: -1
+images/skill0/zishen0006
+  rotate: true
+  xy: 2, 2
+  size: 116, 140
+  orig: 158, 208
+  offset: 14, 23
+  index: -1
+images/skill0/zishen0007
+  rotate: true
+  xy: 144, 2
+  size: 114, 141
+  orig: 158, 208
+  offset: 14, 24
+  index: -1
+images/skill0/zishen0001
+  rotate: true
+  xy: 144, 120
+  size: 106, 141
+  orig: 158, 208
+  offset: 24, 24
+  index: -1
+images/skill0/zishen0002
+  rotate: true
+  xy: 287, 120
+  size: 103, 141
+  orig: 158, 208
+  offset: 25, 23
+  index: -1
+
+skill0_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0/zishen0003
+  rotate: true
+  xy: 2, 2
+  size: 103, 137
+  orig: 158, 208
+  offset: 22, 23
+  index: -1

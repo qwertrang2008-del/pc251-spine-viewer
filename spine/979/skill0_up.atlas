@@ -1,0 +1,285 @@
+
+skill0_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangshu_00034
+  rotate: false
+  xy: 308, 2
+  size: 71, 69
+  orig: 90, 75
+  offset: 6, 5
+  index: -1
+guangshu_00018
+  rotate: false
+  xy: 193, 75
+  size: 66, 66
+  orig: 90, 75
+  offset: 13, 5
+  index: -1
+guangshu_00019
+  rotate: false
+  xy: 261, 75
+  size: 68, 66
+  orig: 90, 75
+  offset: 12, 5
+  index: -1
+guangshu_00030
+  rotate: false
+  xy: 354, 145
+  size: 67, 66
+  orig: 90, 75
+  offset: 7, 5
+  index: -1
+guangshu_00031
+  rotate: false
+  xy: 423, 145
+  size: 68, 66
+  orig: 90, 75
+  offset: 7, 5
+  index: -1
+shangsheng_00034
+  rotate: true
+  xy: 225, 2
+  size: 70, 81
+  orig: 75, 120
+  offset: 0, 24
+  index: -1
+shangsheng_00035
+  rotate: true
+  xy: 110, 75
+  size: 67, 81
+  orig: 75, 120
+  offset: 0, 26
+  index: -1
+shangsheng_00032
+  rotate: true
+  xy: 2, 2
+  size: 71, 111
+  orig: 75, 120
+  offset: 0, 0
+  index: -1
+shangsheng_00033
+  rotate: true
+  xy: 2, 75
+  size: 68, 106
+  orig: 75, 120
+  offset: 2, 4
+  index: -1
+shangsheng_00031
+  rotate: true
+  xy: 115, 2
+  size: 70, 108
+  orig: 75, 120
+  offset: 1, 0
+  index: -1
+guangshu_00022
+  rotate: false
+  xy: 381, 2
+  size: 72, 68
+  orig: 90, 75
+  offset: 9, 5
+  index: -1
+guangshu_00021
+  rotate: false
+  xy: 331, 75
+  size: 70, 66
+  orig: 90, 75
+  offset: 10, 5
+  index: -1
+shangsheng_00044
+  rotate: true
+  xy: 476, 75
+  size: 49, 30
+  orig: 75, 120
+  offset: 6, 73
+  index: -1
+guangshu_00027
+  rotate: false
+  xy: 147, 145
+  size: 68, 66
+  orig: 90, 75
+  offset: 10, 5
+  index: -1
+guangshu_00026
+  rotate: false
+  xy: 75, 145
+  size: 70, 66
+  orig: 90, 75
+  offset: 9, 5
+  index: -1
+guangshu_00025
+  rotate: false
+  xy: 2, 145
+  size: 71, 66
+  orig: 90, 75
+  offset: 9, 5
+  index: -1
+guangshu_00024
+  rotate: false
+  xy: 403, 75
+  size: 71, 66
+  orig: 90, 75
+  offset: 9, 5
+  index: -1
+guangshu_00029
+  rotate: false
+  xy: 286, 145
+  size: 66, 66
+  orig: 90, 75
+  offset: 9, 5
+  index: -1
+guangshu_00028
+  rotate: false
+  xy: 217, 145
+  size: 67, 66
+  orig: 90, 75
+  offset: 10, 5
+  index: -1
+guangqiu_00031
+  rotate: false
+  xy: 455, 2
+  size: 56, 56
+  orig: 60, 60
+  offset: 2, 2
+  index: -1
+
+skill0_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangshu_00035
+  rotate: false
+  xy: 75, 2
+  size: 72, 66
+  orig: 90, 75
+  offset: 6, 5
+  index: -1
+guangshu_00036
+  rotate: false
+  xy: 434, 2
+  size: 71, 65
+  orig: 90, 75
+  offset: 7, 5
+  index: -1
+guangshu_00032
+  rotate: false
+  xy: 363, 2
+  size: 69, 65
+  orig: 90, 75
+  offset: 7, 5
+  index: -1
+guangshu_00033
+  rotate: false
+  xy: 2, 2
+  size: 71, 66
+  orig: 90, 75
+  offset: 6, 5
+  index: -1
+guangshu_00013
+  rotate: false
+  xy: 418, 70
+  size: 69, 57
+  orig: 90, 75
+  offset: 8, 6
+  index: -1
+guangshu_00016
+  rotate: false
+  xy: 143, 70
+  size: 66, 60
+  orig: 90, 75
+  offset: 11, 6
+  index: -1
+guangshu_00017
+  rotate: false
+  xy: 149, 2
+  size: 67, 65
+  orig: 90, 75
+  offset: 11, 5
+  index: -1
+guangshu_00014
+  rotate: false
+  xy: 2, 70
+  size: 69, 61
+  orig: 90, 75
+  offset: 8, 5
+  index: -1
+guangshu_00015
+  rotate: false
+  xy: 73, 70
+  size: 68, 60
+  orig: 90, 75
+  offset: 9, 6
+  index: -1
+shangsheng_00038
+  rotate: true
+  xy: 2, 133
+  size: 59, 99
+  orig: 75, 120
+  offset: 5, 12
+  index: -1
+shangsheng_00039
+  rotate: true
+  xy: 103, 133
+  size: 55, 73
+  orig: 75, 120
+  offset: 9, 31
+  index: -1
+shangsheng_00036
+  rotate: true
+  xy: 211, 70
+  size: 60, 101
+  orig: 75, 120
+  offset: 2, 9
+  index: -1
+shangsheng_00037
+  rotate: true
+  xy: 314, 70
+  size: 60, 102
+  orig: 75, 120
+  offset: 2, 8
+  index: -1
+guangshu_00023
+  rotate: false
+  xy: 289, 2
+  size: 72, 65
+  orig: 90, 75
+  offset: 9, 5
+  index: -1
+guangshu_00020
+  rotate: false
+  xy: 218, 2
+  size: 69, 65
+  orig: 90, 75
+  offset: 11, 5
+  index: -1
+shangsheng_00043
+  rotate: false
+  xy: 305, 133
+  size: 54, 50
+  orig: 75, 120
+  offset: 7, 53
+  index: -1
+shangsheng_00042
+  rotate: false
+  xy: 178, 133
+  size: 54, 53
+  orig: 75, 120
+  offset: 7, 50
+  index: -1
+shangsheng_00041
+  rotate: true
+  xy: 361, 133
+  size: 43, 63
+  orig: 75, 120
+  offset: 19, 44
+  index: -1
+shangsheng_00040
+  rotate: true
+  xy: 234, 133
+  size: 50, 69
+  orig: 75, 120
+  offset: 11, 38
+  index: -1

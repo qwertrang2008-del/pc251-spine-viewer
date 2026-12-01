@@ -1,0 +1,363 @@
+
+xiahouyuan.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+New_Arm_L
+  rotate: false
+  xy: 828, 147
+  size: 54, 56
+  orig: 57, 58
+  offset: 0, 0
+  index: -1
+New_Arm_R
+  rotate: true
+  xy: 574, 10
+  size: 38, 50
+  orig: 38, 50
+  offset: 0, 0
+  index: -1
+New_Belt_A
+  rotate: true
+  xy: 486, 52
+  size: 78, 30
+  orig: 78, 31
+  offset: 0, 1
+  index: -1
+New_Belt_B01
+  rotate: false
+  xy: 276, 2
+  size: 43, 27
+  orig: 44, 27
+  offset: 1, 0
+  index: -1
+New_Belt_B02
+  rotate: true
+  xy: 988, 162
+  size: 41, 34
+  orig: 41, 34
+  offset: 0, 0
+  index: -1
+New_Body
+  rotate: false
+  xy: 498, 133
+  size: 88, 76
+  orig: 88, 77
+  offset: 0, 1
+  index: -1
+New_Body_Hip
+  rotate: false
+  xy: 846, 213
+  size: 82, 41
+  orig: 82, 41
+  offset: 0, 0
+  index: -1
+New_Flag_A01
+  rotate: false
+  xy: 2, 20
+  size: 135, 159
+  orig: 137, 159
+  offset: 2, 0
+  index: -1
+New_Flag_A02
+  rotate: false
+  xy: 139, 20
+  size: 135, 159
+  orig: 137, 160
+  offset: 2, 1
+  index: -1
+New_Flag_B
+  rotate: true
+  xy: 276, 31
+  size: 100, 112
+  orig: 104, 112
+  offset: 4, 0
+  index: -1
+New_Foot_L
+  rotate: false
+  xy: 486, 24
+  size: 28, 26
+  orig: 29, 26
+  offset: 0, 0
+  index: -1
+New_Foot_R
+  rotate: false
+  xy: 352, 4
+  size: 35, 25
+  orig: 35, 25
+  offset: 0, 0
+  index: -1
+New_Forearm_L
+  rotate: false
+  xy: 701, 191
+  size: 66, 63
+  orig: 66, 63
+  offset: 0, 0
+  index: -1
+New_Forearm_R
+  rotate: false
+  xy: 884, 168
+  size: 44, 43
+  orig: 44, 43
+  offset: 0, 0
+  index: -1
+New_Hand_L
+  rotate: true
+  xy: 988, 123
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+New_Hand_R2
+  rotate: false
+  xy: 676, 45
+  size: 29, 31
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+New_Hand_R_Down
+  rotate: false
+  xy: 626, 14
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+New_Hand_R_Up
+  rotate: true
+  xy: 321, 2
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+New_Head_Eye_01
+  rotate: false
+  xy: 817, 131
+  size: 43, 14
+  orig: 43, 14
+  offset: 0, 0
+  index: -1
+New_Head_Eye_02
+  rotate: false
+  xy: 657, 29
+  size: 43, 14
+  orig: 43, 14
+  offset: 0, 0
+  index: -1
+New_Head_Eye_03
+  rotate: true
+  xy: 252, 190
+  size: 45, 16
+  orig: 45, 16
+  offset: 0, 0
+  index: -1
+New_Head_Eye_04
+  rotate: true
+  xy: 1001, 209
+  size: 45, 16
+  orig: 45, 16
+  offset: 0, 0
+  index: -1
+New_Head_Eye_05
+  rotate: false
+  xy: 657, 13
+  size: 43, 14
+  orig: 43, 14
+  offset: 0, 0
+  index: -1
+New_Head_Eye_06
+  rotate: false
+  xy: 768, 131
+  size: 47, 14
+  orig: 47, 14
+  offset: 0, 0
+  index: -1
+New_Head_Face
+  rotate: true
+  xy: 614, 196
+  size: 58, 85
+  orig: 58, 85
+  offset: 0, 0
+  index: -1
+New_Head_Mouth_01
+  rotate: false
+  xy: 252, 181
+  size: 18, 7
+  orig: 18, 7
+  offset: 0, 0
+  index: -1
+New_Head_Mouth_04
+  rotate: false
+  xy: 983, 102
+  size: 25, 19
+  orig: 25, 19
+  offset: 0, 0
+  index: -1
+New_Head_Mouth_06
+  rotate: false
+  xy: 252, 2
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+New_Head_Ribbon_A
+  rotate: true
+  xy: 930, 205
+  size: 49, 69
+  orig: 50, 70
+  offset: 1, 0
+  index: -1
+New_Head_Ribbon_B
+  rotate: true
+  xy: 499, 211
+  size: 43, 113
+  orig: 44, 113
+  offset: 1, 0
+  index: -1
+New_Helmet_A_Up
+  rotate: false
+  xy: 276, 133
+  size: 115, 102
+  orig: 115, 103
+  offset: 0, 0
+  index: -1
+New_Helmet_B
+  rotate: false
+  xy: 393, 132
+  size: 103, 103
+  orig: 103, 104
+  offset: 0, 0
+  index: -1
+New_Leg_L
+  rotate: false
+  xy: 884, 126
+  size: 42, 40
+  orig: 43, 40
+  offset: 1, 0
+  index: -1
+New_Leg_R
+  rotate: false
+  xy: 636, 45
+  size: 38, 31
+  orig: 38, 31
+  offset: 0, 0
+  index: -1
+New_Shoulder_L
+  rotate: false
+  xy: 390, 36
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+New_Shoulder_R
+  rotate: false
+  xy: 658, 132
+  size: 41, 62
+  orig: 41, 63
+  offset: 0, 0
+  index: -1
+New_Thigh_L
+  rotate: false
+  xy: 518, 2
+  size: 54, 49
+  orig: 54, 49
+  offset: 0, 0
+  index: -1
+New_Thigh_R
+  rotate: false
+  xy: 588, 94
+  size: 54, 47
+  orig: 54, 47
+  offset: 0, 0
+  index: -1
+New_Weapon
+  rotate: false
+  xy: 2, 181
+  size: 248, 73
+  orig: 248, 74
+  offset: 0, 1
+  index: -1
+New_Weapon_1
+  rotate: false
+  xy: 2, 2
+  size: 248, 16
+  orig: 248, 16
+  offset: 0, 0
+  index: -1
+New_Weapon_2
+  rotate: false
+  xy: 252, 237
+  size: 245, 17
+  orig: 245, 17
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: false
+  xy: 518, 53
+  size: 60, 25
+  orig: 61, 26
+  offset: 0, 0
+  index: -1
+xiahouyua-Skill2_0
+  rotate: true
+  xy: 930, 148
+  size: 55, 56
+  orig: 93, 60
+  offset: 36, 1
+  index: -1
+xiahouyua-Skill2_1
+  rotate: true
+  xy: 644, 78
+  size: 52, 53
+  orig: 93, 60
+  offset: 31, 4
+  index: -1
+xiahouyua-Skill2_2
+  rotate: true
+  xy: 928, 107
+  size: 39, 53
+  orig: 93, 60
+  offset: 27, 4
+  index: -1
+xiahouyua-Skill2_3
+  rotate: false
+  xy: 588, 143
+  size: 68, 51
+  orig: 93, 60
+  offset: 3, 6
+  index: -1
+xiahouyua-Skill2_4
+  rotate: false
+  xy: 769, 205
+  size: 75, 49
+  orig: 93, 60
+  offset: 0, 8
+  index: -1
+xiahouyua-Skill2_5
+  rotate: true
+  xy: 583, 50
+  size: 42, 51
+  orig: 93, 60
+  offset: 26, 8
+  index: -1
+xiahouyua-Skill2_6
+  rotate: false
+  xy: 701, 139
+  size: 65, 50
+  orig: 93, 60
+  offset: 20, 8
+  index: -1
+xiahouyua-Skill2_7
+  rotate: false
+  xy: 518, 80
+  size: 63, 51
+  orig: 93, 60
+  offset: 30, 8
+  index: -1
+xiahouyua-Skill2_8
+  rotate: false
+  xy: 769, 147
+  size: 57, 56
+  orig: 93, 60
+  offset: 34, 1
+  index: -1

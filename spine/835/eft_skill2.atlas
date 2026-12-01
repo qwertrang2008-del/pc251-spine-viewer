@@ -1,0 +1,179 @@
+
+eft_skill2_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2_bianfu_04
+  rotate: false
+  xy: 538, 2
+  size: 281, 171
+  orig: 300, 300
+  offset: 18, 74
+  index: -1
+images/skill2_bianfu_05
+  rotate: false
+  xy: 2, 2
+  size: 298, 199
+  orig: 300, 300
+  offset: 1, 60
+  index: -1
+images/skill2_bianfu_06
+  rotate: false
+  xy: 302, 2
+  size: 234, 192
+  orig: 300, 300
+  offset: 4, 53
+  index: -1
+images/skill2_bianfu_07
+  rotate: true
+  xy: 693, 203
+  size: 160, 217
+  orig: 300, 300
+  offset: 92, 42
+  index: -1
+images/skill2_bianfu_00
+  rotate: false
+  xy: 821, 2
+  size: 174, 107
+  orig: 300, 300
+  offset: 75, 101
+  index: -1
+images/skill2_bianfu_01
+  rotate: false
+  xy: 2, 376
+  size: 208, 118
+  orig: 300, 300
+  offset: 36, 95
+  index: -1
+images/skill2_bianfu_03
+  rotate: false
+  xy: 213, 203
+  size: 256, 168
+  orig: 300, 300
+  offset: 26, 85
+  index: -1
+images/skill2_bo0003
+  rotate: false
+  xy: 588, 376
+  size: 195, 86
+  orig: 228, 98
+  offset: 28, 8
+  index: -1
+images/skill2_bianfu_08
+  rotate: true
+  xy: 2, 203
+  size: 171, 209
+  orig: 300, 300
+  offset: 80, 58
+  index: -1
+images/skill2_bianfu_09
+  rotate: false
+  xy: 471, 203
+  size: 220, 165
+  orig: 300, 300
+  offset: 63, 95
+  index: -1
+images/skill2_bo0007
+  rotate: false
+  xy: 393, 376
+  size: 193, 87
+  orig: 228, 98
+  offset: 26, 7
+  index: -1
+images/skill2_boend0004
+  rotate: true
+  xy: 912, 203
+  size: 124, 79
+  orig: 172, 86
+  offset: 44, 4
+  index: -1
+images/skill2_bo0005
+  rotate: false
+  xy: 785, 376
+  size: 219, 86
+  orig: 228, 98
+  offset: 2, 8
+  index: -1
+images/skill2_boend0003
+  rotate: false
+  xy: 821, 111
+  size: 149, 81
+  orig: 172, 86
+  offset: 17, 3
+  index: -1
+images/skill2_bo0001
+  rotate: false
+  xy: 212, 376
+  size: 179, 88
+  orig: 228, 98
+  offset: 38, 5
+  index: -1
+
+eft_skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2_bianfu_02
+  rotate: false
+  xy: 2, 2
+  size: 236, 158
+  orig: 300, 300
+  offset: 34, 84
+  index: -1
+images/skill2_boend0001
+  rotate: false
+  xy: 2, 162
+  size: 162, 79
+  orig: 172, 86
+  offset: 5, 5
+  index: -1
+images/skill2_boend0002
+  rotate: false
+  xy: 240, 2
+  size: 165, 80
+  orig: 172, 86
+  offset: 3, 4
+  index: -1
+images/skill2_boend0005
+  rotate: false
+  xy: 166, 162
+  size: 121, 78
+  orig: 172, 86
+  offset: 45, 5
+  index: -1
+
+eft_skill2_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2_xian0007
+  rotate: false
+  xy: 2, 132
+  size: 239, 50
+  orig: 327, 69
+  offset: 57, 15
+  index: -1
+images/skill2_xian0005
+  rotate: false
+  xy: 2, 70
+  size: 272, 60
+  orig: 327, 69
+  offset: 46, 6
+  index: -1
+images/skill2_xian0003
+  rotate: false
+  xy: 256, 2
+  size: 252, 60
+  orig: 327, 69
+  offset: 43, 6
+  index: -1
+images/skill2_xian0001
+  rotate: false
+  xy: 2, 2
+  size: 252, 66
+  orig: 327, 69
+  offset: 40, 2
+  index: -1

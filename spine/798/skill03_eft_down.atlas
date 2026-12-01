@@ -1,0 +1,33 @@
+
+skill03_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/dilie_00030
+  rotate: false
+  xy: 2, 2
+  size: 346, 166
+  orig: 400, 200
+  offset: 30, 21
+  index: -1
+
+skill03_eft_down_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/kuoshankai_00028
+  rotate: false
+  xy: 2, 2
+  size: 400, 162
+  orig: 400, 200
+  offset: 0, 6
+  index: -1
+skill03/fuwen_00028
+  rotate: false
+  xy: 2, 166
+  size: 233, 88
+  orig: 300, 150
+  offset: 34, 25
+  index: -1

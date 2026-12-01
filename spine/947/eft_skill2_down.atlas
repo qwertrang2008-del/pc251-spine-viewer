@@ -1,0 +1,20 @@
+
+eft_skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2_quan_00000
+  rotate: false
+  xy: 2, 2
+  size: 99, 98
+  orig: 100, 100
+  offset: 1, 1
+  index: -1
+images/effect/skill2_bingmian
+  rotate: false
+  xy: 103, 2
+  size: 396, 75
+  orig: 398, 75
+  offset: 2, 0
+  index: -1

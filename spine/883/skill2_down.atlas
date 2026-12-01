@@ -1,0 +1,20 @@
+
+skill2_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill3/eft_skill2_dilie1
+  rotate: false
+  xy: 2, 2
+  size: 115, 63
+  orig: 122, 73
+  offset: 2, 4
+  index: -1
+images/effect/skill3/eft_skill3_dilie
+  rotate: false
+  xy: 119, 2
+  size: 111, 57
+  orig: 111, 60
+  offset: 0, 0
+  index: -1

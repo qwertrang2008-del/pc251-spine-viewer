@@ -1,0 +1,55 @@
+
+skill0_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill0/huan0009
+  rotate: false
+  xy: 130, 2
+  size: 61, 29
+  orig: 82, 40
+  offset: 10, 7
+  index: -1
+images/effect/skill0/huan0011
+  rotate: false
+  xy: 2, 2
+  size: 67, 32
+  orig: 82, 40
+  offset: 7, 5
+  index: -1
+images/effect/skill0/huan0003
+  rotate: false
+  xy: 323, 2
+  size: 47, 26
+  orig: 82, 40
+  offset: 17, 8
+  index: -1
+images/effect/skill0/huan0013
+  rotate: false
+  xy: 193, 2
+  size: 73, 29
+  orig: 82, 40
+  offset: 4, 8
+  index: -1
+images/effect/skill0/huan0001
+  rotate: false
+  xy: 372, 2
+  size: 43, 24
+  orig: 82, 40
+  offset: 19, 9
+  index: -1
+images/effect/skill0/huan0007
+  rotate: false
+  xy: 71, 2
+  size: 57, 29
+  orig: 82, 40
+  offset: 12, 6
+  index: -1
+images/effect/skill0/huan0005
+  rotate: false
+  xy: 268, 2
+  size: 53, 27
+  orig: 82, 40
+  offset: 14, 7
+  index: -1

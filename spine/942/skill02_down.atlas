@@ -1,0 +1,13 @@
+
+skill02_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/kuosan_00006
+  rotate: false
+  xy: 2, 2
+  size: 140, 136
+  orig: 160, 160
+  offset: 8, 9
+  index: -1

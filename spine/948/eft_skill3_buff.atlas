@@ -1,0 +1,108 @@
+
+eft_skill3_buff_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hujia_00001
+  rotate: false
+  xy: 293, 2
+  size: 293, 165
+  orig: 314, 179
+  offset: 7, 4
+  index: -1
+hujia_00000
+  rotate: false
+  xy: 2, 2
+  size: 289, 166
+  orig: 314, 179
+  offset: 15, 4
+  index: -1
+hujia_00003
+  rotate: false
+  xy: 566, 170
+  size: 280, 163
+  orig: 314, 179
+  offset: 0, 10
+  index: -1
+hujia_00002
+  rotate: false
+  xy: 588, 2
+  size: 291, 165
+  orig: 314, 179
+  offset: 1, 5
+  index: -1
+hujia_00004
+  rotate: false
+  xy: 2, 337
+  size: 270, 163
+  orig: 314, 179
+  offset: 4, 14
+  index: -1
+hujia_00010
+  rotate: false
+  xy: 565, 337
+  size: 277, 163
+  orig: 314, 179
+  offset: 30, 9
+  index: -1
+hujia_00011
+  rotate: false
+  xy: 284, 170
+  size: 280, 165
+  orig: 314, 179
+  offset: 27, 5
+  index: -1
+hujia_00009
+  rotate: false
+  xy: 2, 170
+  size: 280, 165
+  orig: 314, 179
+  offset: 30, 12
+  index: -1
+hujia_00008
+  rotate: false
+  xy: 274, 337
+  size: 289, 163
+  orig: 314, 179
+  offset: 21, 16
+  index: -1
+
+eft_skill3_buff_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hujia_00005
+  rotate: false
+  xy: 2, 2
+  size: 277, 159
+  orig: 314, 179
+  offset: 8, 19
+  index: -1
+
+eft_skill3_buff_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hujia_00007
+  rotate: false
+  xy: 2, 2
+  size: 283, 134
+  orig: 314, 179
+  offset: 17, 18
+  index: -1
+
+eft_skill3_buff_new_3.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hujia_00006
+  rotate: false
+  xy: 2, 2
+  size: 281, 129
+  orig: 314, 179
+  offset: 13, 24
+  index: -1

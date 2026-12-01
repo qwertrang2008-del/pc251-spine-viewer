@@ -1,0 +1,186 @@
+
+skill0_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/skill0_eft_00045
+  rotate: false
+  xy: 204, 2
+  size: 220, 192
+  orig: 250, 250
+  offset: 30, 39
+  index: -1
+skill0/skill0_eft_00044
+  rotate: false
+  xy: 187, 201
+  size: 222, 161
+  orig: 250, 250
+  offset: 25, 49
+  index: -1
+skill0/skill0_eft_00047
+  rotate: false
+  xy: 426, 2
+  size: 222, 192
+  orig: 250, 250
+  offset: 13, 43
+  index: -1
+skill0/skill0_eft_00046
+  rotate: false
+  xy: 650, 2
+  size: 211, 184
+  orig: 250, 250
+  offset: 21, 48
+  index: -1
+skill0/skill0_eft_00043
+  rotate: false
+  xy: 618, 201
+  size: 205, 155
+  orig: 250, 250
+  offset: 22, 53
+  index: -1
+skill0/jingkuai_00045
+  rotate: false
+  xy: 863, 2
+  size: 157, 156
+  orig: 200, 200
+  offset: 23, 22
+  index: -1
+skill0/chongji_00042
+  rotate: false
+  xy: 653, 383
+  size: 113, 112
+  orig: 150, 150
+  offset: 5, 17
+  index: -1
+skill0/skill0_eft_00042
+  rotate: false
+  xy: 411, 201
+  size: 205, 155
+  orig: 250, 250
+  offset: 22, 53
+  index: -1
+skill0/skill0_eft_00049
+  rotate: false
+  xy: 825, 201
+  size: 177, 146
+  orig: 250, 250
+  offset: 0, 49
+  index: -1
+skill0/chongji_00043
+  rotate: false
+  xy: 529, 383
+  size: 122, 118
+  orig: 150, 150
+  offset: 6, 16
+  index: -1
+skill0/jingkuai_00046
+  rotate: true
+  xy: 2, 201
+  size: 180, 183
+  orig: 200, 200
+  offset: 11, 9
+  index: -1
+skill0/jingkuai_00047
+  rotate: true
+  xy: 2, 2
+  size: 197, 200
+  orig: 200, 200
+  offset: 2, 0
+  index: -1
+skill0/chongji_00046
+  rotate: true
+  xy: 2, 383
+  size: 127, 133
+  orig: 150, 150
+  offset: 8, 13
+  index: -1
+skill0/chongji_00045
+  rotate: false
+  xy: 137, 383
+  size: 131, 126
+  orig: 150, 150
+  offset: 8, 17
+  index: -1
+skill0/jingkuai_00043
+  rotate: false
+  xy: 270, 383
+  size: 127, 126
+  orig: 200, 200
+  offset: 39, 35
+  index: -1
+skill0/chongji_00044
+  rotate: false
+  xy: 399, 383
+  size: 128, 125
+  orig: 150, 150
+  offset: 8, 16
+  index: -1
+skill0/skill0_eft_00051
+  rotate: true
+  xy: 768, 383
+  size: 112, 159
+  orig: 250, 250
+  offset: 59, 34
+  index: -1
+skill02/guang_00000
+  rotate: true
+  xy: 929, 383
+  size: 100, 69
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+
+skill0_eft_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/skill0_eft_00052
+  rotate: true
+  xy: 315, 2
+  size: 128, 147
+  orig: 250, 250
+  offset: 60, 45
+  index: -1
+skill0/skill0_eft_00050
+  rotate: true
+  xy: 2, 2
+  size: 145, 165
+  orig: 250, 250
+  offset: 32, 41
+  index: -1
+skill0/jingkuai_00044
+  rotate: false
+  xy: 169, 2
+  size: 144, 144
+  orig: 200, 200
+  offset: 30, 27
+  index: -1
+skill0/chongji_00047
+  rotate: false
+  xy: 2, 149
+  size: 98, 65
+  orig: 150, 150
+  offset: 19, 17
+  index: -1
+
+skill0_eft_up_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/skill0_eft_00048
+  rotate: false
+  xy: 2, 2
+  size: 232, 132
+  orig: 250, 250
+  offset: 3, 51
+  index: -1
+skill0/jingkuai_00042
+  rotate: false
+  xy: 236, 2
+  size: 108, 109
+  orig: 200, 200
+  offset: 49, 43
+  index: -1

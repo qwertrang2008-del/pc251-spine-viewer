@@ -1,0 +1,33 @@
+
+skill3_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03eft/guanyuyingzi_00019
+  rotate: false
+  xy: 2, 2
+  size: 227, 144
+  orig: 280, 200
+  offset: 21, 36
+  index: -1
+skill03eft/xingxing
+  rotate: false
+  xy: 231, 2
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1
+
+skill3_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03eft/lasi_00019
+  rotate: false
+  xy: 2, 2
+  size: 306, 137
+  orig: 320, 160
+  offset: 9, 10
+  index: -1

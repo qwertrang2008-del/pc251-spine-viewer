@@ -1,0 +1,27 @@
+
+skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/xing
+  rotate: false
+  xy: 65, 2
+  size: 19, 18
+  orig: 29, 29
+  offset: 3, 7
+  index: -1
+images/effect/xin1
+  rotate: true
+  xy: 2, 2
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+images/effect/xin2
+  rotate: false
+  xy: 38, 2
+  size: 25, 26
+  orig: 33, 34
+  offset: 4, 4
+  index: -1

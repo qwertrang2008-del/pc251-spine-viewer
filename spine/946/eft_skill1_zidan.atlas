@@ -1,0 +1,34 @@
+
+eft_skill1_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/eft_skill1_zidan_00003
+  rotate: false
+  xy: 90, 2
+  size: 42, 39
+  orig: 50, 50
+  offset: 3, 6
+  index: -1
+images/effect/eft_skill1_zidan_00002
+  rotate: false
+  xy: 46, 2
+  size: 42, 39
+  orig: 50, 50
+  offset: 3, 6
+  index: -1
+images/effect/eft_skill1_zidan_00001
+  rotate: false
+  xy: 134, 2
+  size: 42, 38
+  orig: 50, 50
+  offset: 3, 6
+  index: -1
+images/effect/eft_skill1_zidan_00000
+  rotate: false
+  xy: 2, 2
+  size: 42, 39
+  orig: 50, 50
+  offset: 3, 6
+  index: -1

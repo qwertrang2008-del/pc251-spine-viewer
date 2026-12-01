@@ -1,0 +1,139 @@
+
+skill3_buff_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/s_buff_00000
+  rotate: false
+  xy: 2, 2
+  size: 120, 120
+  orig: 200, 200
+  offset: 40, 45
+  index: -1
+skill2/buff_00016
+  rotate: false
+  xy: 662, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00017
+  rotate: false
+  xy: 772, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00014
+  rotate: false
+  xy: 442, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00015
+  rotate: false
+  xy: 552, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00012
+  rotate: false
+  xy: 222, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00013
+  rotate: false
+  xy: 332, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00010
+  rotate: false
+  xy: 2, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00011
+  rotate: false
+  xy: 112, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00018
+  rotate: false
+  xy: 882, 124
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00019
+  rotate: false
+  xy: 2, 233
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00005
+  rotate: false
+  xy: 454, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00004
+  rotate: false
+  xy: 344, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00007
+  rotate: false
+  xy: 674, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00006
+  rotate: false
+  xy: 564, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00000
+  rotate: false
+  xy: 124, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00003
+  rotate: false
+  xy: 234, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00009
+  rotate: false
+  xy: 894, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1
+skill2/buff_00008
+  rotate: false
+  xy: 784, 2
+  size: 108, 107
+  orig: 200, 200
+  offset: 46, 52
+  index: -1

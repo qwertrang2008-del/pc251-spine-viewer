@@ -1,0 +1,152 @@
+
+skill2_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_danshang/skill2_00014
+  rotate: true
+  xy: 458, 92
+  size: 57, 46
+  orig: 150, 150
+  offset: 71, 36
+  index: -1
+skill2_danshang/skill2_00030
+  rotate: false
+  xy: 241, 178
+  size: 87, 72
+  orig: 150, 150
+  offset: 44, 35
+  index: -1
+skill2_danshang/skill2_00017
+  rotate: false
+  xy: 330, 178
+  size: 141, 71
+  orig: 150, 150
+  offset: 9, 44
+  index: -1
+skill2_danshang/skill2_00013
+  rotate: true
+  xy: 473, 178
+  size: 49, 39
+  orig: 150, 150
+  offset: 73, 36
+  index: -1
+skill2_danshang/skill2_00018
+  rotate: false
+  xy: 140, 92
+  size: 150, 82
+  orig: 150, 150
+  offset: 0, 44
+  index: -1
+skill2_danshang/skill2_00019
+  rotate: false
+  xy: 2, 2
+  size: 150, 88
+  orig: 150, 150
+  offset: 0, 46
+  index: -1
+skill2_danshang/skill2_00029
+  rotate: false
+  xy: 153, 178
+  size: 86, 73
+  orig: 150, 150
+  offset: 51, 35
+  index: -1
+skill2_danshang/skill2_00028
+  rotate: false
+  xy: 379, 92
+  size: 77, 74
+  orig: 150, 150
+  offset: 60, 36
+  index: -1
+skill2_danshang/skill2_00024
+  rotate: false
+  xy: 420, 2
+  size: 90, 84
+  orig: 150, 150
+  offset: 25, 54
+  index: -1
+skill2_danshang/skill2_00027
+  rotate: false
+  xy: 292, 92
+  size: 85, 81
+  orig: 150, 150
+  offset: 58, 27
+  index: -1
+skill2_danshang/skill2_00021
+  rotate: false
+  xy: 2, 178
+  size: 149, 74
+  orig: 150, 150
+  offset: 1, 65
+  index: -1
+skill2_danshang/skill2_00020
+  rotate: false
+  xy: 268, 2
+  size: 150, 84
+  orig: 150, 150
+  offset: 0, 52
+  index: -1
+skill2_danshang/skill2_00023
+  rotate: false
+  xy: 154, 2
+  size: 112, 85
+  orig: 150, 150
+  offset: 16, 54
+  index: -1
+skill2_danshang/skill2_00022
+  rotate: false
+  xy: 2, 92
+  size: 136, 84
+  orig: 150, 150
+  offset: 5, 55
+  index: -1
+
+skill2_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_danshang/skill2_00032
+  rotate: true
+  xy: 76, 2
+  size: 69, 75
+  orig: 150, 150
+  offset: 46, 37
+  index: -1
+skill2_danshang/skill2_00015
+  rotate: false
+  xy: 348, 2
+  size: 86, 57
+  orig: 150, 150
+  offset: 49, 37
+  index: -1
+skill2_danshang/skill2_00016
+  rotate: false
+  xy: 229, 2
+  size: 117, 63
+  orig: 150, 150
+  offset: 29, 43
+  index: -1
+skill2_danshang/skill2_00031
+  rotate: true
+  xy: 2, 2
+  size: 71, 72
+  orig: 150, 150
+  offset: 52, 35
+  index: -1
+skill2_danshang/skill2_00025
+  rotate: true
+  xy: 153, 2
+  size: 68, 74
+  orig: 150, 150
+  offset: 33, 55
+  index: -1
+skill2_danshang/skill2_00026
+  rotate: false
+  xy: 436, 2
+  size: 43, 51
+  orig: 150, 150
+  offset: 48, 57
+  index: -1

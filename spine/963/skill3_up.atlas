@@ -1,0 +1,69 @@
+
+skill3_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/guang_00002
+  rotate: true
+  xy: 287, 63
+  size: 51, 142
+  orig: 80, 160
+  offset: 13, 9
+  index: -1
+images/skill3/guang_00003
+  rotate: true
+  xy: 2, 119
+  size: 51, 143
+  orig: 80, 160
+  offset: 14, 9
+  index: -1
+images/skill3/guang_00000
+  rotate: true
+  xy: 147, 2
+  size: 56, 139
+  orig: 80, 160
+  offset: 10, 9
+  index: -1
+images/skill3/guang_00001
+  rotate: true
+  xy: 2, 63
+  size: 54, 138
+  orig: 80, 160
+  offset: 11, 9
+  index: -1
+images/skill3/guang_00006
+  rotate: true
+  xy: 2, 2
+  size: 59, 143
+  orig: 80, 160
+  offset: 10, 9
+  index: -1
+images/skill3/guang_00004
+  rotate: true
+  xy: 288, 2
+  size: 56, 144
+  orig: 80, 160
+  offset: 14, 9
+  index: -1
+images/skill2/line
+  rotate: true
+  xy: 147, 119
+  size: 19, 150
+  orig: 27, 153
+  offset: 4, 2
+  index: -1
+images/skill3/guang_00005
+  rotate: true
+  xy: 142, 63
+  size: 54, 143
+  orig: 80, 160
+  offset: 16, 9
+  index: -1
+images/skill1/ring
+  rotate: false
+  xy: 434, 2
+  size: 55, 55
+  orig: 58, 58
+  offset: 0, 3
+  index: -1

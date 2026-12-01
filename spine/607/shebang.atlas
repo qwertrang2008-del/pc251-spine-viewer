@@ -1,0 +1,195 @@
+
+shebang.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bangzi
+  rotate: false
+  xy: 611, 272
+  size: 55, 69
+  orig: 55, 69
+  offset: 0, 0
+  index: -1
+fire01_00000
+  rotate: false
+  xy: 691, 429
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+fire01_00001
+  rotate: false
+  xy: 691, 349
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+fire01_00002
+  rotate: false
+  xy: 771, 429
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+fire01_00003
+  rotate: false
+  xy: 771, 349
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+fire01_00004
+  rotate: false
+  xy: 851, 429
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+hongguang_00000
+  rotate: true
+  xy: 0, 133
+  size: 160, 102
+  orig: 160, 102
+  offset: 0, 0
+  index: -1
+line_00002
+  rotate: false
+  xy: 131, 341
+  size: 80, 168
+  orig: 80, 168
+  offset: 0, 0
+  index: -1
+line_00004
+  rotate: false
+  xy: 211, 341
+  size: 80, 168
+  orig: 80, 168
+  offset: 0, 0
+  index: -1
+line_00005
+  rotate: false
+  xy: 291, 341
+  size: 80, 168
+  orig: 80, 168
+  offset: 0, 0
+  index: -1
+line_00006
+  rotate: false
+  xy: 371, 341
+  size: 80, 168
+  orig: 80, 168
+  offset: 0, 0
+  index: -1
+line_00008
+  rotate: false
+  xy: 451, 341
+  size: 80, 168
+  orig: 80, 168
+  offset: 0, 0
+  index: -1
+line_00009
+  rotate: false
+  xy: 531, 341
+  size: 80, 168
+  orig: 80, 168
+  offset: 0, 0
+  index: -1
+line_00010
+  rotate: false
+  xy: 611, 341
+  size: 80, 168
+  orig: 80, 168
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 666, 259
+  size: 82, 34
+  orig: 82, 34
+  offset: 0, 0
+  index: -1
+skill3_glow_00000
+  rotate: false
+  xy: 0, 293
+  size: 131, 216
+  orig: 131, 216
+  offset: 0, 0
+  index: -1
+soil_01_00000
+  rotate: false
+  xy: 851, 349
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00001
+  rotate: false
+  xy: 931, 429
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00002
+  rotate: false
+  xy: 931, 349
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00003
+  rotate: false
+  xy: 131, 261
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00004
+  rotate: false
+  xy: 211, 261
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00005
+  rotate: false
+  xy: 291, 261
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00006
+  rotate: false
+  xy: 371, 261
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00007
+  rotate: false
+  xy: 451, 261
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+soil_01_00008
+  rotate: false
+  xy: 531, 261
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 0, 28
+  size: 105, 102
+  orig: 105, 102
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 0, 0
+  size: 56, 28
+  orig: 56, 28
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0_bagua
+  rotate: true
+  xy: 2, 2
+  size: 290, 303
+  orig: 324, 324
+  offset: 17, 6
+  index: -1
+images/skill0_huan
+  rotate: false
+  xy: 307, 2
+  size: 237, 104
+  orig: 251, 116
+  offset: 3, 10
+  index: -1

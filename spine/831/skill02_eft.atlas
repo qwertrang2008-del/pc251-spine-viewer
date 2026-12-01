@@ -1,0 +1,139 @@
+
+skill02_eft_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/guangci_00021
+  rotate: false
+  xy: 462, 211
+  size: 210, 36
+  orig: 210, 36
+  offset: 0, 0
+  index: -1
+skill02/baozha_00019
+  rotate: true
+  xy: 846, 107
+  size: 91, 95
+  orig: 175, 175
+  offset: 49, 28
+  index: -1
+skill02/baozha_00018
+  rotate: false
+  xy: 93, 211
+  size: 88, 89
+  orig: 175, 175
+  offset: 48, 34
+  index: -1
+skill02/baozha_00017
+  rotate: false
+  xy: 914, 2
+  size: 92, 93
+  orig: 175, 175
+  offset: 45, 33
+  index: -1
+skill02/baozha_00016
+  rotate: true
+  xy: 334, 107
+  size: 96, 138
+  orig: 175, 175
+  offset: 31, 16
+  index: -1
+skill02/baozha_00015
+  rotate: true
+  xy: 194, 107
+  size: 96, 138
+  orig: 175, 175
+  offset: 31, 16
+  index: -1
+skill02/skill02_00016
+  rotate: false
+  xy: 2, 107
+  size: 190, 102
+  orig: 350, 210
+  offset: 84, 58
+  index: -1
+skill02/skill02_00017
+  rotate: false
+  xy: 2, 2
+  size: 164, 103
+  orig: 350, 210
+  offset: 110, 56
+  index: -1
+skill02/skill02_00014
+  rotate: false
+  xy: 531, 2
+  size: 189, 102
+  orig: 350, 210
+  offset: 85, 58
+  index: -1
+skill02/skill02_00015
+  rotate: false
+  xy: 722, 2
+  size: 190, 102
+  orig: 350, 210
+  offset: 84, 58
+  index: -1
+skill02/skill02_00012
+  rotate: false
+  xy: 474, 107
+  size: 190, 96
+  orig: 350, 210
+  offset: 84, 64
+  index: -1
+skill02/skill02_00013
+  rotate: false
+  xy: 339, 2
+  size: 190, 102
+  orig: 350, 210
+  offset: 84, 58
+  index: -1
+skill02/skill02_00011
+  rotate: false
+  xy: 666, 107
+  size: 178, 93
+  orig: 350, 210
+  offset: 84, 67
+  index: -1
+skill02/skill02_00018
+  rotate: false
+  xy: 168, 2
+  size: 169, 103
+  orig: 350, 210
+  offset: 94, 54
+  index: -1
+skill02/skill02_00019
+  rotate: false
+  xy: 363, 211
+  size: 97, 49
+  orig: 350, 210
+  offset: 94, 55
+  index: -1
+skill02/baozha_00022
+  rotate: false
+  xy: 943, 107
+  size: 81, 83
+  orig: 175, 175
+  offset: 45, 38
+  index: -1
+skill02/baozha_00020
+  rotate: false
+  xy: 2, 211
+  size: 89, 89
+  orig: 175, 175
+  offset: 51, 32
+  index: -1
+skill02/baozha_00021
+  rotate: false
+  xy: 183, 211
+  size: 89, 88
+  orig: 175, 175
+  offset: 51, 32
+  index: -1
+skill02/skill02_00020
+  rotate: false
+  xy: 274, 211
+  size: 87, 53
+  orig: 350, 210
+  offset: 82, 58
+  index: -1

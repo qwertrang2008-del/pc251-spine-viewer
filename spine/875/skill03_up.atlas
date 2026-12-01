@@ -1,0 +1,13 @@
+
+skill03_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/ks
+  rotate: false
+  xy: 2, 2
+  size: 288, 284
+  orig: 288, 288
+  offset: 0, 0
+  index: -1

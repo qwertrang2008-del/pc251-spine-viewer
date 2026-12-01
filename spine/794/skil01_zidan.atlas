@@ -1,0 +1,62 @@
+
+skil01_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/dianqiu_00014
+  rotate: false
+  xy: 308, 2
+  size: 65, 65
+  orig: 75, 75
+  offset: 6, 4
+  index: -1
+skill1/dianqiu_00015
+  rotate: false
+  xy: 156, 2
+  size: 74, 74
+  orig: 75, 75
+  offset: 1, 0
+  index: -1
+skill1/dianqiu_00016
+  rotate: false
+  xy: 2, 2
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+skill1/dianqiu_00017
+  rotate: false
+  xy: 232, 2
+  size: 74, 74
+  orig: 75, 75
+  offset: 1, 0
+  index: -1
+skill1/dianqiu_00013
+  rotate: false
+  xy: 442, 2
+  size: 58, 58
+  orig: 75, 75
+  offset: 10, 8
+  index: -1
+skill1/dianqiu_00019
+  rotate: false
+  xy: 2, 79
+  size: 58, 58
+  orig: 75, 75
+  offset: 10, 8
+  index: -1
+skill1/dianqiu_00018
+  rotate: false
+  xy: 79, 2
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+skill1/dianqiu_00020
+  rotate: false
+  xy: 375, 2
+  size: 65, 65
+  orig: 75, 75
+  offset: 6, 4
+  index: -1

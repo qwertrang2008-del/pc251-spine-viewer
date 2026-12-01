@@ -1,0 +1,124 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/tui0008
+  rotate: false
+  xy: 103, 158
+  size: 90, 66
+  orig: 156, 74
+  offset: 59, 3
+  index: -1
+images/skill2/tui0009
+  rotate: false
+  xy: 370, 158
+  size: 91, 60
+  orig: 156, 74
+  offset: 58, 4
+  index: -1
+images/skill2/shua0004
+  rotate: false
+  xy: 2, 2
+  size: 96, 79
+  orig: 193, 94
+  offset: 24, 8
+  index: -1
+images/skill2/shua0005
+  rotate: true
+  xy: 200, 83
+  size: 69, 75
+  orig: 193, 94
+  offset: 21, 11
+  index: -1
+images/skill2/tui0002
+  rotate: false
+  xy: 2, 83
+  size: 99, 73
+  orig: 156, 74
+  offset: 35, 1
+  index: -1
+images/skill2/tui0003
+  rotate: false
+  xy: 195, 158
+  size: 100, 64
+  orig: 156, 74
+  offset: 44, 4
+  index: -1
+images/skill2/tui0004
+  rotate: false
+  xy: 2, 158
+  size: 99, 68
+  orig: 156, 74
+  offset: 46, 2
+  index: -1
+images/skill2/shua0001
+  rotate: false
+  xy: 224, 2
+  size: 117, 76
+  orig: 193, 94
+  offset: 57, 6
+  index: -1
+images/skill2/shua0002
+  rotate: false
+  xy: 343, 2
+  size: 150, 75
+  orig: 193, 94
+  offset: 16, 8
+  index: -1
+images/skill2/shua0003
+  rotate: false
+  xy: 100, 2
+  size: 122, 77
+  orig: 193, 94
+  offset: 18, 9
+  index: -1
+images/skill2/tui0006
+  rotate: false
+  xy: 103, 83
+  size: 95, 70
+  orig: 156, 74
+  offset: 51, 2
+  index: -1
+images/skill2/tui0007
+  rotate: false
+  xy: 373, 83
+  size: 94, 69
+  orig: 156, 74
+  offset: 54, 3
+  index: -1
+images/skill2/shua0006
+  rotate: true
+  xy: 297, 158
+  size: 63, 71
+  orig: 193, 94
+  offset: 21, 13
+  index: -1
+images/skill2/tui0005
+  rotate: false
+  xy: 277, 83
+  size: 94, 69
+  orig: 156, 74
+  offset: 51, 2
+  index: -1
+
+skill2_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill2/tui0001
+  rotate: false
+  xy: 2, 2
+  size: 80, 56
+  orig: 156, 74
+  offset: 22, 9
+  index: -1
+images/skill2/tui0010
+  rotate: false
+  xy: 84, 2
+  size: 79, 56
+  orig: 156, 74
+  offset: 72, 7
+  index: -1

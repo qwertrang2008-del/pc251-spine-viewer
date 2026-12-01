@@ -1,0 +1,55 @@
+
+shouji_skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0/shouji_skill00003
+  rotate: false
+  xy: 344, 2
+  size: 109, 89
+  orig: 140, 123
+  offset: 17, 19
+  index: -1
+images/effects/skill0/shouji_skill00002
+  rotate: false
+  xy: 116, 95
+  size: 99, 86
+  orig: 140, 123
+  offset: 21, 17
+  index: -1
+images/effects/skill0/shouji_skill00001
+  rotate: false
+  xy: 455, 2
+  size: 56, 57
+  orig: 140, 123
+  offset: 43, 31
+  index: -1
+images/effects/skill0/shouji_skill00007
+  rotate: false
+  xy: 232, 2
+  size: 110, 90
+  orig: 140, 123
+  offset: 15, 21
+  index: -1
+images/effects/skill0/shouji_skill00006
+  rotate: false
+  xy: 116, 2
+  size: 114, 90
+  orig: 140, 123
+  offset: 12, 21
+  index: -1
+images/effects/skill0/shouji_skill00005
+  rotate: false
+  xy: 2, 2
+  size: 112, 91
+  orig: 140, 123
+  offset: 14, 22
+  index: -1
+images/effects/skill0/shouji_skill00004
+  rotate: false
+  xy: 2, 95
+  size: 112, 88
+  orig: 140, 123
+  offset: 16, 21
+  index: -1

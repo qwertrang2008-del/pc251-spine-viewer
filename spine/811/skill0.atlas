@@ -1,0 +1,286 @@
+
+skill0_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill3/fu_00001
+  rotate: true
+  xy: 1086, 221
+  size: 79, 118
+  orig: 100, 130
+  offset: 21, 0
+  index: -1
+images/skill0/xianwuxianpu_00003
+  rotate: true
+  xy: 903, 472
+  size: 83, 104
+  orig: 120, 250
+  offset: 37, 144
+  index: -1
+images/skill0/xianwuxianpu_00007
+  rotate: true
+  xy: 1018, 304
+  size: 114, 234
+  orig: 120, 250
+  offset: 6, 13
+  index: -1
+images/skill0/xianwuxianpu_00006
+  rotate: true
+  xy: 2, 472
+  size: 96, 230
+  orig: 120, 250
+  offset: 24, 18
+  index: -1
+images/skill0/xianwuxianpu_00005
+  rotate: true
+  xy: 695, 472
+  size: 85, 206
+  orig: 120, 250
+  offset: 35, 42
+  index: -1
+images/skill0/xianwuxianpu_00009
+  rotate: true
+  xy: 1479, 304
+  size: 105, 174
+  orig: 120, 250
+  offset: 6, 12
+  index: -1
+images/skill0/xianwuxianpu_00008
+  rotate: true
+  xy: 1254, 304
+  size: 106, 223
+  orig: 120, 250
+  offset: 6, 12
+  index: -1
+images/skill0/kuoshankai_00015
+  rotate: false
+  xy: 2, 2
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+images/skill0/yinfu_00015
+  rotate: false
+  xy: 584, 2
+  size: 264, 228
+  orig: 300, 300
+  offset: 27, 47
+  index: -1
+images/skill0/yinfu_00014
+  rotate: false
+  xy: 1539, 2
+  size: 267, 174
+  orig: 300, 300
+  offset: 22, 35
+  index: -1
+images/skill0/yinfu_00017
+  rotate: true
+  xy: 850, 2
+  size: 225, 234
+  orig: 300, 300
+  offset: 45, 25
+  index: -1
+images/skill0/yinfu_00016
+  rotate: false
+  xy: 1086, 2
+  size: 251, 217
+  orig: 300, 300
+  offset: 35, 51
+  index: -1
+images/skill0/yinfu_00011
+  rotate: true
+  xy: 871, 304
+  size: 138, 145
+  orig: 300, 300
+  offset: 140, 68
+  index: -1
+images/skill0/yinfu_00010
+  rotate: true
+  xy: 376, 304
+  size: 146, 162
+  orig: 300, 300
+  offset: 141, 64
+  index: -1
+images/skill0/yinfu_00013
+  rotate: false
+  xy: 2, 304
+  size: 193, 166
+  orig: 300, 300
+  offset: 98, 46
+  index: -1
+images/skill0/yinfu_00012
+  rotate: false
+  xy: 699, 304
+  size: 170, 142
+  orig: 300, 300
+  offset: 96, 72
+  index: -1
+images/skill0/yinfu_00019
+  rotate: true
+  xy: 1808, 2
+  size: 171, 186
+  orig: 300, 300
+  offset: 65, 56
+  index: -1
+images/skill0/yinfu_00018
+  rotate: false
+  xy: 1339, 2
+  size: 198, 216
+  orig: 300, 300
+  offset: 55, 35
+  index: -1
+images/skill0/yinfu_00024
+  rotate: false
+  xy: 1009, 472
+  size: 74, 79
+  orig: 300, 300
+  offset: 99, 123
+  index: -1
+images/skill0/yinfu_00025
+  rotate: false
+  xy: 946, 229
+  size: 62, 65
+  orig: 300, 300
+  offset: 102, 132
+  index: -1
+images/skill0/yinfu_00020
+  rotate: true
+  xy: 540, 304
+  size: 145, 157
+  orig: 300, 300
+  offset: 75, 76
+  index: -1
+images/skill0/yinfu_00021
+  rotate: true
+  xy: 1539, 178
+  size: 121, 132
+  orig: 300, 300
+  offset: 84, 92
+  index: -1
+images/skill0/yinfu_00022
+  rotate: true
+  xy: 1655, 304
+  size: 101, 114
+  orig: 300, 300
+  offset: 92, 103
+  index: -1
+images/skill0/yinfu_00023
+  rotate: false
+  xy: 234, 472
+  size: 87, 96
+  orig: 300, 300
+  offset: 95, 113
+  index: -1
+images/skill0/xianwuxianpu_00010
+  rotate: true
+  xy: 1673, 178
+  size: 105, 125
+  orig: 120, 250
+  offset: 6, 12
+  index: -1
+images/skill0/xianwuxianpu_00011
+  rotate: false
+  xy: 850, 229
+  size: 94, 73
+  orig: 120, 250
+  offset: 6, 12
+  index: -1
+images/skill0/xianwuxianpu_00012
+  rotate: false
+  xy: 1934, 175
+  size: 47, 30
+  orig: 120, 250
+  offset: 6, 13
+  index: -1
+images/skill0/xuanzhuan_00008
+  rotate: false
+  xy: 304, 2
+  size: 278, 269
+  orig: 300, 300
+  offset: 7, 22
+  index: -1
+images/skill0/xianwuxianpu_00004
+  rotate: true
+  xy: 538, 472
+  size: 85, 155
+  orig: 120, 250
+  offset: 35, 93
+  index: -1
+images/skill0/skill0_quan
+  rotate: false
+  xy: 1206, 221
+  size: 74, 74
+  orig: 79, 79
+  offset: 3, 2
+  index: -1
+images/skill0/guang_00015
+  rotate: false
+  xy: 1808, 175
+  size: 124, 121
+  orig: 130, 130
+  offset: 4, 3
+  index: -1
+images/skill3/fu_00008
+  rotate: true
+  xy: 1996, 123
+  size: 76, 42
+  orig: 100, 130
+  offset: 0, 88
+  index: -1
+images/skill3/fu_00006
+  rotate: false
+  xy: 1339, 220
+  size: 92, 81
+  orig: 100, 130
+  offset: 0, 43
+  index: -1
+images/skill3/fu_00007
+  rotate: false
+  xy: 1433, 220
+  size: 84, 75
+  orig: 100, 130
+  offset: 0, 55
+  index: -1
+images/skill3/fu_00004
+  rotate: true
+  xy: 1771, 304
+  size: 100, 117
+  orig: 100, 130
+  offset: 0, 0
+  index: -1
+images/skill3/fu_00005
+  rotate: false
+  xy: 442, 472
+  size: 94, 87
+  orig: 100, 130
+  offset: 0, 30
+  index: -1
+images/skill3/fu_00002
+  rotate: true
+  xy: 323, 472
+  size: 87, 117
+  orig: 100, 130
+  offset: 13, 0
+  index: -1
+images/skill3/fu_00003
+  rotate: true
+  xy: 1890, 304
+  size: 95, 117
+  orig: 100, 130
+  offset: 5, 0
+  index: -1
+images/skill3/fu_00000
+  rotate: false
+  xy: 1996, 2
+  size: 50, 119
+  orig: 100, 130
+  offset: 50, 0
+  index: -1
+images/skill0/yinfu_00009
+  rotate: true
+  xy: 197, 304
+  size: 148, 177
+  orig: 300, 300
+  offset: 144, 62
+  index: -1

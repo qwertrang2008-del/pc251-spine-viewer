@@ -1,0 +1,41 @@
+
+skill1_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/daog_00006
+  rotate: false
+  xy: 265, 2
+  size: 226, 217
+  orig: 320, 320
+  offset: 47, 22
+  index: -1
+effect/skill2/daog_00007
+  rotate: false
+  xy: 770, 2
+  size: 224, 135
+  orig: 320, 320
+  offset: 47, 22
+  index: -1
+effect/skill2/daog_00004
+  rotate: true
+  xy: 493, 2
+  size: 165, 275
+  orig: 320, 320
+  offset: 109, 22
+  index: -1
+effect/skill2/daog_00005
+  rotate: true
+  xy: 2, 2
+  size: 220, 261
+  orig: 320, 320
+  offset: 53, 22
+  index: -1
+effect/skill2/daog_00008
+  rotate: false
+  xy: 2, 224
+  size: 97, 84
+  orig: 320, 320
+  offset: 47, 23
+  index: -1

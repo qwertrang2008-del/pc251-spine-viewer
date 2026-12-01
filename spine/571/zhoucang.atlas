@@ -1,0 +1,300 @@
+
+zhoucang.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Arm_L
+  rotate: true
+  xy: 365, 31
+  size: 57, 74
+  orig: 57, 74
+  offset: 0, 0
+  index: -1
+Arm_R
+  rotate: false
+  xy: 974, 198
+  size: 48, 56
+  orig: 48, 56
+  offset: 0, 0
+  index: -1
+Big_Weapon_Down
+  rotate: true
+  xy: 2, 23
+  size: 144, 178
+  orig: 144, 179
+  offset: 0, 1
+  index: -1
+Body_Belt
+  rotate: true
+  xy: 635, 80
+  size: 64, 37
+  orig: 64, 37
+  offset: 0, 0
+  index: -1
+Body_Down
+  rotate: false
+  xy: 365, 90
+  size: 94, 90
+  orig: 94, 90
+  offset: 0, 0
+  index: -1
+Body_Down_Light
+  rotate: false
+  xy: 244, 169
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+Body_Up
+  rotate: false
+  xy: 876, 175
+  size: 81, 52
+  orig: 81, 52
+  offset: 0, 0
+  index: -1
+Body_Up_Light
+  rotate: false
+  xy: 959, 213
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+Forearm_R
+  rotate: false
+  xy: 577, 53
+  size: 41, 39
+  orig: 42, 40
+  offset: 0, 0
+  index: -1
+Hand_L
+  rotate: false
+  xy: 803, 155
+  size: 71, 72
+  orig: 71, 72
+  offset: 0, 0
+  index: -1
+Hand_L_A
+  rotate: false
+  xy: 44, 7
+  size: 30, 14
+  orig: 30, 14
+  offset: 0, 0
+  index: -1
+Hand_L_B
+  rotate: true
+  xy: 581, 146
+  size: 80, 82
+  orig: 80, 82
+  offset: 0, 0
+  index: -1
+Hand_R1
+  rotate: true
+  xy: 537, 78
+  size: 67, 38
+  orig: 67, 38
+  offset: 0, 0
+  index: -1
+Hand_R2
+  rotate: false
+  xy: 876, 135
+  size: 67, 38
+  orig: 67, 38
+  offset: 0, 0
+  index: -1
+Hand_R_Down
+  rotate: false
+  xy: 570, 13
+  size: 41, 38
+  orig: 41, 38
+  offset: 0, 0
+  index: -1
+Hand_R_Down2
+  rotate: false
+  xy: 674, 108
+  size: 51, 39
+  orig: 74, 39
+  offset: 23, 0
+  index: -1
+Hand_R_Down3
+  rotate: false
+  xy: 314, 8
+  size: 43, 38
+  orig: 43, 38
+  offset: 0, 0
+  index: -1
+Hand_R_Up
+  rotate: false
+  xy: 945, 135
+  size: 26, 38
+  orig: 26, 38
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 665, 149
+  size: 66, 77
+  orig: 66, 77
+  offset: 0, 0
+  index: -1
+Head_Hair
+  rotate: false
+  xy: 441, 26
+  size: 69, 61
+  orig: 69, 62
+  offset: 0, 0
+  index: -1
+Head_Light
+  rotate: true
+  xy: 461, 154
+  size: 26, 22
+  orig: 26, 22
+  offset: 0, 0
+  index: -1
+Head_Tube_L
+  rotate: true
+  xy: 512, 28
+  size: 48, 56
+  orig: 48, 56
+  offset: 0, 0
+  index: -1
+Leg_L
+  rotate: false
+  xy: 973, 161
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+Leg_R
+  rotate: false
+  xy: 973, 126
+  size: 34, 33
+  orig: 34, 33
+  offset: 0, 0
+  index: -1
+Light_Red
+  rotate: false
+  xy: 425, 19
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: false
+  xy: 2, 5
+  size: 40, 16
+  orig: 41, 17
+  offset: 0, 0
+  index: -1
+Shoulder_L
+  rotate: false
+  xy: 485, 147
+  size: 94, 79
+  orig: 94, 79
+  offset: 0, 0
+  index: -1
+Shoulder_L_Down
+  rotate: false
+  xy: 733, 150
+  size: 68, 77
+  orig: 68, 77
+  offset: 0, 0
+  index: -1
+Shoulder_L_Light
+  rotate: true
+  xy: 395, 2
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+Shoulder_R
+  rotate: false
+  xy: 267, 5
+  size: 45, 41
+  orig: 45, 41
+  offset: 0, 0
+  index: -1
+Shoulder_R_Down
+  rotate: false
+  xy: 674, 65
+  size: 46, 41
+  orig: 46, 41
+  offset: 0, 0
+  index: -1
+SmokeTube_A
+  rotate: true
+  xy: 461, 89
+  size: 56, 74
+  orig: 56, 74
+  offset: 0, 0
+  index: -1
+SmokeTube_B
+  rotate: false
+  xy: 577, 94
+  size: 56, 50
+  orig: 56, 50
+  offset: 0, 0
+  index: -1
+SmokeTube_C
+  rotate: false
+  xy: 182, 2
+  size: 47, 31
+  orig: 47, 31
+  offset: 0, 0
+  index: -1
+Thigh_L
+  rotate: true
+  xy: 231, 2
+  size: 27, 34
+  orig: 27, 34
+  offset: 0, 0
+  index: -1
+Thigh_R
+  rotate: true
+  xy: 359, 2
+  size: 27, 34
+  orig: 27, 34
+  offset: 0, 0
+  index: -1
+Weapon
+  rotate: false
+  xy: 2, 169
+  size: 240, 85
+  orig: 241, 86
+  offset: 1, 0
+  index: -1
+Weapon4
+  rotate: false
+  xy: 244, 182
+  size: 239, 72
+  orig: 239, 72
+  offset: 0, 0
+  index: -1
+Weapon_1
+  rotate: false
+  xy: 485, 228
+  size: 242, 26
+  orig: 242, 26
+  offset: 0, 0
+  index: -1
+Weapon_2
+  rotate: false
+  xy: 729, 229
+  size: 243, 25
+  orig: 243, 25
+  offset: 0, 0
+  index: -1
+duncemian
+  rotate: false
+  xy: 182, 35
+  size: 80, 132
+  orig: 80, 132
+  offset: 0, 0
+  index: -1
+dunpaibei
+  rotate: false
+  xy: 264, 48
+  size: 99, 132
+  orig: 99, 132
+  offset: 0, 0
+  index: -1

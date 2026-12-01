@@ -1,0 +1,118 @@
+
+lingshou053.png
+size: 316,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daizi
+  rotate: true
+  xy: 243, 55
+  size: 78, 65
+  orig: 78, 65
+  offset: 0, 0
+  index: -1
+er1
+  rotate: true
+  xy: 28, 4
+  size: 45, 75
+  orig: 45, 75
+  offset: 0, 0
+  index: -1
+er2
+  rotate: false
+  xy: 154, 158
+  size: 43, 51
+  orig: 43, 51
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: true
+  xy: 202, 166
+  size: 43, 90
+  orig: 43, 90
+  offset: 0, 0
+  index: -1
+jiao2
+  rotate: true
+  xy: 104, 1
+  size: 72, 97
+  orig: 72, 97
+  offset: 0, 0
+  index: -1
+jiao3
+  rotate: false
+  xy: 202, 4
+  size: 40, 69
+  orig: 40, 69
+  offset: 0, 0
+  index: -1
+jiao4
+  rotate: true
+  xy: 243, 134
+  size: 31, 68
+  orig: 31, 68
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 1, 210
+  size: 167, 105
+  orig: 167, 105
+  offset: 0, 0
+  index: -1
+shetou
+  rotate: true
+  xy: 243, 12
+  size: 42, 26
+  orig: 42, 26
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 169, 210
+  size: 135, 105
+  orig: 135, 105
+  offset: 0, 0
+  index: -1
+tou2
+  rotate: true
+  xy: 48, 74
+  size: 135, 105
+  orig: 135, 105
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: true
+  xy: 154, 74
+  size: 83, 85
+  orig: 83, 85
+  offset: 0, 0
+  index: -1
+xiaba
+  rotate: true
+  xy: 1, 1
+  size: 48, 26
+  orig: 48, 26
+  offset: 0, 0
+  index: -1
+yanbai
+  rotate: false
+  xy: 48, 53
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+yanzhu
+  rotate: false
+  xy: 305, 305
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+yy
+  rotate: true
+  xy: 1, 50
+  size: 159, 46
+  orig: 159, 46
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,279 @@
+
+ship_14.png
+size: 1800,513
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff78_1
+  rotate: true
+  xy: 1724, 267
+  size: 85, 74
+  orig: 85, 75
+  offset: 0, 1
+  index: -1
+e1_g1
+  rotate: false
+  xy: 1222, 20
+  size: 210, 196
+  orig: 250, 250
+  offset: 29, 43
+  index: -1
+e1_g10
+  rotate: false
+  xy: 1714, 3
+  size: 69, 68
+  orig: 250, 250
+  offset: 95, 97
+  index: -1
+e1_g2
+  rotate: false
+  xy: 788, 118
+  size: 227, 210
+  orig: 250, 250
+  offset: 22, 38
+  index: -1
+e1_g3
+  rotate: true
+  xy: 1017, 112
+  size: 216, 203
+  orig: 250, 250
+  offset: 28, 41
+  index: -1
+e1_g4
+  rotate: true
+  xy: 420, 9
+  size: 201, 209
+  orig: 250, 250
+  offset: 37, 28
+  index: -1
+e1_g5
+  rotate: true
+  xy: 1434, 4
+  size: 199, 206
+  orig: 250, 250
+  offset: 32, 24
+  index: -1
+e1_g6
+  rotate: true
+  xy: 2, 5
+  size: 187, 199
+  orig: 250, 250
+  offset: 32, 24
+  index: -1
+e1_g7
+  rotate: true
+  xy: 784, 23
+  size: 93, 145
+  orig: 250, 250
+  offset: 90, 23
+  index: -1
+e1_g8
+  rotate: false
+  xy: 1060, 34
+  size: 109, 76
+  orig: 250, 250
+  offset: 92, 93
+  index: -1
+e1_g9
+  rotate: true
+  xy: 1642, 2
+  size: 69, 70
+  orig: 250, 250
+  offset: 95, 97
+  index: -1
+ship_12_1
+  rotate: true
+  xy: 1781, 498
+  size: 13, 15
+  orig: 19, 17
+  offset: 0, 2
+  index: -1
+ship_12_10
+  rotate: false
+  xy: 446, 333
+  size: 29, 37
+  orig: 31, 39
+  offset: 1, 1
+  index: -1
+ship_12_11
+  rotate: false
+  xy: 788, 377
+  size: 104, 52
+  orig: 106, 54
+  offset: 1, 1
+  index: -1
+ship_12_12
+  rotate: true
+  xy: 420, 280
+  size: 90, 24
+  orig: 92, 26
+  offset: 1, 1
+  index: -1
+ship_12_13
+  rotate: true
+  xy: 203, 7
+  size: 141, 148
+  orig: 141, 148
+  offset: 0, 0
+  index: -1
+ship_12_14
+  rotate: true
+  xy: 1230, 218
+  size: 293, 318
+  orig: 293, 318
+  offset: 0, 0
+  index: -1
+ship_12_15
+  rotate: false
+  xy: 1642, 73
+  size: 150, 130
+  orig: 150, 130
+  offset: 0, 0
+  index: -1
+ship_12_16
+  rotate: false
+  xy: 1724, 214
+  size: 72, 51
+  orig: 74, 53
+  offset: 1, 1
+  index: -1
+ship_12_17
+  rotate: false
+  xy: 788, 348
+  size: 102, 27
+  orig: 104, 29
+  offset: 1, 1
+  index: -1
+ship_12_18
+  rotate: false
+  xy: 2, 194
+  size: 271, 176
+  orig: 271, 176
+  offset: 0, 0
+  index: -1
+ship_12_19
+  rotate: false
+  xy: 1724, 354
+  size: 55, 157
+  orig: 55, 157
+  offset: 0, 0
+  index: -1
+ship_12_2
+  rotate: false
+  xy: 420, 221
+  size: 42, 57
+  orig: 42, 57
+  offset: 0, 0
+  index: -1
+ship_12_20
+  rotate: true
+  xy: 931, 11
+  size: 99, 127
+  orig: 99, 127
+  offset: 0, 0
+  index: -1
+ship_12_21
+  rotate: true
+  xy: 477, 212
+  size: 217, 309
+  orig: 217, 325
+  offset: 0, 0
+  index: -1
+ship_12_22
+  rotate: true
+  xy: 898, 330
+  size: 181, 330
+  orig: 181, 330
+  offset: 0, 0
+  index: -1
+ship_12_23
+  rotate: true
+  xy: 477, 431
+  size: 80, 419
+  orig: 80, 419
+  offset: 0, 0
+  index: -1
+ship_12_24
+  rotate: true
+  xy: 1781, 486
+  size: 10, 14
+  orig: 12, 16
+  offset: 1, 1
+  index: -1
+ship_12_25
+  rotate: false
+  xy: 353, 70
+  size: 62, 78
+  orig: 67, 144
+  offset: 0, 66
+  index: -1
+ship_12_26
+  rotate: false
+  xy: 1550, 205
+  size: 172, 306
+  orig: 172, 306
+  offset: 0, 0
+  index: -1
+ship_12_27
+  rotate: false
+  xy: 275, 150
+  size: 143, 220
+  orig: 143, 220
+  offset: 0, 0
+  index: -1
+ship_12_28
+  rotate: false
+  xy: 2, 372
+  size: 473, 139
+  orig: 535, 150
+  offset: 25, 10
+  index: -1
+ship_12_3
+  rotate: true
+  xy: 631, 28
+  size: 182, 151
+  orig: 182, 151
+  offset: 0, 0
+  index: -1
+ship_12_4
+  rotate: false
+  xy: 446, 282
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+ship_12_5
+  rotate: true
+  xy: 1171, 92
+  size: 18, 21
+  orig: 20, 23
+  offset: 1, 1
+  index: -1
+ship_12_6
+  rotate: true
+  xy: 446, 312
+  size: 19, 29
+  orig: 21, 31
+  offset: 1, 1
+  index: -1
+ship_12_7
+  rotate: true
+  xy: 203, 162
+  size: 30, 42
+  orig: 32, 44
+  offset: 1, 1
+  index: -1
+ship_12_8
+  rotate: false
+  xy: 1194, 90
+  size: 20, 20
+  orig: 22, 22
+  offset: 1, 1
+  index: -1
+ship_12_9
+  rotate: true
+  xy: 247, 169
+  size: 23, 26
+  orig: 25, 28
+  offset: 1, 1
+  index: -1

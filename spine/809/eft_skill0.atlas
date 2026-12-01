@@ -1,0 +1,194 @@
+
+eft_skill0_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0/eft_skill0_line
+  rotate: true
+  xy: 374, 62
+  size: 52, 4
+  orig: 54, 4
+  offset: 2, 0
+  index: -1
+images/skill0/lvxingxing_00035
+  rotate: false
+  xy: 469, 195
+  size: 35, 42
+  orig: 168, 60
+  offset: 14, 9
+  index: -1
+images/skill0/skill3_zidan
+  rotate: false
+  xy: 2, 2
+  size: 218, 191
+  orig: 277, 245
+  offset: 57, 27
+  index: -1
+images/skill0/lvxingxing_00046
+  rotate: false
+  xy: 305, 195
+  size: 162, 55
+  orig: 168, 60
+  offset: 0, 1
+  index: -1
+images/skill0/lvxingxing_00044
+  rotate: false
+  xy: 222, 2
+  size: 158, 58
+  orig: 168, 60
+  offset: 2, 1
+  index: -1
+images/skill0/lvxingxing_00045
+  rotate: false
+  xy: 2, 195
+  size: 161, 58
+  orig: 168, 60
+  offset: 1, 1
+  index: -1
+images/skill0/lvxingxing_00042
+  rotate: false
+  xy: 165, 195
+  size: 138, 55
+  orig: 168, 60
+  offset: 5, 3
+  index: -1
+images/skill0/lvxingxing_00043
+  rotate: false
+  xy: 222, 62
+  size: 150, 57
+  orig: 168, 60
+  offset: 3, 2
+  index: -1
+images/skill0/lvxingxing_00040
+  rotate: false
+  xy: 382, 58
+  size: 111, 52
+  orig: 168, 60
+  offset: 7, 4
+  index: -1
+images/skill0/lvxingxing_00041
+  rotate: false
+  xy: 382, 2
+  size: 128, 54
+  orig: 168, 60
+  offset: 6, 3
+  index: -1
+images/skill1/yinfu4
+  rotate: true
+  xy: 469, 239
+  size: 12, 22
+  orig: 14, 25
+  offset: 0, 3
+  index: -1
+images/skill0/lvxingxing_00049
+  rotate: false
+  xy: 222, 121
+  size: 140, 52
+  orig: 168, 60
+  offset: 23, 4
+  index: -1
+
+eft_skill0_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0/lvxingxing_00033
+  rotate: false
+  xy: 330, 59
+  size: 24, 39
+  orig: 168, 60
+  offset: 17, 11
+  index: -1
+images/skill1/yinfu2
+  rotate: true
+  xy: 404, 59
+  size: 18, 22
+  orig: 20, 25
+  offset: 0, 3
+  index: -1
+images/skill0/lvxingxing_00037
+  rotate: false
+  xy: 181, 59
+  size: 65, 45
+  orig: 168, 60
+  offset: 11, 7
+  index: -1
+images/skill0/lvxingxing_00036
+  rotate: false
+  xy: 248, 59
+  size: 52, 44
+  orig: 168, 60
+  offset: 13, 7
+  index: -1
+images/skill0/lvxingxing_00034
+  rotate: false
+  xy: 302, 59
+  size: 26, 41
+  orig: 168, 60
+  offset: 16, 10
+  index: -1
+images/skill0/lvxingxing_00047
+  rotate: false
+  xy: 152, 2
+  size: 163, 54
+  orig: 168, 60
+  offset: 0, 2
+  index: -1
+images/skill0/tuiguang_00041
+  rotate: false
+  xy: 2, 2
+  size: 148, 55
+  orig: 180, 90
+  offset: 17, 21
+  index: -1
+images/skill0/lvxingxing_00039
+  rotate: false
+  xy: 2, 59
+  size: 92, 50
+  orig: 168, 60
+  offset: 9, 5
+  index: -1
+images/skill0/lvxingxing_00038
+  rotate: false
+  xy: 96, 59
+  size: 83, 47
+  orig: 168, 60
+  offset: 10, 6
+  index: -1
+images/skill1/yinfu1
+  rotate: true
+  xy: 379, 59
+  size: 19, 23
+  orig: 22, 25
+  offset: 0, 2
+  index: -1
+images/skill1/yinfu3
+  rotate: false
+  xy: 356, 59
+  size: 21, 21
+  orig: 24, 23
+  offset: 0, 2
+  index: -1
+images/skill0/bairen_00035
+  rotate: true
+  xy: 470, 2
+  size: 54, 30
+  orig: 54, 30
+  offset: 0, 0
+  index: -1
+images/skill1/yinfu5
+  rotate: true
+  xy: 428, 59
+  size: 12, 23
+  orig: 14, 25
+  offset: 0, 2
+  index: -1
+images/skill0/lvxingxing_00048
+  rotate: false
+  xy: 317, 2
+  size: 151, 54
+  orig: 168, 60
+  offset: 12, 2
+  index: -1

@@ -1,0 +1,83 @@
+
+skill3_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/juhe0005
+  rotate: false
+  xy: 208, 2
+  size: 100, 91
+  orig: 114, 121
+  offset: 6, 9
+  index: -1
+images/effects/juhe0004
+  rotate: false
+  xy: 310, 2
+  size: 101, 72
+  orig: 114, 121
+  offset: 6, 8
+  index: -1
+images/effects/juhe0007
+  rotate: true
+  xy: 105, 2
+  size: 97, 101
+  orig: 114, 121
+  offset: 9, 12
+  index: -1
+images/effects/juhe0006
+  rotate: true
+  xy: 2, 2
+  size: 98, 101
+  orig: 114, 121
+  offset: 7, 10
+  index: -1
+images/effects/juhe0001
+  rotate: false
+  xy: 362, 102
+  size: 94, 51
+  orig: 114, 121
+  offset: 10, 6
+  index: -1
+images/effects/juhe0003
+  rotate: false
+  xy: 413, 2
+  size: 95, 65
+  orig: 114, 121
+  offset: 10, 7
+  index: -1
+images/effects/juhe0002
+  rotate: false
+  xy: 213, 102
+  size: 93, 57
+  orig: 114, 121
+  offset: 10, 7
+  index: -1
+images/effects/guangman2
+  rotate: false
+  xy: 308, 102
+  size: 52, 53
+  orig: 55, 55
+  offset: 1, 1
+  index: -1
+images/effects/juhe0009
+  rotate: false
+  xy: 148, 102
+  size: 63, 59
+  orig: 114, 121
+  offset: 22, 56
+  index: -1
+images/effects/juhe0008
+  rotate: true
+  xy: 2, 102
+  size: 62, 82
+  orig: 114, 121
+  offset: 22, 33
+  index: -1
+images/effects/guangman
+  rotate: false
+  xy: 86, 102
+  size: 60, 60
+  orig: 61, 61
+  offset: 0, 1
+  index: -1

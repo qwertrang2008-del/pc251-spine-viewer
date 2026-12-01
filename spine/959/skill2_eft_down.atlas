@@ -1,0 +1,13 @@
+
+skill2_eft_down_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3/bingmian_00016
+  rotate: false
+  xy: 2, 2
+  size: 360, 101
+  orig: 360, 104
+  offset: 0, 0
+  index: -1

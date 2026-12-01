@@ -1,0 +1,167 @@
+
+skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/skill0/quan1
+  rotate: false
+  xy: 742, 271
+  size: 61, 71
+  orig: 76, 72
+  offset: 6, 1
+  index: -1
+images/effects/skill0/wuqi_g
+  rotate: false
+  xy: 1001, 2
+  size: 21, 66
+  orig: 25, 70
+  offset: 2, 0
+  index: -1
+images/effects/skill0/juqi0002
+  rotate: false
+  xy: 322, 2
+  size: 145, 137
+  orig: 202, 163
+  offset: 32, 10
+  index: -1
+images/effects/skill0/juqi0003
+  rotate: false
+  xy: 606, 2
+  size: 131, 125
+  orig: 202, 163
+  offset: 36, 10
+  index: -1
+images/effects/skill0/juqi0001
+  rotate: false
+  xy: 2, 2
+  size: 165, 156
+  orig: 202, 163
+  offset: 32, 3
+  index: -1
+images/effects/skill0/juqi0007
+  rotate: false
+  xy: 469, 2
+  size: 135, 126
+  orig: 202, 163
+  offset: 23, 18
+  index: -1
+images/effects/skill0/juqi0006
+  rotate: false
+  xy: 169, 2
+  size: 151, 156
+  orig: 202, 163
+  offset: 3, 3
+  index: -1
+images/effects/skill0/wuqi_qil0009
+  rotate: false
+  xy: 754, 160
+  size: 138, 80
+  orig: 221, 127
+  offset: 38, 25
+  index: -1
+images/effects/skill0/wuqi_qil0008
+  rotate: false
+  xy: 320, 160
+  size: 147, 81
+  orig: 221, 127
+  offset: 38, 24
+  index: -1
+images/effects/skill0/wuqi_qil0007
+  rotate: false
+  xy: 609, 160
+  size: 143, 80
+  orig: 221, 127
+  offset: 42, 24
+  index: -1
+images/effects/skill0/wuqi_qil0006
+  rotate: false
+  xy: 469, 160
+  size: 138, 80
+  orig: 221, 127
+  offset: 48, 24
+  index: -1
+images/effects/skill0/juqi0009
+  rotate: true
+  xy: 857, 2
+  size: 112, 142
+  orig: 202, 163
+  offset: 49, 18
+  index: -1
+images/effects/skill0/wuqi_qil0004
+  rotate: false
+  xy: 149, 271
+  size: 141, 78
+  orig: 221, 127
+  offset: 44, 25
+  index: -1
+images/effects/skill0/wuqi_qil0003
+  rotate: false
+  xy: 292, 271
+  size: 129, 77
+  orig: 221, 127
+  offset: 56, 25
+  index: -1
+images/effects/skill0/wuqi_qil0002
+  rotate: false
+  xy: 542, 271
+  size: 119, 75
+  orig: 221, 127
+  offset: 70, 26
+  index: -1
+images/effects/skill0/wuqi_qil0001
+  rotate: false
+  xy: 663, 271
+  size: 77, 72
+  orig: 221, 127
+  offset: 114, 27
+  index: -1
+images/effects/skill0/juqi0005
+  rotate: false
+  xy: 116, 160
+  size: 101, 104
+  orig: 202, 163
+  offset: 49, 29
+  index: -1
+images/effects/skill0/juqi0004
+  rotate: false
+  xy: 2, 160
+  size: 112, 109
+  orig: 202, 163
+  offset: 44, 20
+  index: -1
+images/effects/skill0/wuqi_qil0005
+  rotate: false
+  xy: 2, 271
+  size: 145, 79
+  orig: 221, 127
+  offset: 40, 24
+  index: -1
+images/effects/skill0/juqi0008
+  rotate: false
+  xy: 219, 160
+  size: 99, 99
+  orig: 202, 163
+  offset: 40, 32
+  index: -1
+images/effects/skill0/juqi0010
+  rotate: false
+  xy: 739, 2
+  size: 116, 116
+  orig: 202, 163
+  offset: 42, 24
+  index: -1
+images/effects/skill0/wuqi_qil0010
+  rotate: false
+  xy: 894, 160
+  size: 128, 80
+  orig: 221, 127
+  offset: 39, 25
+  index: -1
+images/effects/skill0/wuqi_qil0011
+  rotate: false
+  xy: 423, 271
+  size: 117, 77
+  orig: 221, 127
+  offset: 40, 26
+  index: -1

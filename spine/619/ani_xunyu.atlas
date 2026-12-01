@@ -1,0 +1,286 @@
+
+ani_xunyu.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+New_Arm_L
+  rotate: false
+  xy: 849, 193
+  size: 80, 61
+  orig: 80, 62
+  offset: 0, 0
+  index: -1
+New_Arm_R
+  rotate: true
+  xy: 52, 6
+  size: 38, 60
+  orig: 38, 60
+  offset: 0, 0
+  index: -1
+New_Belt_Down
+  rotate: false
+  xy: 556, 125
+  size: 33, 47
+  orig: 33, 54
+  offset: 0, 7
+  index: -1
+New_Belt_Up
+  rotate: true
+  xy: 464, 121
+  size: 56, 32
+  orig: 56, 32
+  offset: 0, 0
+  index: -1
+New_Body
+  rotate: true
+  xy: 501, 174
+  size: 80, 88
+  orig: 80, 88
+  offset: 0, 0
+  index: -1
+New_Body_Down
+  rotate: false
+  xy: 402, 121
+  size: 60, 56
+  orig: 60, 56
+  offset: 0, 0
+  index: -1
+New_Body_Up
+  rotate: false
+  xy: 768, 178
+  size: 79, 76
+  orig: 80, 76
+  offset: 0, 0
+  index: -1
+New_Broom_A_Down
+  rotate: true
+  xy: 128, 78
+  size: 104, 103
+  orig: 104, 103
+  offset: 0, 0
+  index: -1
+New_Broom_A_Up
+  rotate: false
+  xy: 327, 82
+  size: 62, 82
+  orig: 62, 82
+  offset: 0, 0
+  index: -1
+New_Broom_B
+  rotate: true
+  xy: 849, 143
+  size: 48, 66
+  orig: 48, 66
+  offset: 0, 0
+  index: -1
+New_Broom_R_Down
+  rotate: true
+  xy: 218, 186
+  size: 68, 79
+  orig: 68, 79
+  offset: 0, 0
+  index: -1
+New_Broom_R_Up
+  rotate: true
+  xy: 591, 123
+  size: 46, 60
+  orig: 46, 60
+  offset: 0, 0
+  index: -1
+New_Foot_L
+  rotate: false
+  xy: 750, 142
+  size: 22, 28
+  orig: 22, 28
+  offset: 0, 0
+  index: -1
+New_Foot_R
+  rotate: false
+  xy: 774, 148
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+New_Forearm_L
+  rotate: true
+  xy: 498, 121
+  size: 51, 56
+  orig: 52, 56
+  offset: 1, 0
+  index: -1
+New_Forearm_R
+  rotate: false
+  xy: 447, 79
+  size: 46, 40
+  orig: 48, 40
+  offset: 1, 0
+  index: -1
+New_Hand_L
+  rotate: false
+  xy: 438, 2
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+New_Hand_R
+  rotate: false
+  xy: 653, 135
+  size: 31, 34
+  orig: 32, 34
+  offset: 1, 0
+  index: -1
+New_Head_Beard
+  rotate: true
+  xy: 917, 141
+  size: 45, 61
+  orig: 45, 62
+  offset: 0, 1
+  index: -1
+New_Head_Face
+  rotate: false
+  xy: 2, 46
+  size: 124, 136
+  orig: 124, 136
+  offset: 0, 0
+  index: -1
+New_Head_Hair
+  rotate: false
+  xy: 402, 179
+  size: 97, 75
+  orig: 98, 75
+  offset: 1, 0
+  index: -1
+New_Head_Tooth_L
+  rotate: true
+  xy: 438, 43
+  size: 34, 45
+  orig: 35, 47
+  offset: 1, 1
+  index: -1
+New_Head_Tooth_R
+  rotate: false
+  xy: 392, 37
+  size: 44, 40
+  orig: 45, 40
+  offset: 0, 0
+  index: -1
+New_Knee_L
+  rotate: false
+  xy: 392, 5
+  size: 36, 30
+  orig: 36, 30
+  offset: 0, 0
+  index: -1
+New_Knee_R
+  rotate: false
+  xy: 686, 139
+  size: 30, 31
+  orig: 30, 32
+  offset: 0, 0
+  index: -1
+New_Leg_L
+  rotate: false
+  xy: 718, 146
+  size: 30, 24
+  orig: 30, 24
+  offset: 0, 0
+  index: -1
+New_Leg_R
+  rotate: true
+  xy: 980, 157
+  size: 29, 23
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+New_Shoulder_L
+  rotate: true
+  xy: 931, 188
+  size: 66, 68
+  orig: 66, 68
+  offset: 0, 0
+  index: -1
+New_Thigh_L
+  rotate: true
+  xy: 391, 79
+  size: 40, 54
+  orig: 40, 54
+  offset: 0, 0
+  index: -1
+New_Thigh_R
+  rotate: true
+  xy: 2, 2
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+New_Weapon_L
+  rotate: false
+  xy: 2, 184
+  size: 214, 70
+  orig: 214, 70
+  offset: 0, 0
+  index: -1
+beiji
+  rotate: false
+  xy: 299, 166
+  size: 101, 88
+  orig: 105, 88
+  offset: 4, 0
+  index: -1
+biyan_1
+  rotate: false
+  xy: 128, 2
+  size: 86, 74
+  orig: 100, 97
+  offset: 5, 13
+  index: -1
+biyan_2
+  rotate: false
+  xy: 216, 2
+  size: 86, 74
+  orig: 100, 97
+  offset: 5, 13
+  index: -1
+nuyan
+  rotate: false
+  xy: 681, 172
+  size: 85, 82
+  orig: 85, 91
+  offset: 0, 9
+  index: -1
+pigu
+  rotate: false
+  xy: 495, 85
+  size: 52, 34
+  orig: 56, 34
+  offset: 2, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 1001, 204
+  size: 50, 21
+  orig: 51, 22
+  offset: 0, 0
+  index: -1
+tongku
+  rotate: true
+  xy: 591, 171
+  size: 83, 88
+  orig: 89, 88
+  offset: 0, 0
+  index: -1
+youchibang
+  rotate: true
+  xy: 233, 78
+  size: 86, 92
+  orig: 89, 96
+  offset: 0, 4
+  index: -1
+zhengchang
+  rotate: false
+  xy: 304, 2
+  size: 86, 74
+  orig: 100, 97
+  offset: 5, 13
+  index: -1

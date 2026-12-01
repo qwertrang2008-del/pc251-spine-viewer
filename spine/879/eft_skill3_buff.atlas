@@ -1,0 +1,131 @@
+
+eft_skill3_buff_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2_f_00003
+  rotate: true
+  xy: 206, 88
+  size: 82, 103
+  orig: 86, 108
+  offset: 2, 0
+  index: -1
+images/effect/skill2_f_00009
+  rotate: true
+  xy: 204, 173
+  size: 80, 100
+  orig: 86, 108
+  offset: 3, 0
+  index: -1
+images/effect/skill2_f_00004
+  rotate: true
+  xy: 2, 2
+  size: 84, 103
+  orig: 86, 108
+  offset: 1, 0
+  index: -1
+images/effect/skill2_f_00002
+  rotate: true
+  xy: 99, 173
+  size: 80, 103
+  orig: 86, 108
+  offset: 3, 0
+  index: -1
+images/effect/skill2_f_00016
+  rotate: true
+  xy: 2, 173
+  size: 81, 95
+  orig: 86, 108
+  offset: 3, 0
+  index: -1
+images/effect/skill2_f_00015
+  rotate: true
+  xy: 306, 173
+  size: 80, 93
+  orig: 86, 108
+  offset: 3, 0
+  index: -1
+images/effect/skill2_f_00001
+  rotate: true
+  xy: 401, 173
+  size: 76, 102
+  orig: 86, 108
+  offset: 5, 1
+  index: -1
+images/effect/skill2_f_00013
+  rotate: true
+  xy: 416, 88
+  size: 82, 95
+  orig: 86, 108
+  offset: 2, 0
+  index: -1
+images/effect/skill2_f_00012
+  rotate: true
+  xy: 414, 2
+  size: 83, 98
+  orig: 86, 108
+  offset: 1, 0
+  index: -1
+images/effect/skill2_f_00011
+  rotate: true
+  xy: 104, 88
+  size: 83, 100
+  orig: 86, 108
+  offset: 2, 0
+  index: -1
+images/effect/skill2_f_00010
+  rotate: true
+  xy: 2, 88
+  size: 83, 100
+  orig: 86, 108
+  offset: 2, 0
+  index: -1
+images/effect/skill2_f_00017
+  rotate: true
+  xy: 317, 2
+  size: 84, 95
+  orig: 86, 108
+  offset: 1, 0
+  index: -1
+images/effect/skill2_f_00005
+  rotate: true
+  xy: 107, 2
+  size: 84, 103
+  orig: 86, 108
+  offset: 1, 0
+  index: -1
+images/effect/skill2_f_00006
+  rotate: true
+  xy: 212, 2
+  size: 84, 103
+  orig: 86, 108
+  offset: 1, 0
+  index: -1
+images/effect/skill2_f_00007
+  rotate: true
+  xy: 311, 88
+  size: 82, 103
+  orig: 86, 108
+  offset: 2, 0
+  index: -1
+
+eft_skill3_buff_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/skill2_f_00008
+  rotate: true
+  xy: 2, 2
+  size: 82, 100
+  orig: 86, 108
+  offset: 2, 0
+  index: -1
+images/effect/skill2_f_00014
+  rotate: true
+  xy: 104, 2
+  size: 82, 95
+  orig: 86, 108
+  offset: 2, 0
+  index: -1

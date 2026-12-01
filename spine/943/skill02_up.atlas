@@ -1,0 +1,13 @@
+
+skill02_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/hongguang
+  rotate: true
+  xy: 2, 2
+  size: 70, 105
+  orig: 70, 107
+  offset: 0, 1
+  index: -1

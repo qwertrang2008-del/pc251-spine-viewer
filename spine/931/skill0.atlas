@@ -1,0 +1,459 @@
+
+skill0_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/xiru0007
+  rotate: true
+  xy: 983, 45
+  size: 42, 41
+  orig: 170, 170
+  offset: 64, 64
+  index: -1
+images/effects/liejian0009
+  rotate: false
+  xy: 902, 479
+  size: 63, 18
+  orig: 64, 19
+  offset: 1, 0
+  index: -1
+images/effects/xiru0001
+  rotate: true
+  xy: 2, 339
+  size: 159, 160
+  orig: 170, 170
+  offset: 6, 6
+  index: -1
+images/effects/xiru0002
+  rotate: true
+  xy: 349, 339
+  size: 155, 156
+  orig: 170, 170
+  offset: 8, 8
+  index: -1
+images/effects/liejian0002
+  rotate: false
+  xy: 746, 484
+  size: 63, 11
+  orig: 64, 19
+  offset: 1, 5
+  index: -1
+images/effects/liejian0001
+  rotate: false
+  xy: 2, 500
+  size: 63, 10
+  orig: 64, 19
+  offset: 1, 6
+  index: -1
+images/effects/skill0_xuli/xuli_00009
+  rotate: false
+  xy: 196, 2
+  size: 195, 167
+  orig: 219, 171
+  offset: 7, 4
+  index: -1
+images/effects/skill0_xuli/xuli_00008
+  rotate: false
+  xy: 2, 2
+  size: 192, 167
+  orig: 219, 171
+  offset: 8, 4
+  index: -1
+images/effects/skill0_xuli/xuli_00021
+  rotate: false
+  xy: 837, 339
+  size: 134, 138
+  orig: 219, 171
+  offset: 49, 8
+  index: -1
+images/effects/skill0_xuli/xuli_00020
+  rotate: false
+  xy: 681, 339
+  size: 154, 143
+  orig: 219, 171
+  offset: 36, 6
+  index: -1
+images/effects/liejian0010
+  rotate: false
+  xy: 837, 479
+  size: 63, 19
+  orig: 64, 19
+  offset: 1, 0
+  index: -1
+images/effects/guangman
+  rotate: false
+  xy: 983, 2
+  size: 41, 41
+  orig: 42, 42
+  offset: 1, 0
+  index: -1
+images/effects/skill0_xuli/xuli_00010
+  rotate: false
+  xy: 394, 171
+  size: 195, 165
+  orig: 219, 171
+  offset: 7, 6
+  index: -1
+images/effects/skill0_xuli/xuli_00011
+  rotate: false
+  xy: 393, 2
+  size: 194, 167
+  orig: 219, 171
+  offset: 7, 4
+  index: -1
+images/effects/skill0_xuli/xuli_00012
+  rotate: false
+  xy: 589, 2
+  size: 195, 167
+  orig: 219, 171
+  offset: 7, 4
+  index: -1
+images/effects/skill0_xuli/xuli_00013
+  rotate: false
+  xy: 786, 2
+  size: 195, 167
+  orig: 219, 171
+  offset: 7, 4
+  index: -1
+images/effects/skill0_xuli/xuli_00014
+  rotate: false
+  xy: 2, 171
+  size: 194, 166
+  orig: 219, 171
+  offset: 7, 5
+  index: -1
+images/effects/skill0_xuli/xuli_00015
+  rotate: false
+  xy: 198, 171
+  size: 194, 166
+  orig: 219, 171
+  offset: 7, 5
+  index: -1
+images/effects/skill0_xuli/xuli_00016
+  rotate: false
+  xy: 591, 171
+  size: 195, 165
+  orig: 219, 171
+  offset: 7, 4
+  index: -1
+images/effects/skill0_xuli/xuli_00017
+  rotate: false
+  xy: 788, 171
+  size: 194, 159
+  orig: 219, 171
+  offset: 7, 5
+  index: -1
+images/effects/skill0_xuli/xuli_00018
+  rotate: false
+  xy: 164, 339
+  size: 183, 155
+  orig: 219, 171
+  offset: 16, 5
+  index: -1
+images/effects/skill0_xuli/xuli_00019
+  rotate: false
+  xy: 507, 339
+  size: 172, 148
+  orig: 219, 171
+  offset: 24, 4
+  index: -1
+images/effects/guangman2
+  rotate: false
+  xy: 984, 171
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+images/effects/liejian0016
+  rotate: false
+  xy: 681, 484
+  size: 63, 13
+  orig: 64, 19
+  offset: 1, 5
+  index: -1
+images/effects/huoquan0005
+  rotate: true
+  xy: 973, 339
+  size: 89, 48
+  orig: 118, 50
+  offset: 27, 2
+  index: -1
+images/effects/huoquan0004
+  rotate: true
+  xy: 984, 212
+  size: 89, 38
+  orig: 118, 50
+  offset: 27, 1
+  index: -1
+images/effects/huoquan0006
+  rotate: true
+  xy: 973, 430
+  size: 65, 48
+  orig: 118, 50
+  offset: 50, 2
+  index: -1
+
+skill0_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/xiru0005
+  rotate: false
+  xy: 389, 2
+  size: 112, 112
+  orig: 170, 170
+  offset: 30, 29
+  index: -1
+images/effects/xiru0004
+  rotate: false
+  xy: 139, 2
+  size: 130, 131
+  orig: 170, 170
+  offset: 20, 19
+  index: -1
+images/effects/xiru0006
+  rotate: false
+  xy: 205, 138
+  size: 75, 77
+  orig: 170, 170
+  offset: 47, 46
+  index: -1
+images/effects/baokai0002
+  rotate: true
+  xy: 365, 138
+  size: 61, 96
+  orig: 61, 97
+  offset: 0, 1
+  index: -1
+images/effects/xiru0003
+  rotate: true
+  xy: 2, 2
+  size: 134, 135
+  orig: 170, 170
+  offset: 18, 17
+  index: -1
+images/effects/liejian0011
+  rotate: false
+  xy: 67, 243
+  size: 63, 11
+  orig: 64, 19
+  offset: 1, 5
+  index: -1
+images/effects/liejian0013
+  rotate: false
+  xy: 205, 217
+  size: 63, 18
+  orig: 64, 19
+  offset: 1, 0
+  index: -1
+images/effects/guangquan
+  rotate: false
+  xy: 463, 201
+  size: 37, 36
+  orig: 37, 36
+  offset: 0, 0
+  index: -1
+images/effects/liejian0012
+  rotate: false
+  xy: 389, 116
+  size: 63, 18
+  orig: 64, 19
+  offset: 1, 0
+  index: -1
+images/effects/xiru0008
+  rotate: false
+  xy: 422, 201
+  size: 28, 27
+  orig: 170, 170
+  offset: 71, 71
+  index: -1
+images/effects/liejian0004
+  rotate: false
+  xy: 2, 243
+  size: 63, 11
+  orig: 64, 19
+  offset: 1, 5
+  index: -1
+images/effects/xuli0001
+  rotate: false
+  xy: 282, 204
+  size: 68, 36
+  orig: 87, 68
+  offset: 3, 14
+  index: -1
+images/effects/huoquan0007
+  rotate: true
+  xy: 463, 138
+  size: 61, 47
+  orig: 118, 50
+  offset: 52, 3
+  index: -1
+images/effects/skill0_xuli/xuli_00023
+  rotate: true
+  xy: 2, 138
+  size: 103, 113
+  orig: 219, 171
+  offset: 74, 21
+  index: -1
+images/effects/skill0_xuli/xuli_00022
+  rotate: false
+  xy: 271, 2
+  size: 116, 128
+  orig: 219, 171
+  offset: 63, 13
+  index: -1
+images/effects/skill0_xuli/xuli_00025
+  rotate: true
+  xy: 282, 138
+  size: 64, 81
+  orig: 219, 171
+  offset: 100, 43
+  index: -1
+images/effects/skill0_xuli/xuli_00024
+  rotate: false
+  xy: 117, 138
+  size: 86, 100
+  orig: 219, 171
+  offset: 87, 31
+  index: -1
+images/effects/skill0_xuli/xuli_00026
+  rotate: true
+  xy: 365, 201
+  size: 38, 55
+  orig: 219, 171
+  offset: 113, 57
+  index: -1
+
+skill0_new_2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/baokai0004
+  rotate: true
+  xy: 204, 64
+  size: 33, 97
+  orig: 61, 97
+  offset: 1, 0
+  index: -1
+images/effects/baokai0003
+  rotate: true
+  xy: 2, 2
+  size: 60, 97
+  orig: 61, 97
+  offset: 1, 0
+  index: -1
+images/effects/liejian0007
+  rotate: false
+  xy: 98, 111
+  size: 63, 17
+  orig: 64, 19
+  offset: 1, 1
+  index: -1
+images/effects/baokai0001
+  rotate: true
+  xy: 160, 2
+  size: 54, 62
+  orig: 61, 97
+  offset: 5, 15
+  index: -1
+images/effects/liejian0003
+  rotate: false
+  xy: 423, 84
+  size: 63, 17
+  orig: 64, 19
+  offset: 1, 1
+  index: -1
+images/effects/liejian0015
+  rotate: false
+  xy: 423, 64
+  size: 63, 18
+  orig: 64, 19
+  offset: 1, 0
+  index: -1
+images/effects/huoquan0003
+  rotate: false
+  xy: 2, 111
+  size: 94, 24
+  orig: 118, 50
+  offset: 2, 2
+  index: -1
+images/effects/huoquan0001
+  rotate: false
+  xy: 303, 64
+  size: 46, 31
+  orig: 118, 50
+  offset: 2, 3
+  index: -1
+images/effects/huoquan0010
+  rotate: false
+  xy: 145, 64
+  size: 57, 34
+  orig: 118, 50
+  offset: 53, 13
+  index: -1
+images/effects/huoquan0002
+  rotate: false
+  xy: 351, 64
+  size: 70, 31
+  orig: 118, 50
+  offset: 2, 2
+  index: -1
+images/effects/liejian0006
+  rotate: false
+  xy: 163, 111
+  size: 63, 16
+  orig: 64, 19
+  offset: 1, 3
+  index: -1
+images/effects/xuli0003
+  rotate: false
+  xy: 2, 64
+  size: 63, 45
+  orig: 87, 68
+  offset: 24, 16
+  index: -1
+images/effects/huoquan0008
+  rotate: false
+  xy: 362, 2
+  size: 61, 47
+  orig: 118, 50
+  offset: 52, 3
+  index: -1
+images/effects/huoquan0009
+  rotate: false
+  xy: 425, 2
+  size: 59, 45
+  orig: 118, 50
+  offset: 52, 4
+  index: -1
+images/effects/xuli0002
+  rotate: false
+  xy: 101, 2
+  size: 57, 60
+  orig: 87, 68
+  offset: 15, 7
+  index: -1
+images/effects/xuli0006
+  rotate: false
+  xy: 285, 2
+  size: 75, 48
+  orig: 87, 68
+  offset: 0, 6
+  index: -1
+images/effects/xuli0005
+  rotate: false
+  xy: 224, 2
+  size: 59, 53
+  orig: 87, 68
+  offset: 20, 1
+  index: -1
+images/effects/xuli0004
+  rotate: false
+  xy: 67, 64
+  size: 76, 43
+  orig: 87, 68
+  offset: 10, 20
+  index: -1

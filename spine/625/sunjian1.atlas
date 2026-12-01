@@ -1,0 +1,258 @@
+
+sunjian1.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Shadow
+  rotate: true
+  xy: 491, 479
+  size: 31, 13
+  orig: 31, 13
+  offset: 0, 0
+  index: -1
+bdr
+  rotate: true
+  xy: 236, 436
+  size: 74, 130
+  orig: 74, 130
+  offset: 0, 0
+  index: -1
+biyan
+  rotate: false
+  xy: 470, 338
+  size: 40, 16
+  orig: 40, 16
+  offset: 0, 0
+  index: -1
+bsl
+  rotate: false
+  xy: 78, 186
+  size: 53, 109
+  orig: 53, 109
+  offset: 0, 0
+  index: -1
+dbl
+  rotate: false
+  xy: 185, 246
+  size: 38, 41
+  orig: 38, 41
+  offset: 0, 0
+  index: -1
+jianjial
+  rotate: false
+  xy: 128, 83
+  size: 39, 24
+  orig: 39, 24
+  offset: 0, 0
+  index: -1
+jianjiar
+  rotate: false
+  xy: 368, 417
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+jiaol
+  rotate: true
+  xy: 405, 302
+  size: 36, 52
+  orig: 36, 52
+  offset: 0, 0
+  index: -1
+jiaor
+  rotate: false
+  xy: 470, 356
+  size: 38, 59
+  orig: 38, 59
+  offset: 0, 0
+  index: -1
+pd1
+  rotate: false
+  xy: 131, 303
+  size: 67, 101
+  orig: 67, 101
+  offset: 0, 0
+  index: -1
+pd2
+  rotate: false
+  xy: 133, 185
+  size: 50, 116
+  orig: 50, 116
+  offset: 0, 0
+  index: -1
+pd3
+  rotate: false
+  xy: 2, 189
+  size: 74, 106
+  orig: 74, 106
+  offset: 0, 0
+  index: -1
+pd4
+  rotate: false
+  xy: 2, 69
+  size: 49, 118
+  orig: 49, 118
+  offset: 0, 0
+  index: -1
+qbl
+  rotate: false
+  xy: 128, 109
+  size: 63, 74
+  orig: 63, 74
+  offset: 0, 0
+  index: -1
+qbr
+  rotate: false
+  xy: 345, 305
+  size: 58, 37
+  orig: 58, 37
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 200, 321
+  size: 72, 73
+  orig: 72, 73
+  offset: 0, 0
+  index: -1
+shoul
+  rotate: false
+  xy: 124, 44
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+shoul1
+  rotate: true
+  xy: 185, 190
+  size: 13, 23
+  orig: 13, 23
+  offset: 0, 0
+  index: -1
+shour
+  rotate: true
+  xy: 450, 417
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+tf1
+  rotate: true
+  xy: 368, 461
+  size: 49, 121
+  orig: 49, 121
+  offset: 0, 0
+  index: -1
+tf2
+  rotate: false
+  xy: 2, 297
+  size: 127, 107
+  orig: 127, 107
+  offset: 0, 0
+  index: -1
+tf3
+  rotate: true
+  xy: 236, 396
+  size: 38, 107
+  orig: 38, 107
+  offset: 0, 0
+  index: -1
+tf4
+  rotate: true
+  xy: 2, 6
+  size: 61, 68
+  orig: 61, 68
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 72, 16
+  size: 50, 75
+  orig: 50, 75
+  offset: 0, 0
+  index: -1
+tou1
+  rotate: false
+  xy: 418, 340
+  size: 50, 75
+  orig: 50, 75
+  offset: 0, 0
+  index: -1
+tuil
+  rotate: false
+  xy: 225, 246
+  size: 34, 41
+  orig: 34, 41
+  offset: 0, 0
+  index: -1
+tuir
+  rotate: true
+  xy: 226, 206
+  size: 38, 33
+  orig: 38, 33
+  offset: 0, 0
+  index: -1
+wq1
+  rotate: false
+  xy: 2, 406
+  size: 232, 104
+  orig: 232, 104
+  offset: 0, 0
+  index: -1
+wq2
+  rotate: false
+  xy: 345, 344
+  size: 71, 71
+  orig: 71, 71
+  offset: 0, 0
+  index: -1
+xbl
+  rotate: false
+  xy: 185, 205
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+xiuzir
+  rotate: true
+  xy: 274, 320
+  size: 74, 69
+  orig: 74, 69
+  offset: 0, 0
+  index: -1
+yd
+  rotate: false
+  xy: 53, 93
+  size: 73, 91
+  orig: 73, 91
+  offset: 0, 0
+  index: -1
+yd1
+  rotate: true
+  xy: 124, 20
+  size: 22, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+yd2
+  rotate: true
+  xy: 459, 300
+  size: 36, 47
+  orig: 36, 47
+  offset: 0, 0
+  index: -1
+yd3
+  rotate: true
+  xy: 200, 289
+  size: 30, 52
+  orig: 30, 52
+  offset: 0, 0
+  index: -1
+zui
+  rotate: true
+  xy: 491, 461
+  size: 16, 9
+  orig: 16, 9
+  offset: 0, 0
+  index: -1

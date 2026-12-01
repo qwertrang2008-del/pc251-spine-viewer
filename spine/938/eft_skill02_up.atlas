@@ -1,0 +1,96 @@
+
+eft_skill02_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/baoguandian
+  rotate: true
+  xy: 2, 2
+  size: 240, 247
+  orig: 240, 247
+  offset: 0, 0
+  index: -1
+skill02/kuosanguangbo_00008
+  rotate: false
+  xy: 251, 2
+  size: 227, 227
+  orig: 240, 240
+  offset: 5, 5
+  index: -1
+skill02/yanwu_00013
+  rotate: false
+  xy: 480, 21
+  size: 1, 1
+  orig: 80, 80
+  offset: 0, 79
+  index: -1
+skill02/yanwu_00012
+  rotate: false
+  xy: 480, 2
+  size: 31, 17
+  orig: 80, 80
+  offset: 37, 18
+  index: -1
+skill02/yanwu_00014
+  rotate: false
+  xy: 251, 231
+  size: 1, 1
+  orig: 80, 80
+  offset: 0, 79
+  index: -1
+
+eft_skill02_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/yanwu_00006
+  rotate: false
+  xy: 399, 2
+  size: 55, 38
+  orig: 80, 80
+  offset: 0, 15
+  index: -1
+skill02/shitou
+  rotate: true
+  xy: 2, 2
+  size: 71, 97
+  orig: 80, 122
+  offset: 5, 6
+  index: -1
+skill02/yanwu_00010
+  rotate: true
+  xy: 290, 2
+  size: 44, 54
+  orig: 80, 80
+  offset: 16, 14
+  index: -1
+skill02/yanwu_00008
+  rotate: false
+  xy: 101, 2
+  size: 54, 47
+  orig: 80, 80
+  offset: 16, 15
+  index: -1
+skill02/yanwu_00009
+  rotate: true
+  xy: 232, 2
+  size: 44, 56
+  orig: 80, 80
+  offset: 16, 14
+  index: -1
+skill02/yanwu_00011
+  rotate: true
+  xy: 346, 2
+  size: 44, 51
+  orig: 80, 80
+  offset: 17, 16
+  index: -1
+skill02/yanwu_00007
+  rotate: false
+  xy: 157, 2
+  size: 73, 45
+  orig: 80, 80
+  offset: 0, 15
+  index: -1

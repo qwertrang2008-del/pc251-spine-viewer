@@ -1,0 +1,13 @@
+
+zidan_skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1/dao
+  rotate: false
+  xy: 2, 2
+  size: 66, 28
+  orig: 92, 64
+  offset: 12, 20
+  index: -1

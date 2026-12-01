@@ -1,0 +1,76 @@
+
+skill02_eft_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/guang_eft_a_00028
+  rotate: false
+  xy: 2, 2
+  size: 350, 160
+  orig: 350, 175
+  offset: 0, 3
+  index: -1
+skill02/skill02_eft_up_00028
+  rotate: false
+  xy: 298, 164
+  size: 134, 118
+  orig: 200, 200
+  offset: 20, 28
+  index: -1
+skill02/skill02_eft_up_00029
+  rotate: false
+  xy: 2, 164
+  size: 134, 125
+  orig: 200, 200
+  offset: 20, 25
+  index: -1
+skill02/skill02_eft_up_00031
+  rotate: false
+  xy: 354, 2
+  size: 133, 138
+  orig: 200, 200
+  offset: 20, 20
+  index: -1
+skill02/skill02_eft_up_00030
+  rotate: false
+  xy: 637, 2
+  size: 132, 132
+  orig: 200, 200
+  offset: 20, 22
+  index: -1
+skill02/skill02_eft_up_00033
+  rotate: true
+  xy: 771, 2
+  size: 126, 152
+  orig: 200, 200
+  offset: 38, 16
+  index: -1
+skill02/skill02_eft_up_00032
+  rotate: true
+  xy: 489, 2
+  size: 133, 146
+  orig: 200, 200
+  offset: 20, 17
+  index: -1
+skill02/skill02_eft_up_00035
+  rotate: true
+  xy: 434, 164
+  size: 100, 164
+  orig: 200, 200
+  offset: 46, 14
+  index: -1
+skill02/skill02_eft_up_00034
+  rotate: true
+  xy: 138, 164
+  size: 122, 158
+  orig: 200, 200
+  offset: 42, 15
+  index: -1
+skill02/guang_00000
+  rotate: true
+  xy: 925, 2
+  size: 100, 69
+  orig: 100, 70
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,272 @@
+
+skill2_eft_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2/penjian_00028
+  rotate: false
+  xy: 523, 736
+  size: 222, 137
+  orig: 320, 240
+  offset: 54, 19
+  index: -1
+skill2/penjian_00029
+  rotate: false
+  xy: 747, 736
+  size: 222, 137
+  orig: 320, 240
+  offset: 54, 19
+  index: -1
+skill2/bao_00029
+  rotate: true
+  xy: 1825, 567
+  size: 138, 186
+  orig: 320, 240
+  offset: 120, 0
+  index: -1
+skill2/bao_00028
+  rotate: true
+  xy: 546, 884
+  size: 118, 174
+  orig: 320, 240
+  offset: 140, 0
+  index: -1
+skill2/kuo_00028
+  rotate: false
+  xy: 211, 567
+  size: 169, 167
+  orig: 208, 208
+  offset: 11, 24
+  index: -1
+skill2/feijian_00038
+  rotate: true
+  xy: 294, 295
+  size: 266, 287
+  orig: 320, 320
+  offset: 0, 1
+  index: -1
+skill2/feijian_00039
+  rotate: true
+  xy: 860, 295
+  size: 258, 281
+  orig: 320, 320
+  offset: 0, 2
+  index: -1
+skill2/feijian_00030
+  rotate: true
+  xy: 583, 295
+  size: 261, 275
+  orig: 320, 320
+  offset: 13, 16
+  index: -1
+skill0/guang_00024
+  rotate: false
+  xy: 1806, 2
+  size: 239, 230
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+skill2/zhu_00037
+  rotate: true
+  xy: 382, 567
+  size: 160, 232
+  orig: 160, 240
+  offset: 0, 2
+  index: -1
+skill2/feijian_00033
+  rotate: false
+  xy: 1209, 2
+  size: 303, 279
+  orig: 320, 320
+  offset: 0, 11
+  index: -1
+skill2/feijian_00034
+  rotate: false
+  xy: 307, 2
+  size: 304, 285
+  orig: 320, 320
+  offset: 0, 6
+  index: -1
+skill2/feijian_00035
+  rotate: false
+  xy: 2, 2
+  size: 303, 291
+  orig: 320, 320
+  offset: 0, 0
+  index: -1
+skill2/feijian_00036
+  rotate: true
+  xy: 1514, 2
+  size: 270, 290
+  orig: 320, 320
+  offset: 0, 0
+  index: -1
+skill2/feijian_00037
+  rotate: true
+  xy: 2, 295
+  size: 270, 290
+  orig: 320, 320
+  offset: 0, 0
+  index: -1
+skill2/penjian_00035
+  rotate: false
+  xy: 2, 884
+  size: 270, 129
+  orig: 320, 240
+  offset: 34, 51
+  index: -1
+skill2/penjian_00034
+  rotate: false
+  xy: 2, 736
+  size: 266, 146
+  orig: 320, 240
+  offset: 38, 37
+  index: -1
+skill2/penjian_00036
+  rotate: false
+  xy: 274, 884
+  size: 270, 129
+  orig: 320, 240
+  offset: 34, 51
+  index: -1
+skill2/penjian_00031
+  rotate: false
+  xy: 822, 567
+  size: 266, 152
+  orig: 320, 240
+  offset: 38, 28
+  index: -1
+skill2/penjian_00030
+  rotate: false
+  xy: 270, 736
+  size: 251, 144
+  orig: 320, 240
+  offset: 44, 22
+  index: -1
+skill2/penjian_00033
+  rotate: false
+  xy: 1557, 567
+  size: 266, 146
+  orig: 320, 240
+  offset: 38, 37
+  index: -1
+skill2/penjian_00032
+  rotate: false
+  xy: 1090, 567
+  size: 266, 152
+  orig: 320, 240
+  offset: 38, 28
+  index: -1
+skill2/feijian_00031
+  rotate: false
+  xy: 613, 2
+  size: 296, 282
+  orig: 320, 320
+  offset: 1, 12
+  index: -1
+skill2/bao_00034
+  rotate: false
+  xy: 1623, 295
+  size: 176, 191
+  orig: 320, 240
+  offset: 77, 27
+  index: -1
+skill2/bao_00035
+  rotate: false
+  xy: 1932, 736
+  size: 112, 120
+  orig: 320, 240
+  offset: 140, 47
+  index: -1
+skill2/bao_00036
+  rotate: false
+  xy: 722, 884
+  size: 99, 116
+  orig: 320, 240
+  offset: 132, 59
+  index: -1
+skill2/bao_00030
+  rotate: true
+  xy: 1358, 567
+  size: 151, 197
+  orig: 320, 240
+  offset: 107, 0
+  index: -1
+skill2/bao_00031
+  rotate: true
+  xy: 616, 567
+  size: 159, 204
+  orig: 320, 240
+  offset: 99, 3
+  index: -1
+skill2/bao_00032
+  rotate: true
+  xy: 2, 567
+  size: 167, 207
+  orig: 320, 240
+  offset: 90, 6
+  index: -1
+skill2/bao_00033
+  rotate: false
+  xy: 1801, 295
+  size: 171, 187
+  orig: 320, 240
+  offset: 83, 28
+  index: -1
+skill2/feijian_00032
+  rotate: false
+  xy: 911, 2
+  size: 296, 282
+  orig: 320, 320
+  offset: 1, 12
+  index: -1
+skill2/st_00034
+  rotate: false
+  xy: 1806, 234
+  size: 42, 38
+  orig: 80, 80
+  offset: 21, 19
+  index: -1
+skill2/feijian_00029
+  rotate: false
+  xy: 1425, 295
+  size: 196, 196
+  orig: 320, 320
+  offset: 59, 34
+  index: -1
+skill2/feijian_00028
+  rotate: false
+  xy: 1792, 736
+  size: 138, 120
+  orig: 320, 320
+  offset: 98, 54
+  index: -1
+skill2/feijian_00041
+  rotate: true
+  xy: 971, 736
+  size: 132, 272
+  orig: 320, 320
+  offset: 0, 6
+  index: -1
+skill2/feijian_00040
+  rotate: true
+  xy: 1143, 295
+  size: 254, 280
+  orig: 320, 320
+  offset: 0, 3
+  index: -1
+skill2/feijian_00043
+  rotate: true
+  xy: 1519, 736
+  size: 131, 271
+  orig: 320, 320
+  offset: 0, 7
+  index: -1
+skill2/feijian_00042
+  rotate: true
+  xy: 1245, 736
+  size: 132, 272
+  orig: 320, 320
+  offset: 0, 6
+  index: -1

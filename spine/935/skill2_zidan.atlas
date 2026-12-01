@@ -1,0 +1,62 @@
+
+skill2_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/zidan_skill2/liux0005
+  rotate: false
+  xy: 70, 2
+  size: 67, 35
+  orig: 129, 56
+  offset: 36, 6
+  index: -1
+images/effects/zidan_skill2/liux0004
+  rotate: false
+  xy: 2, 2
+  size: 66, 36
+  orig: 129, 56
+  offset: 36, 6
+  index: -1
+images/effects/zidan_skill2/liux0007
+  rotate: false
+  xy: 210, 2
+  size: 71, 28
+  orig: 129, 56
+  offset: 33, 13
+  index: -1
+images/effects/zidan_skill2/liux0006
+  rotate: false
+  xy: 139, 2
+  size: 69, 30
+  orig: 129, 56
+  offset: 35, 11
+  index: -1
+images/effects/zidan_skill2/liux0001
+  rotate: false
+  xy: 401, 2
+  size: 33, 19
+  orig: 129, 56
+  offset: 70, 18
+  index: -1
+images/effects/huojian
+  rotate: false
+  xy: 436, 2
+  size: 63, 18
+  orig: 63, 21
+  offset: 0, 0
+  index: -1
+images/effects/zidan_skill2/liux0003
+  rotate: false
+  xy: 339, 2
+  size: 60, 24
+  orig: 129, 56
+  offset: 42, 14
+  index: -1
+images/effects/zidan_skill2/liux0002
+  rotate: false
+  xy: 283, 2
+  size: 54, 24
+  orig: 129, 56
+  offset: 49, 14
+  index: -1

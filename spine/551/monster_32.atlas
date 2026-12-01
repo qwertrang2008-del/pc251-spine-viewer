@@ -1,0 +1,139 @@
+
+monster_32.png
+size: 366,366
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gz_z_0
+  rotate: true
+  xy: 77, 23
+  size: 82, 61
+  orig: 82, 61
+  offset: 0, 0
+  index: -1
+gz_z_1
+  rotate: true
+  xy: 265, 298
+  size: 67, 88
+  orig: 67, 88
+  offset: 0, 0
+  index: -1
+gz_z_10
+  rotate: true
+  xy: 274, 15
+  size: 43, 54
+  orig: 43, 54
+  offset: 0, 0
+  index: -1
+gz_z_11
+  rotate: false
+  xy: 139, 10
+  size: 57, 66
+  orig: 57, 66
+  offset: 0, 0
+  index: -1
+gz_z_12
+  rotate: false
+  xy: 303, 196
+  size: 33, 47
+  orig: 33, 47
+  offset: 0, 0
+  index: -1
+gz_z_13
+  rotate: false
+  xy: 1, 194
+  size: 175, 171
+  orig: 175, 171
+  offset: 0, 0
+  index: -1
+gz_z_14
+  rotate: true
+  xy: 1, 1
+  size: 35, 56
+  orig: 35, 56
+  offset: 0, 0
+  index: -1
+gz_z_15
+  rotate: true
+  xy: 197, 14
+  size: 42, 64
+  orig: 42, 64
+  offset: 0, 0
+  index: -1
+gz_z_16
+  rotate: false
+  xy: 303, 156
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1
+gz_z_17
+  rotate: true
+  xy: 274, 59
+  size: 58, 53
+  orig: 58, 53
+  offset: 0, 0
+  index: -1
+gz_z_18
+  rotate: true
+  xy: 258, 118
+  size: 155, 44
+  orig: 155, 44
+  offset: 0, 0
+  index: -1
+gz_z_2
+  rotate: false
+  xy: 303, 244
+  size: 37, 53
+  orig: 37, 53
+  offset: 0, 0
+  index: -1
+gz_z_3
+  rotate: false
+  xy: 213, 57
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+gz_z_4
+  rotate: true
+  xy: 213, 134
+  size: 52, 44
+  orig: 52, 44
+  offset: 0, 0
+  index: -1
+gz_z_5
+  rotate: false
+  xy: 77, 106
+  size: 72, 87
+  orig: 72, 87
+  offset: 0, 0
+  index: -1
+gz_z_6
+  rotate: true
+  xy: 177, 187
+  size: 86, 80
+  orig: 86, 80
+  offset: 0, 0
+  index: -1
+gz_z_7
+  rotate: false
+  xy: 177, 274
+  size: 87, 91
+  orig: 87, 91
+  offset: 0, 0
+  index: -1
+gz_z_8
+  rotate: true
+  xy: 150, 77
+  size: 109, 62
+  orig: 109, 62
+  offset: 0, 0
+  index: -1
+gz_z_9
+  rotate: true
+  xy: 1, 37
+  size: 156, 75
+  orig: 156, 75
+  offset: 0, 0
+  index: -1

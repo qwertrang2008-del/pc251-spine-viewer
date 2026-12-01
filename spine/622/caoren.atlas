@@ -1,0 +1,286 @@
+
+caoren.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Shadow
+  rotate: true
+  xy: 489, 130
+  size: 41, 17
+  orig: 41, 17
+  offset: 0, 0
+  index: -1
+biyan
+  rotate: true
+  xy: 271, 379
+  size: 28, 6
+  orig: 28, 6
+  offset: 0, 0
+  index: -1
+caorenbianshen-victory_9
+  rotate: true
+  xy: 133, 409
+  size: 101, 146
+  orig: 101, 146
+  offset: 0, 0
+  index: -1
+jianjia_l1
+  rotate: false
+  xy: 271, 281
+  size: 99, 95
+  orig: 99, 95
+  offset: 0, 0
+  index: -1
+jianjia_l2
+  rotate: true
+  xy: 459, 272
+  size: 64, 49
+  orig: 64, 49
+  offset: 0, 0
+  index: -1
+jianjia_l3
+  rotate: true
+  xy: 210, 180
+  size: 64, 59
+  orig: 64, 59
+  offset: 0, 0
+  index: -1
+jianjia_r1
+  rotate: false
+  xy: 2, 230
+  size: 120, 134
+  orig: 120, 134
+  offset: 0, 0
+  index: -1
+jianjia_r2
+  rotate: false
+  xy: 271, 149
+  size: 77, 52
+  orig: 77, 52
+  offset: 0, 0
+  index: -1
+jianjia_r3
+  rotate: false
+  xy: 281, 419
+  size: 120, 91
+  orig: 120, 91
+  offset: 0, 0
+  index: -1
+mz_1
+  rotate: true
+  xy: 372, 285
+  size: 51, 85
+  orig: 51, 85
+  offset: 0, 0
+  index: -1
+mz_2
+  rotate: false
+  xy: 160, 204
+  size: 45, 30
+  orig: 45, 30
+  offset: 0, 0
+  index: -1
+mz_3
+  rotate: true
+  xy: 271, 203
+  size: 76, 104
+  orig: 76, 104
+  offset: 0, 0
+  index: -1
+mz_4
+  rotate: false
+  xy: 450, 217
+  size: 53, 53
+  orig: 53, 53
+  offset: 0, 0
+  index: -1
+mz_l1
+  rotate: false
+  xy: 215, 153
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+mz_l2
+  rotate: false
+  xy: 44, 2
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+mz_l3
+  rotate: false
+  xy: 122, 61
+  size: 34, 35
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+mz_r1
+  rotate: false
+  xy: 161, 172
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+mz_r2
+  rotate: false
+  xy: 372, 343
+  size: 25, 33
+  orig: 25, 33
+  offset: 0, 0
+  index: -1
+mz_r3
+  rotate: true
+  xy: 450, 173
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+qb
+  rotate: false
+  xy: 2, 366
+  size: 129, 144
+  orig: 129, 144
+  offset: 0, 0
+  index: -1
+qb_l
+  rotate: true
+  xy: 281, 378
+  size: 39, 116
+  orig: 39, 116
+  offset: 0, 0
+  index: -1
+qb_m
+  rotate: true
+  xy: 133, 354
+  size: 53, 136
+  orig: 53, 136
+  offset: 0, 0
+  index: -1
+qb_r
+  rotate: false
+  xy: 210, 246
+  size: 59, 106
+  orig: 59, 106
+  offset: 0, 0
+  index: -1
+sb_l1
+  rotate: true
+  xy: 2, 31
+  size: 86, 118
+  orig: 86, 118
+  offset: 0, 0
+  index: -1
+sb_l2
+  rotate: false
+  xy: 124, 236
+  size: 84, 116
+  orig: 84, 116
+  offset: 0, 0
+  index: -1
+sb_r1
+  rotate: true
+  xy: 399, 338
+  size: 76, 106
+  orig: 76, 106
+  offset: 0, 0
+  index: -1
+sb_r2
+  rotate: false
+  xy: 2, 119
+  size: 114, 109
+  orig: 114, 109
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 403, 416
+  size: 94, 107
+  orig: 94, 107
+  offset: 0, 0
+  index: -1
+shou_l1
+  rotate: false
+  xy: 350, 149
+  size: 46, 52
+  orig: 46, 52
+  offset: 0, 0
+  index: -1
+shou_l2
+  rotate: true
+  xy: 2, 2
+  size: 27, 40
+  orig: 27, 40
+  offset: 0, 0
+  index: -1
+shou_l3
+  rotate: false
+  xy: 161, 139
+  size: 24, 31
+  orig: 24, 31
+  offset: 0, 0
+  index: -1
+shou_r1
+  rotate: false
+  xy: 440, 126
+  size: 47, 45
+  orig: 47, 45
+  offset: 0, 0
+  index: -1
+shou_r2
+  rotate: true
+  xy: 70, 8
+  size: 21, 40
+  orig: 21, 40
+  offset: 0, 0
+  index: -1
+shou_r3
+  rotate: true
+  xy: 122, 33
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+shou_r4
+  rotate: true
+  xy: 122, 98
+  size: 38, 32
+  orig: 38, 32
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 398, 147
+  size: 40, 56
+  orig: 40, 56
+  offset: 0, 0
+  index: -1
+tou_1
+  rotate: false
+  xy: 118, 182
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+tou_2
+  rotate: true
+  xy: 187, 142
+  size: 28, 26
+  orig: 28, 26
+  offset: 0, 0
+  index: -1
+yaodai_1
+  rotate: true
+  xy: 118, 138
+  size: 42, 41
+  orig: 42, 41
+  offset: 0, 0
+  index: -1
+yaodai_2
+  rotate: false
+  xy: 377, 205
+  size: 71, 78
+  orig: 71, 78
+  offset: 0, 0
+  index: -1

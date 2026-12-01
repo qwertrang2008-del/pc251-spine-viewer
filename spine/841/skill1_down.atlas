@@ -1,0 +1,69 @@
+
+skill1_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill3_ring_00000
+  rotate: true
+  xy: 940, 2
+  size: 105, 51
+  orig: 128, 75
+  offset: 11, 13
+  index: -1
+qi10001
+  rotate: false
+  xy: 2, 2
+  size: 316, 134
+  orig: 334, 143
+  offset: 6, 6
+  index: -1
+qi10002
+  rotate: false
+  xy: 2, 138
+  size: 303, 120
+  orig: 334, 143
+  offset: 24, 12
+  index: -1
+qi10003
+  rotate: false
+  xy: 320, 2
+  size: 311, 130
+  orig: 334, 143
+  offset: 6, 8
+  index: -1
+qi10004
+  rotate: false
+  xy: 633, 2
+  size: 305, 126
+  orig: 334, 143
+  offset: 9, 4
+  index: -1
+qi10005
+  rotate: false
+  xy: 556, 138
+  size: 281, 71
+  orig: 334, 143
+  offset: 24, 9
+  index: -1
+qi10006
+  rotate: false
+  xy: 2, 260
+  size: 275, 58
+  orig: 334, 143
+  offset: 29, 12
+  index: -1
+skill2_liewen
+  rotate: false
+  xy: 307, 138
+  size: 247, 90
+  orig: 256, 150
+  offset: 5, 30
+  index: -1
+qi10007
+  rotate: false
+  xy: 279, 260
+  size: 258, 51
+  orig: 334, 143
+  offset: 34, 12
+  index: -1

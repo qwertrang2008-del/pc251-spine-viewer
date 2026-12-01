@@ -1,0 +1,159 @@
+
+skill02_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/dd_00008
+  rotate: false
+  xy: 110, 178
+  size: 108, 76
+  orig: 150, 110
+  offset: 19, 17
+  index: -1
+skill02/dd_00012
+  rotate: false
+  xy: 508, 2
+  size: 1, 1
+  orig: 150, 110
+  offset: 0, 109
+  index: -1
+skill02/skill02_00007
+  rotate: false
+  xy: 220, 178
+  size: 92, 72
+  orig: 125, 140
+  offset: 18, 28
+  index: -1
+skill02/skill02_00006
+  rotate: false
+  xy: 314, 178
+  size: 84, 62
+  orig: 125, 140
+  offset: 21, 29
+  index: -1
+skill02/dd_00009
+  rotate: false
+  xy: 2, 95
+  size: 112, 81
+  orig: 150, 110
+  offset: 17, 15
+  index: -1
+skill02/dd_00007
+  rotate: false
+  xy: 2, 178
+  size: 106, 76
+  orig: 150, 110
+  offset: 20, 18
+  index: -1
+skill02/skill02_00016
+  rotate: false
+  xy: 400, 178
+  size: 93, 62
+  orig: 125, 140
+  offset: 17, 67
+  index: -1
+skill02/dd_00010
+  rotate: false
+  xy: 116, 95
+  size: 110, 80
+  orig: 150, 110
+  offset: 18, 16
+  index: -1
+skill02/dd_00011
+  rotate: false
+  xy: 228, 95
+  size: 97, 80
+  orig: 150, 110
+  offset: 26, 15
+  index: -1
+skill02/skill02_00012
+  rotate: true
+  xy: 206, 2
+  size: 86, 103
+  orig: 125, 140
+  offset: 21, 26
+  index: -1
+skill02/skill02_00013
+  rotate: true
+  xy: 103, 2
+  size: 87, 101
+  orig: 125, 140
+  offset: 20, 29
+  index: -1
+skill02/skill02_00010
+  rotate: true
+  xy: 2, 2
+  size: 91, 99
+  orig: 125, 140
+  offset: 18, 26
+  index: -1
+skill02/skill02_00011
+  rotate: true
+  xy: 311, 2
+  size: 84, 101
+  orig: 125, 140
+  offset: 22, 26
+  index: -1
+skill02/skill02_00015
+  rotate: false
+  xy: 421, 95
+  size: 91, 78
+  orig: 125, 140
+  offset: 18, 52
+  index: -1
+skill02/skill02_00009
+  rotate: false
+  xy: 414, 2
+  size: 92, 82
+  orig: 125, 140
+  offset: 18, 26
+  index: -1
+skill02/skill02_00008
+  rotate: false
+  xy: 327, 95
+  size: 92, 80
+  orig: 125, 140
+  offset: 18, 27
+  index: -1
+
+skill02_up_new_1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill02/skill02_00017
+  rotate: false
+  xy: 205, 2
+  size: 95, 58
+  orig: 125, 140
+  offset: 16, 69
+  index: -1
+skill02/skill02_00014
+  rotate: false
+  xy: 109, 2
+  size: 94, 79
+  orig: 125, 140
+  offset: 16, 51
+  index: -1
+skill02/dd_00006
+  rotate: false
+  xy: 2, 2
+  size: 105, 79
+  orig: 150, 110
+  offset: 20, 16
+  index: -1
+skill02/skill02_00018
+  rotate: false
+  xy: 302, 2
+  size: 92, 53
+  orig: 125, 140
+  offset: 17, 74
+  index: -1
+skill02/skill02_00019
+  rotate: false
+  xy: 396, 2
+  size: 87, 38
+  orig: 125, 140
+  offset: 20, 89
+  index: -1

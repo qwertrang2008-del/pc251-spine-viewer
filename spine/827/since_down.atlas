@@ -1,0 +1,90 @@
+
+since_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/dilie_00047
+  rotate: false
+  xy: 376, 95
+  size: 372, 91
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/dilie_00050
+  rotate: false
+  xy: 376, 188
+  size: 373, 91
+  orig: 420, 120
+  offset: 28, 8
+  index: -1
+skill0/dilie_00033
+  rotate: false
+  xy: 750, 95
+  size: 137, 74
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/dilie_00031
+  rotate: false
+  xy: 889, 95
+  size: 49, 66
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/dilie_00045
+  rotate: false
+  xy: 2, 95
+  size: 372, 91
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/dilie_00037
+  rotate: false
+  xy: 2, 281
+  size: 316, 75
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/dilie_00043
+  rotate: false
+  xy: 376, 2
+  size: 372, 91
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/dilie_00035
+  rotate: false
+  xy: 750, 2
+  size: 227, 75
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/dilie_00041
+  rotate: false
+  xy: 2, 2
+  size: 372, 91
+  orig: 420, 120
+  offset: 29, 8
+  index: -1
+skill0/cengtu/st016660035k
+  rotate: false
+  xy: 979, 2
+  size: 28, 29
+  orig: 30, 32
+  offset: 2, 0
+  index: -1
+skill0/cengtu/sst00418b
+  rotate: true
+  xy: 979, 33
+  size: 36, 14
+  orig: 36, 14
+  offset: 0, 0
+  index: -1
+skill0/dilie_00049
+  rotate: false
+  xy: 2, 188
+  size: 372, 91
+  orig: 420, 120
+  offset: 29, 8
+  index: -1

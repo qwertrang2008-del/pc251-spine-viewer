@@ -1,0 +1,83 @@
+
+eft_skill0_down_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill0_sucai/quan0009
+  rotate: false
+  xy: 139, 173
+  size: 132, 132
+  orig: 150, 150
+  offset: 8, 12
+  index: -1
+images/skill0_sucai/dilie/dilie0003
+  rotate: false
+  xy: 2, 2
+  size: 465, 169
+  orig: 480, 282
+  offset: 8, 57
+  index: -1
+images/skill0_sucai/quan0008
+  rotate: false
+  xy: 2, 173
+  size: 135, 135
+  orig: 150, 150
+  offset: 7, 10
+  index: -1
+images/effect/skill0/di0001
+  rotate: false
+  xy: 499, 173
+  size: 154, 56
+  orig: 209, 81
+  offset: 27, 13
+  index: -1
+images/skill0_sucai/quan0001
+  rotate: false
+  xy: 655, 173
+  size: 55, 56
+  orig: 150, 150
+  offset: 43, 50
+  index: -1
+images/skill0_sucai/quan0002
+  rotate: false
+  xy: 399, 173
+  size: 98, 97
+  orig: 150, 150
+  offset: 24, 29
+  index: -1
+images/skill0_sucai/quan0003
+  rotate: false
+  xy: 273, 173
+  size: 124, 124
+  orig: 150, 150
+  offset: 10, 14
+  index: -1
+images/skill0_sucai/quan0004
+  rotate: false
+  xy: 888, 2
+  size: 136, 136
+  orig: 150, 150
+  offset: 6, 8
+  index: -1
+images/skill0_sucai/quan0005
+  rotate: false
+  xy: 610, 2
+  size: 137, 137
+  orig: 150, 150
+  offset: 5, 8
+  index: -1
+images/skill0_sucai/quan0006
+  rotate: false
+  xy: 469, 2
+  size: 139, 138
+  orig: 150, 150
+  offset: 4, 8
+  index: -1
+images/skill0_sucai/quan0007
+  rotate: false
+  xy: 749, 2
+  size: 137, 137
+  orig: 150, 150
+  offset: 5, 8
+  index: -1

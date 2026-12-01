@@ -1,0 +1,41 @@
+
+skill2_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1_daoguang_00001
+  rotate: false
+  xy: 2, 2
+  size: 117, 90
+  orig: 125, 90
+  offset: 0, 0
+  index: -1
+images/skill1_daoguang_00000
+  rotate: false
+  xy: 2, 94
+  size: 121, 85
+  orig: 125, 90
+  offset: 4, 5
+  index: -1
+images/skill1_daoguang_00003
+  rotate: false
+  xy: 357, 2
+  size: 103, 89
+  orig: 125, 90
+  offset: 20, 0
+  index: -1
+images/skill1_daoguang_00002
+  rotate: false
+  xy: 121, 2
+  size: 113, 90
+  orig: 125, 90
+  offset: 6, 0
+  index: -1
+images/skill1_daoguang_00004
+  rotate: false
+  xy: 236, 2
+  size: 119, 90
+  orig: 125, 90
+  offset: 6, 0
+  index: -1

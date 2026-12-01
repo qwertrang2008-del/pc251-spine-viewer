@@ -1,0 +1,55 @@
+
+skill1_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill1_zhua0002
+  rotate: true
+  xy: 383, 2
+  size: 58, 75
+  orig: 91, 127
+  offset: 27, 37
+  index: -1
+images/skill1_zhua0001
+  rotate: false
+  xy: 383, 62
+  size: 67, 42
+  orig: 91, 127
+  offset: 11, 83
+  index: -1
+images/skill1_zhua0006
+  rotate: false
+  xy: 316, 2
+  size: 65, 71
+  orig: 91, 127
+  offset: 12, 17
+  index: -1
+images/skill1_zhua0004
+  rotate: false
+  xy: 245, 2
+  size: 69, 79
+  orig: 91, 127
+  offset: 14, 19
+  index: -1
+images/skill1_zhua0008
+  rotate: false
+  xy: 460, 2
+  size: 47, 33
+  orig: 91, 127
+  offset: 6, 10
+  index: -1
+images/skill0_RW_baozha_00
+  rotate: false
+  xy: 2, 2
+  size: 119, 118
+  orig: 128, 128
+  offset: 1, 6
+  index: -1
+images/skill1
+  rotate: true
+  xy: 123, 2
+  size: 87, 120
+  orig: 117, 127
+  offset: 30, 7
+  index: -1

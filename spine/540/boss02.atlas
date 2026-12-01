@@ -1,0 +1,223 @@
+
+boss02.png
+size: 751,751
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L_huotuishang
+  rotate: false
+  xy: 602, 214
+  size: 70, 73
+  orig: 70, 73
+  offset: 0, 0
+  index: -1
+L_huotuixia
+  rotate: false
+  xy: 602, 288
+  size: 70, 93
+  orig: 70, 93
+  offset: 0, 0
+  index: -1
+L_xu
+  rotate: true
+  xy: 568, 215
+  size: 166, 33
+  orig: 166, 33
+  offset: 0, 0
+  index: -1
+ef/skill-hou_044
+  rotate: false
+  xy: 1, 550
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_045
+  rotate: false
+  xy: 1, 349
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_046
+  rotate: false
+  xy: 127, 550
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_047
+  rotate: false
+  xy: 1, 148
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_048
+  rotate: false
+  xy: 127, 349
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_049
+  rotate: false
+  xy: 253, 550
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_050
+  rotate: false
+  xy: 127, 148
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_051
+  rotate: true
+  xy: 1, 22
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_052
+  rotate: false
+  xy: 253, 349
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_053
+  rotate: false
+  xy: 379, 550
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_054
+  rotate: false
+  xy: 253, 148
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_055
+  rotate: false
+  xy: 379, 349
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_056
+  rotate: false
+  xy: 505, 550
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+ef/skill-hou_057
+  rotate: false
+  xy: 379, 148
+  size: 125, 200
+  orig: 125, 200
+  offset: 0, 0
+  index: -1
+guashi
+  rotate: false
+  xy: 631, 568
+  size: 100, 69
+  orig: 100, 69
+  offset: 0, 0
+  index: -1
+l_qiantuishang
+  rotate: false
+  xy: 673, 235
+  size: 65, 69
+  orig: 65, 69
+  offset: 0, 0
+  index: -1
+l_qiantuixia
+  rotate: false
+  xy: 673, 305
+  size: 68, 86
+  orig: 68, 86
+  offset: 0, 0
+  index: -1
+piao
+  rotate: false
+  xy: 650, 392
+  size: 94, 108
+  orig: 94, 108
+  offset: 0, 0
+  index: -1
+r_houtuixia
+  rotate: true
+  xy: 524, 93
+  size: 71, 60
+  orig: 71, 60
+  offset: 0, 0
+  index: -1
+r_qiantui
+  rotate: true
+  xy: 524, 29
+  size: 63, 60
+  orig: 63, 60
+  offset: 0, 0
+  index: -1
+r_xu
+  rotate: false
+  xy: 568, 174
+  size: 50, 39
+  orig: 50, 39
+  offset: 0, 0
+  index: -1
+shent
+  rotate: false
+  xy: 202, 17
+  size: 186, 130
+  orig: 186, 130
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 389, 7
+  size: 134, 140
+  orig: 134, 140
+  offset: 0, 0
+  index: -1
+toufa
+  rotate: false
+  xy: 505, 382
+  size: 144, 167
+  orig: 144, 167
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 631, 638
+  size: 107, 112
+  orig: 107, 112
+  offset: 0, 0
+  index: -1
+yy
+  rotate: true
+  xy: 505, 165
+  size: 216, 62
+  orig: 216, 62
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 650, 501
+  size: 100, 66
+  orig: 100, 66
+  offset: 0, 0
+  index: -1
+zuihou
+  rotate: false
+  xy: 673, 192
+  size: 58, 42
+  orig: 58, 42
+  offset: 0, 0
+  index: -1

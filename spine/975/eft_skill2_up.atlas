@@ -1,0 +1,83 @@
+
+eft_skill2_up_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eft_skill2_up/eft_skill2_up_00032
+  rotate: false
+  xy: 385, 89
+  size: 77, 63
+  orig: 150, 140
+  offset: 42, 35
+  index: -1
+eft_skill2_up/eft_skill2_up_00033
+  rotate: false
+  xy: 112, 89
+  size: 93, 76
+  orig: 150, 140
+  offset: 34, 29
+  index: -1
+eft_skill2_up/eft_skill2_up_00034
+  rotate: false
+  xy: 2, 2
+  size: 109, 85
+  orig: 150, 140
+  offset: 26, 26
+  index: -1
+eft_skill2_up/eft_skill2_up_00035
+  rotate: false
+  xy: 113, 2
+  size: 109, 85
+  orig: 150, 140
+  offset: 26, 26
+  index: -1
+eft_skill2_up/eft_skill2_up_00036
+  rotate: false
+  xy: 224, 2
+  size: 109, 85
+  orig: 150, 140
+  offset: 26, 26
+  index: -1
+eft_skill2_up/eft_skill2_up_00037
+  rotate: false
+  xy: 335, 2
+  size: 109, 84
+  orig: 150, 140
+  offset: 26, 26
+  index: -1
+eft_skill2_up/eft_skill2_up_00038
+  rotate: false
+  xy: 2, 89
+  size: 108, 79
+  orig: 150, 140
+  offset: 26, 28
+  index: -1
+eft_skill2_up/eft_skill2_up_00039
+  rotate: false
+  xy: 207, 89
+  size: 108, 75
+  orig: 150, 140
+  offset: 26, 30
+  index: -1
+eft_skill2_up/eft_skill2_up_00042
+  rotate: true
+  xy: 2, 170
+  size: 54, 58
+  orig: 150, 140
+  offset: 48, 40
+  index: -1
+eft_skill2_up/eft_skill2_up_00041
+  rotate: false
+  xy: 317, 89
+  size: 66, 70
+  orig: 150, 140
+  offset: 42, 31
+  index: -1
+eft_skill2_up/eft_skill2_up_00040
+  rotate: false
+  xy: 446, 2
+  size: 66, 70
+  orig: 150, 140
+  offset: 42, 31
+  index: -1

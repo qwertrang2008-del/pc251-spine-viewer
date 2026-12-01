@@ -1,0 +1,118 @@
+
+skill0_up_new_0.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xulizhen/skill0_ef/xuli_00011
+  rotate: true
+  xy: 588, 2
+  size: 95, 227
+  orig: 120, 320
+  offset: 15, 58
+  index: -1
+xulizhen/skill0_ef/xuli_00003
+  rotate: true
+  xy: 435, 229
+  size: 65, 183
+  orig: 120, 320
+  offset: 51, 11
+  index: -1
+xulizhen/skill0_ef/xuli_00013
+  rotate: true
+  xy: 588, 99
+  size: 91, 208
+  orig: 120, 320
+  offset: 14, 85
+  index: -1
+xulizhen/skill0_ef/xuli_00001
+  rotate: true
+  xy: 620, 229
+  size: 58, 152
+  orig: 120, 320
+  offset: 56, 14
+  index: -1
+xulizhen/skill0_ef/xuli_00015
+  rotate: true
+  xy: 817, 2
+  size: 88, 188
+  orig: 120, 320
+  offset: 12, 113
+  index: -1
+xulizhen/skill0_ef/xuli_00007
+  rotate: true
+  xy: 366, 99
+  size: 89, 210
+  orig: 120, 320
+  offset: 26, 35
+  index: -1
+xulizhen/skill0_ef/xuli_00017
+  rotate: true
+  xy: 817, 92
+  size: 79, 168
+  orig: 120, 320
+  offset: 11, 140
+  index: -1
+xulizhen/skill0_ef/xuli_00005
+  rotate: true
+  xy: 85, 229
+  size: 76, 198
+  orig: 120, 320
+  offset: 40, 23
+  index: -1
+xulizhen/skill0_ef/xuli_00019
+  rotate: true
+  xy: 285, 229
+  size: 72, 148
+  orig: 120, 320
+  offset: 10, 166
+  index: -1
+xulizhen/skill0_ef/xuli_00009
+  rotate: true
+  xy: 366, 2
+  size: 95, 220
+  orig: 120, 320
+  offset: 18, 46
+  index: -1
+xulizhen/skill0_ef/guangci_00020
+  rotate: false
+  xy: 2, 310
+  size: 240, 42
+  orig: 240, 42
+  offset: 0, 0
+  index: -1
+xulizhen/skill0_ef/liangdian_00020
+  rotate: false
+  xy: 244, 2
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+xulizhen/skill0_ef/xuli_00021
+  rotate: true
+  xy: 244, 124
+  size: 79, 111
+  orig: 120, 320
+  offset: 11, 206
+  index: -1
+xulizhen/skill0_ef/huiju_00011
+  rotate: false
+  xy: 2, 2
+  size: 240, 225
+  orig: 240, 225
+  offset: 0, 0
+  index: -1
+xulizhen/skill0_ef/xuli_00023
+  rotate: false
+  xy: 774, 229
+  size: 67, 43
+  orig: 120, 320
+  offset: 23, 274
+  index: -1
+xulizhen/skill0_ef/xuli_00022
+  rotate: true
+  xy: 2, 229
+  size: 79, 81
+  orig: 120, 320
+  offset: 11, 236
+  index: -1

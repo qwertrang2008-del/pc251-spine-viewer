@@ -1,0 +1,13 @@
+
+skill03_zidan_new_0.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill03/xuanran_00025
+  rotate: false
+  xy: 2, 2
+  size: 279, 84
+  orig: 300, 100
+  offset: 15, 0
+  index: -1

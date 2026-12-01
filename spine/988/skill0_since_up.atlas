@@ -1,0 +1,97 @@
+
+skill0_since_up_new_0.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill0/fire_00052
+  rotate: true
+  xy: 351, 2
+  size: 311, 347
+  orig: 360, 384
+  offset: 32, 21
+  index: -1
+skill0/fire_00062
+  rotate: true
+  xy: 351, 618
+  size: 186, 325
+  orig: 360, 384
+  offset: 157, 21
+  index: -1
+skill0/fire_00060
+  rotate: true
+  xy: 1398, 315
+  size: 204, 347
+  orig: 360, 384
+  offset: 139, 21
+  index: -1
+skill0/fire_00053
+  rotate: true
+  xy: 700, 2
+  size: 311, 347
+  orig: 360, 384
+  offset: 32, 21
+  index: -1
+skill0/fire_00051
+  rotate: true
+  xy: 2, 2
+  size: 311, 347
+  orig: 360, 384
+  offset: 32, 21
+  index: -1
+skill0/fire_00061
+  rotate: true
+  xy: 2, 618
+  size: 198, 347
+  orig: 360, 384
+  offset: 145, 21
+  index: -1
+skill0/fire_00057
+  rotate: true
+  xy: 351, 315
+  size: 293, 347
+  orig: 360, 384
+  offset: 50, 21
+  index: -1
+skill0/fire_00056
+  rotate: true
+  xy: 2, 315
+  size: 301, 347
+  orig: 360, 384
+  offset: 42, 21
+  index: -1
+skill0/fire_00055
+  rotate: true
+  xy: 1398, 2
+  size: 307, 347
+  orig: 360, 384
+  offset: 36, 21
+  index: -1
+skill0/fire_00054
+  rotate: true
+  xy: 1049, 2
+  size: 310, 347
+  orig: 360, 384
+  offset: 33, 21
+  index: -1
+skill0/fire_00059
+  rotate: true
+  xy: 1049, 315
+  size: 204, 347
+  orig: 360, 384
+  offset: 139, 21
+  index: -1
+skill0/fire_00058
+  rotate: true
+  xy: 700, 315
+  size: 282, 347
+  orig: 360, 384
+  offset: 61, 21
+  index: -1
+skill0/tuhuang_00051
+  rotate: false
+  xy: 1747, 2
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1

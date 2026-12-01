@@ -6235,7 +6235,10 @@ var spine;
 				return;
 			if (map.curve == "stepped")
 				timeline.setStepped(frameIndex);
-			else {
+			else if (Array.isArray(map.curve)) {
+				var arr = map.curve;
+				timeline.setCurve(frameIndex, Number(arr[0]) || 0, Number(arr[1]) || 0, Number(arr[2]) || 1, Number(arr[3]) || 1);
+			} else {
 				var curve = map.curve;
 				timeline.setCurve(frameIndex, curve, this.getValue(map, "c2", 0), this.getValue(map, "c3", 1), this.getValue(map, "c4", 1));
 			}
@@ -7831,7 +7834,7 @@ var spine;
 			var u = this.region.u, v = this.region.v, width = 0, height = 0;
 			if (this.region instanceof spine.TextureAtlasRegion) {
 				var region = this.region;
-				var textureWidth = region.texture.getImage().width, textureHeight = region.texture.getImage().height;
+				var textureWidth = (region.page && region.page.width) || region.texture.getImage().width, textureHeight = (region.page && region.page.height) || region.texture.getImage().height;
 				switch (region.degrees) {
 					case 90:
 						u -= (region.originalHeight - region.offsetY - region.height) / textureWidth;

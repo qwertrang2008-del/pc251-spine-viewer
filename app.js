@@ -419,7 +419,7 @@
   function computeVisibleBounds(eng, skeleton) {
     const S = eng.S;
     const temp = [];
-    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    const boxes = [];
     const drawOrder = skeleton.drawOrder;
     for (let i = 0; i < drawOrder.length; i++) {
       const slot = drawOrder[i];
@@ -449,17 +449,41 @@
         if (y > sMaxY) sMaxY = y;
       }
       if (sMaxX - sMinX > 0.5 && sMaxY - sMinY > 0.5) {
-        if (sMinX < minX) minX = sMinX;
-        if (sMaxX > maxX) maxX = sMaxX;
-        if (sMinY < minY) minY = sMinY;
-        if (sMaxY > maxY) maxY = sMaxY;
+        boxes.push({
+          x0: sMinX, y0: sMinY, x1: sMaxX, y1: sMaxY,
+          cx: (sMinX + sMaxX) / 2, cy: (sMinY + sMaxY) / 2,
+        });
       }
     }
-    if (!isFinite(minX)) {
+    if (boxes.length === 0) {
       const off = new S.Vector2();
       const sz = new S.Vector2();
       skeleton.getBounds(off, sz, []);
       return { x: off.x, y: off.y, width: sz.x, height: sz.y };
+    }
+    let filtered = boxes;
+    if (boxes.length >= 6) {
+      const cxs = boxes.map((b) => b.cx).sort((a, b) => a - b);
+      const cys = boxes.map((b) => b.cy).sort((a, b) => a - b);
+      const medX = cxs[cxs.length >> 1];
+      const medY = cys[cys.length >> 1];
+      const p15x = cxs[Math.floor(cxs.length * 0.15)];
+      const p85x = cxs[Math.floor(cxs.length * 0.85)];
+      const p15y = cys[Math.floor(cys.length * 0.15)];
+      const p85y = cys[Math.floor(cys.length * 0.85)];
+      const spread = Math.max(p85x - p15x, p85y - p15y, 120);
+      const limit = Math.max(900, spread * 4.5);
+      const kept = boxes.filter((b) => Math.hypot(b.cx - medX, b.cy - medY) <= limit);
+      if (kept.length >= Math.ceil(boxes.length * 0.5)) {
+        filtered = kept;
+      }
+    }
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const b of filtered) {
+      if (b.x0 < minX) minX = b.x0;
+      if (b.x1 > maxX) maxX = b.x1;
+      if (b.y0 < minY) minY = b.y0;
+      if (b.y1 > maxY) maxY = b.y1;
     }
     return { x: minX, y: minY, width: maxX - minX, height: maxY - minY };
   }
@@ -505,6 +529,46 @@
     return names[0];
   }
 
+  function pickDefaultSkin(item, skeletonData, skeleton) {
+    const skins = skeletonData.skins || [];
+    if (skins.length <= 1) {
+      return skeletonData.defaultSkin ? skeletonData.defaultSkin.name : (skins[0] ? skins[0].name : "");
+    }
+    // VLT skins: 'kong' provides the normal idle facial expression whereas 'default' omits eyes/mouth
+    if (item.category === "vlt" && skins.some((s) => s.name === "kong")) {
+      return "kong";
+    }
+    const countSlots = (skinName) => {
+      skeleton.setSkinByName(skinName);
+      skeleton.setSlotsToSetupPose();
+      let c = 0;
+      for (const sl of skeleton.drawOrder) {
+        if (sl.getAttachment()) c++;
+      }
+      return c;
+    };
+    const defName = skeletonData.defaultSkin ? skeletonData.defaultSkin.name : skins[0].name;
+    const defCount = countSlots(defName);
+    let bestName = defName;
+    let bestCount = defCount;
+    const counts = new Map();
+    for (const sk of skins) {
+      const c = sk.name === defName ? defCount : countSlots(sk.name);
+      counts.set(sk.name, c);
+      if (c > bestCount) {
+        bestCount = c;
+        bestName = sk.name;
+      }
+    }
+    if (defCount <= 15 && bestCount > defCount + 4) {
+      if (counts.has("skin1") && counts.get("skin1") >= bestCount * 0.6) {
+        return "skin1";
+      }
+      return bestName;
+    }
+    return defName;
+  }
+
   function applyFlip() {
     if (!activeSkeleton) return;
     activeSkeleton.scaleX = isFlippedX ? -1 : 1;
@@ -527,7 +591,9 @@
     activeAnimState.apply(activeSkeleton);
     updateSkeletonTransform(eng, activeSkeleton, 0);
     for (const btn of animListEl.querySelectorAll(".anim-pill")) {
-      btn.classList.toggle("active", btn.dataset.anim === name);
+      const isAct = btn.dataset.anim === name;
+      btn.classList.toggle("active", isAct);
+      if (isAct) btn.scrollIntoView({ block: "nearest", inline: "nearest" });
     }
   }
 
@@ -636,14 +702,18 @@
     animCountEl.textContent = String(anims.length);
     metaStats.textContent = `${skeletonData.bones.length} xương · ${skeletonData.slots.length} slot`;
 
-    // Skins UI
+    // Skins UI & smart default skin
     const skins = skeletonData.skins || [];
+    const defSkin = pickDefaultSkin(item, skeletonData, skeleton);
+    if (defSkin) {
+      skeleton.setSkinByName(defSkin);
+      skeleton.setSlotsToSetupPose();
+      activeSkinName = defSkin;
+    }
     if (skins.length > 1) {
       skinSectionEl.hidden = false;
       skinCountEl.textContent = String(skins.length);
       skinListEl.innerHTML = "";
-      const defSkin = skeletonData.defaultSkin ? skeletonData.defaultSkin.name : skins[0].name;
-      activeSkinName = defSkin;
       for (const sk of skins) {
         const btn = document.createElement("button");
         btn.type = "button";
